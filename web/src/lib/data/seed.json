@@ -2,2873 +2,2343 @@
   "sessions": [
     {
       "id": "r8-june",
-      "name": "令和8年6月定例会",
+      "name": "令和8年第2回（6月）定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-01",
-      "ends_on": "2026-06-26",
+      "starts_on": "2026-06-04",
+      "ends_on": "2026-07-01",
       "status": "held",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/7982.html",
       "sort_order": 1,
-      "summary": "会期は6月1日から6月26日まで。審議結果は令和8年6月26日現在の公式PDFで公表済み。当局等提出37件と発議案1件の合計38件を収録した。発議案第4号「非核三原則の堅持を求める意見書（案）」は賛成多数で原案可決され、他は全会一致または了承だった。否決・不認定・不採択はなかった。一般質問は11議員で、答弁要旨はやいづ議会だよりNo.184に掲載済みだが縦書きのため目視転記待ち。発議案第4号の賛成・反対数は公式資料で未確認。"
+      "summary": "会期は6月4日から7月1日まで。公式「付議事件及び審議結果」PDFの39件を全件収録しました。請願第1号と陳情第1号はいずれも不採択でした。賛否が分かれた案件の賛成・反対数は議会だよりの賛否表の○・×を数えたもので、議長は採決に参加していません。一般質問は11議員で、答弁要旨はかけがわ市議会だより第100号に掲載済みですが縦書きのため目視転記待ちです。"
     },
     {
-      "id": "r8-sept",
-      "name": "令和8年9月定例会",
+      "id": "r8-aug",
+      "name": "令和8年第3回（8月）定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-01",
-      "ends_on": "2026-10-05",
+      "starts_on": "2026-08-28",
+      "ends_on": "2026-09-29",
       "status": "held",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
       "sort_order": 2,
-      "summary": "9月1日から10月5日までの35日間。当局等提出35件を収録した。認第17号・第20号・第23号・第26号は賛成17・反対2で認定（第26号は認定及び原案可決）され、他は全会一致または了承だった。否決・不認定・不採択はなかった。一般質問は9月16日・17日・18日の計15議員で、答弁要旨はやいづ議会だより第185号（2026年11月15日発行）に掲載済みだが目視転記待ち。"
+      "summary": "会期は8月28日から9月29日まで。公式「付議事件及び審議結果」PDFの30件を全件収録しました。請願第2号「非核三原則の堅持を求める意見書提出を求める請願書」は不採択で、否決・不認定はありませんでした。審議結果PDFには賛成・反対数の記載がありません。一般質問は12議員で、答弁要旨はかけがわ市議会だより第101号に掲載済みですが縦書きのため目視転記待ちです。"
     },
     {
       "id": "r8-nov",
-      "name": "令和8年11月定例会",
+      "name": "令和8年第4回（11月）定例会",
       "kind": "定例会",
       "starts_on": "2026-11-20",
-      "ends_on": "2026-12-18",
+      "ends_on": "2026-12-21",
       "status": "held",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
       "sort_order": 3,
-      "summary": "会期は11月20日から12月18日まで。当局等提出48件と発議案1件の合計49件を収録した。議第55号・第64号・第65号・第69号は賛成16・反対3で原案可決され、他は全会一致または了承だった。否決・不認定・不採択はなかった。一般質問は12月8日に6人、12月9日に5人の計11人で、答弁要旨はやいづ議会だより第186号（2027年2月15日発行予定）未掲載のため通告段階。"
+      "summary": "会期は11月20日から12月21日まで。公式「付議事件及び審議結果」PDFの28件を全件収録しました。請願第3号・第4号・第5号はいずれも不採択で、否決・不認定はありませんでした。11月定例会の賛否の公表は未掲載のため賛成・反対数は未確認です。一般質問は9議員で通告段階です。答弁要旨は11月定例会分の議会だより未発行のため未公表です。"
     },
     {
       "id": "r9-feb",
       "name": "令和9年2月定例会",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
+      "starts_on": "2027-02-17",
+      "ends_on": "2027-03-24",
       "status": "scheduled",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/about/rinjikai.html",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/2/7/8/6/5/_/__8______________.pdf",
       "sort_order": 4,
-      "summary": "開催予定。定例会は条例で年4回（2月・6月・9月・11月）と定められている。具体的日程と議案は未公表。代表質問は2月定例会のみ実施される。"
+      "summary": "開催予定のみ。行事予定（案）では2027年2月17日から3月24日までで、議案・質問は未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "yaizu-r8-june-01",
+      "id": "kakegawa-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "認第６号",
+      "number_label": "議案第67号",
       "kind": "議案",
-      "title": "専決処分事件の報告及び承認について（令和８年度焼津市一般会計補正予算（第２号））",
-      "result": "全会一致 承認",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "令和８年度掛川市一般会計補正予算（第１号）について",
+      "result": "原案可決（賛成19・反対1）",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "yaizu-r8-june-02",
+      "id": "kakegawa-r8-june-02",
       "session_id": "r8-june",
-      "number_label": "認第７号",
+      "number_label": "議案第68号",
       "kind": "議案",
-      "title": "専決処分事件の報告及び承認について（焼津市税条例の一部を改正する条例の制定について）",
-      "result": "全会一致 承認",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "令和８年度掛川市国民健康保険特別会計補正予算（第１号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "yaizu-r8-june-03",
+      "id": "kakegawa-r8-june-03",
       "session_id": "r8-june",
-      "number_label": "認第８号",
+      "number_label": "議案第69号",
       "kind": "議案",
-      "title": "専決処分事件の報告及び承認について（焼津市国民健康保険税条例の一部を改正する条例の一部を改正する条例の制定について）",
-      "result": "全会一致 承認",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "掛川市税条例の一部改正について",
+      "result": "原案可決（賛成19・反対1）",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "yaizu-r8-june-04",
+      "id": "kakegawa-r8-june-04",
       "session_id": "r8-june",
-      "number_label": "認第９号",
+      "number_label": "議案第70号",
       "kind": "議案",
-      "title": "専決処分事件の報告及び承認について（焼津市介護保険条例の一部を改正する条例の制定について）",
-      "result": "全会一致 承認",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "掛川市都市計画税条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "yaizu-r8-june-05",
+      "id": "kakegawa-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "認第10号",
+      "number_label": "議案第71号",
       "kind": "議案",
-      "title": "焼津市ほか１組合公平委員会委員の選任について",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "掛川市介護保険条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "yaizu-r8-june-06",
+      "id": "kakegawa-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "認第11号",
+      "number_label": "議案第72号",
       "kind": "議案",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "財産の処分について（第１期タブレット端末）",
+      "result": "原案可決（賛成18・反対2）",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "yaizu-r8-june-07",
+      "id": "kakegawa-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "認第12号",
+      "number_label": "議案第73号",
       "kind": "議案",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "掛川市道路線の認定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "yaizu-r8-june-08",
+      "id": "kakegawa-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "認第13号",
+      "number_label": "議案第74号",
       "kind": "議案",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "専決処分の承認を求めることについて（掛川市税条例の一部改正）",
+      "result": "承認",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "yaizu-r8-june-09",
+      "id": "kakegawa-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "認第14号",
+      "number_label": "議案第75号",
       "kind": "議案",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "専決処分の承認を求めることについて（掛川市国民健康保険税条例の一部改正）",
+      "result": "承認（賛成19・反対1）",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "yaizu-r8-june-10",
+      "id": "kakegawa-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "認第15号",
+      "number_label": "議案第76号",
       "kind": "議案",
-      "title": "人権擁護委員候補者の推薦について",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "yaizu-r8-june-11",
+      "id": "kakegawa-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "認第16号",
+      "number_label": "議案第77号",
       "kind": "議案",
-      "title": "焼津市固定資産評価員の選任について",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "yaizu-r8-june-12",
+      "id": "kakegawa-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "議第34号",
+      "number_label": "議案第78号",
       "kind": "議案",
-      "title": "焼津市税条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "yaizu-r8-june-13",
+      "id": "kakegawa-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "議第35号",
+      "number_label": "議案第79号",
       "kind": "議案",
-      "title": "焼津市立幼稚園条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "yaizu-r8-june-14",
+      "id": "kakegawa-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "議第36号",
+      "number_label": "議案第80号",
       "kind": "議案",
-      "title": "焼津市介護保険条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "yaizu-r8-june-15",
+      "id": "kakegawa-r8-june-15",
       "session_id": "r8-june",
-      "number_label": "議第37号",
+      "number_label": "議案第81号",
       "kind": "議案",
-      "title": "焼津市消防団員等公務災害補償条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "yaizu-r8-june-16",
+      "id": "kakegawa-r8-june-16",
       "session_id": "r8-june",
-      "number_label": "議第38号",
+      "number_label": "議案第82号",
       "kind": "議案",
-      "title": "消防ポンプ自動車の取得について",
-      "result": "全会一致 可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "yaizu-r8-june-17",
+      "id": "kakegawa-r8-june-17",
       "session_id": "r8-june",
-      "number_label": "議第39号",
+      "number_label": "議案第83号",
       "kind": "議案",
-      "title": "デジタル同報無線操作卓の取得について",
-      "result": "全会一致 可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "yaizu-r8-june-18",
+      "id": "kakegawa-r8-june-18",
       "session_id": "r8-june",
-      "number_label": "議第40号",
+      "number_label": "議案第84号",
       "kind": "議案",
-      "title": "学習者用端末の取得について",
-      "result": "全会一致 可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "yaizu-r8-june-19",
+      "id": "kakegawa-r8-june-19",
       "session_id": "r8-june",
-      "number_label": "報第３号",
-      "kind": "報告",
-      "title": "令和７年度一般会計予算の繰越明許費に係る繰越計算書の報告について",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議案第85号",
+      "kind": "議案",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "yaizu-r8-june-20",
+      "id": "kakegawa-r8-june-20",
       "session_id": "r8-june",
-      "number_label": "報第４号",
-      "kind": "報告",
-      "title": "令和７年度港湾事業特別会計予算の繰越明許費に係る繰越計算書の報告について",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議案第86号",
+      "kind": "議案",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "yaizu-r8-june-21",
+      "id": "kakegawa-r8-june-21",
       "session_id": "r8-june",
-      "number_label": "報第５号",
-      "kind": "報告",
-      "title": "令和７年度焼津市水道事業会計予算の繰越しについて",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議案第87号",
+      "kind": "議案",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "yaizu-r8-june-22",
+      "id": "kakegawa-r8-june-22",
       "session_id": "r8-june",
-      "number_label": "報第６号",
-      "kind": "報告",
-      "title": "令和７年度焼津市公共下水道事業会計予算の繰越しについて",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議案第88号",
+      "kind": "議案",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "yaizu-r8-june-23",
+      "id": "kakegawa-r8-june-23",
       "session_id": "r8-june",
-      "number_label": "報第７号",
-      "kind": "報告",
-      "title": "焼津市土地開発公社の令和８年度事業計画について",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議案第89号",
+      "kind": "議案",
+      "title": "掛川市農業委員会委員の任命について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "yaizu-r8-june-24",
+      "id": "kakegawa-r8-june-24",
       "session_id": "r8-june",
-      "number_label": "報第８号",
-      "kind": "報告",
-      "title": "一般財団法人焼津市勤労者福祉サービスセンターの令和７年度決算状況及び令和８年度事業計画について",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議案第90号",
+      "kind": "議案",
+      "title": "掛川市桜木財産区管理委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "yaizu-r8-june-25",
+      "id": "kakegawa-r8-june-25",
       "session_id": "r8-june",
-      "number_label": "報第９号",
-      "kind": "報告",
-      "title": "専決処分事件の報告について（令和６年度焼津市豊田地域交流拠点施設建設工事（建築工事）（債務負担行為）請負契約の一部を変更する契約の締結について）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議案第91号",
+      "kind": "議案",
+      "title": "掛川市桜木財産区管理委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "yaizu-r8-june-26",
+      "id": "kakegawa-r8-june-26",
       "session_id": "r8-june",
-      "number_label": "報第10号",
-      "kind": "報告",
-      "title": "専決処分事件の報告について（道路管理瑕疵による構築物破損事故に起因する損害賠償事件について）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議案第92号",
+      "kind": "議案",
+      "title": "掛川市桜木財産区管理委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "yaizu-r8-june-27",
+      "id": "kakegawa-r8-june-27",
       "session_id": "r8-june",
-      "number_label": "報第11号",
-      "kind": "報告",
-      "title": "専決処分事件の報告について（道路管理瑕疵による構築物破損事故に起因する損害賠償事件について）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議案第93号",
+      "kind": "議案",
+      "title": "掛川市桜木財産区管理委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "yaizu-r8-june-28",
+      "id": "kakegawa-r8-june-28",
       "session_id": "r8-june",
-      "number_label": "報第12号",
-      "kind": "報告",
-      "title": "専決処分事件の報告について（道路管理瑕疵による自動車破損事故に起因する損害賠償事件について）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議案第94号",
+      "kind": "議案",
+      "title": "掛川市桜木財産区管理委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 28
     },
     {
-      "id": "yaizu-r8-june-29",
+      "id": "kakegawa-r8-june-29",
       "session_id": "r8-june",
-      "number_label": "報第13号",
-      "kind": "報告",
-      "title": "専決処分事件の報告について（損害賠償の額の決定について）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議案第95号",
+      "kind": "議案",
+      "title": "掛川市桜木財産区管理委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 29
     },
     {
-      "id": "yaizu-r8-june-30",
+      "id": "kakegawa-r8-june-30",
       "session_id": "r8-june",
-      "number_label": "報第14号",
-      "kind": "報告",
-      "title": "専決処分事件の報告について（道路管理瑕疵による自動車破損事故に起因する損害賠償事件について）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議案第96号",
+      "kind": "議案",
+      "title": "掛川市桜木財産区管理委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 30
     },
     {
-      "id": "yaizu-r8-june-31",
+      "id": "kakegawa-r8-june-31",
       "session_id": "r8-june",
-      "number_label": "報第15号",
-      "kind": "報告",
-      "title": "専決処分事件の報告について（道路管理瑕疵による自動車破損事故に起因する損害賠償事件について）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議案第97号",
+      "kind": "議案",
+      "title": "令和８年度掛川市一般会計補正予算（第２号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 31
     },
     {
-      "id": "yaizu-r8-june-32",
+      "id": "kakegawa-r8-june-32",
       "session_id": "r8-june",
-      "number_label": "報第16号",
+      "number_label": "報告第１号",
       "kind": "報告",
-      "title": "株式会社焼津水産振興センターの令和７年度事業報告及び令和８年度事業計画について",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "令和７年度掛川市一般会計繰越明許費の報告について",
+      "result": "受理",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 32
     },
     {
-      "id": "yaizu-r8-june-33",
+      "id": "kakegawa-r8-june-33",
       "session_id": "r8-june",
-      "number_label": "報第17号",
+      "number_label": "報告第２号",
       "kind": "報告",
-      "title": "専決処分事件の報告について（構築物破損事故に起因する損害賠償事件について）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "令和７年度掛川市一般会計事故繰越しの報告について",
+      "result": "受理",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 33
     },
     {
-      "id": "yaizu-r8-june-34",
+      "id": "kakegawa-r8-june-34",
       "session_id": "r8-june",
-      "number_label": "報第18号",
+      "number_label": "報告第３号",
       "kind": "報告",
-      "title": "専決処分事件の報告について（交通事故に起因する損害賠償事件について）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "令和７年度掛川市水道事業会計予算繰越計算書の報告について",
+      "result": "受理",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 34
     },
     {
-      "id": "yaizu-r8-june-35",
+      "id": "kakegawa-r8-june-35",
       "session_id": "r8-june",
-      "number_label": "焼154－5024号",
+      "number_label": "報告第４号",
       "kind": "報告",
-      "title": "令和８年２月分例月出納検査報告書",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "title": "令和７年度掛川市公共下水道事業会計予算繰越計算書の報告について",
+      "result": "受理",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 35
     },
     {
-      "id": "yaizu-r8-june-36",
+      "id": "kakegawa-r8-june-36",
       "session_id": "r8-june",
-      "number_label": "焼154－９号",
-      "kind": "報告",
-      "title": "令和８年３月分例月出納検査報告書",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議発第5号",
+      "kind": "議発",
+      "title": "「物価高騰等に対応した中小企業・小規模事業者への緊急支援を求める意見書」の提出について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 36
     },
     {
-      "id": "yaizu-r8-june-37",
+      "id": "kakegawa-r8-june-37",
       "session_id": "r8-june",
-      "number_label": "焼154－23号",
-      "kind": "報告",
-      "title": "令和８年４月分例月出納検査結果報告書",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "議発第6号",
+      "kind": "議発",
+      "title": "宿泊税検討特別委員会の設置について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 37
     },
     {
-      "id": "yaizu-r8-june-38",
+      "id": "kakegawa-r8-june-38",
       "session_id": "r8-june",
-      "number_label": "発議案第４号",
-      "kind": "発議案",
-      "title": "非核三原則の堅持を求める意見書（案）",
-      "result": "賛成多数 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf",
+      "number_label": "請願第1号",
+      "kind": "請願",
+      "title": "経済状況悪化が進行する中で、市内中小事業者への支援を求める請願",
+      "result": "不採択（賛成4・反対16）",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 38
     },
     {
-      "id": "yaizu-r8-sept-01",
-      "session_id": "r8-sept",
-      "number_label": "認第17号",
-      "kind": "議案",
-      "title": "令和７年度焼津市一般会計歳入歳出決算認定について",
-      "result": "賛成多数（賛成17・反対2） 認定",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "yaizu-r8-sept-02",
-      "session_id": "r8-sept",
-      "number_label": "認第18号",
-      "kind": "議案",
-      "title": "令和７年度焼津市し尿処理事業特別会計歳入歳出決算認定について",
-      "result": "全会一致 認定",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "yaizu-r8-sept-03",
-      "session_id": "r8-sept",
-      "number_label": "認第19号",
-      "kind": "議案",
-      "title": "令和７年度焼津市土地取得事業特別会計歳入歳出決算認定について",
-      "result": "全会一致 認定",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "yaizu-r8-sept-04",
-      "session_id": "r8-sept",
-      "number_label": "認第20号",
-      "kind": "議案",
-      "title": "令和７年度焼津市国民健康保険事業特別会計歳入歳出決算認定について",
-      "result": "賛成多数（賛成17・反対2） 認定",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "yaizu-r8-sept-05",
-      "session_id": "r8-sept",
-      "number_label": "認第21号",
-      "kind": "議案",
-      "title": "令和７年度焼津市温泉事業特別会計歳入歳出決算認定について",
-      "result": "全会一致 認定",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "yaizu-r8-sept-06",
-      "session_id": "r8-sept",
-      "number_label": "認第22号",
-      "kind": "議案",
-      "title": "令和７年度焼津市駐車場事業特別会計歳入歳出決算認定について",
-      "result": "全会一致 認定",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "yaizu-r8-sept-07",
-      "session_id": "r8-sept",
-      "number_label": "認第23号",
-      "kind": "議案",
-      "title": "令和７年度焼津市介護保険事業特別会計歳入歳出決算認定について",
-      "result": "賛成多数（賛成17・反対2） 認定",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "yaizu-r8-sept-08",
-      "session_id": "r8-sept",
-      "number_label": "認第24号",
-      "kind": "議案",
-      "title": "令和７年度焼津市後期高齢者医療事業特別会計歳入歳出決算認定について",
-      "result": "全会一致 認定",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "yaizu-r8-sept-09",
-      "session_id": "r8-sept",
-      "number_label": "認第25号",
-      "kind": "議案",
-      "title": "令和７年度焼津市港湾事業特別会計歳入歳出決算認定について",
-      "result": "全会一致 認定",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "yaizu-r8-sept-10",
-      "session_id": "r8-sept",
-      "number_label": "認第26号",
-      "kind": "議案",
-      "title": "令和７年度焼津市水道事業会計決算認定及び剰余金処分案について",
-      "result": "賛成多数（賛成17・反対2） 認定及び原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "yaizu-r8-sept-11",
-      "session_id": "r8-sept",
-      "number_label": "認第27号",
-      "kind": "議案",
-      "title": "令和７年度焼津市病院事業会計決算認定について",
-      "result": "全会一致 認定",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "yaizu-r8-sept-12",
-      "session_id": "r8-sept",
-      "number_label": "認第28号",
-      "kind": "議案",
-      "title": "令和７年度焼津市公共下水道事業会計決算認定について",
-      "result": "全会一致 認定",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "yaizu-r8-sept-13",
-      "session_id": "r8-sept",
-      "number_label": "認第29号",
-      "kind": "議案",
-      "title": "専決処分事件の報告及び承認について（令和８年度焼津市一般会計補正予算（第３号））",
-      "result": "全会一致 承認",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "yaizu-r8-sept-14",
-      "session_id": "r8-sept",
-      "number_label": "認第30号",
-      "kind": "議案",
-      "title": "焼津市教育委員会委員の任命について（増田澄浩氏・新任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "yaizu-r8-sept-15",
-      "session_id": "r8-sept",
-      "number_label": "議第41号",
-      "kind": "議案",
-      "title": "令和８年度焼津市一般会計補正予算（第４号）案",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "yaizu-r8-sept-16",
-      "session_id": "r8-sept",
-      "number_label": "議第42号",
-      "kind": "議案",
-      "title": "令和８年度焼津市介護保険事業特別会計補正予算（第１号）案",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "yaizu-r8-sept-17",
-      "session_id": "r8-sept",
-      "number_label": "議第43号",
-      "kind": "議案",
-      "title": "令和８年度焼津市港湾事業特別会計補正予算（第１号）案",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "yaizu-r8-sept-18",
-      "session_id": "r8-sept",
-      "number_label": "議第44号",
-      "kind": "議案",
-      "title": "焼津市監査委員条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "yaizu-r8-sept-19",
-      "session_id": "r8-sept",
-      "number_label": "議第45号",
-      "kind": "議案",
-      "title": "焼津市認可地縁団体印鑑条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "yaizu-r8-sept-20",
-      "session_id": "r8-sept",
-      "number_label": "議第46号",
-      "kind": "議案",
-      "title": "焼津市税条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "yaizu-r8-sept-21",
-      "session_id": "r8-sept",
-      "number_label": "議第47号",
-      "kind": "議案",
-      "title": "焼津市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "yaizu-r8-sept-22",
-      "session_id": "r8-sept",
-      "number_label": "議第48号",
-      "kind": "議案",
-      "title": "焼津市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "yaizu-r8-sept-23",
-      "session_id": "r8-sept",
-      "number_label": "議第49号",
-      "kind": "議案",
-      "title": "焼津市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "yaizu-r8-sept-24",
-      "session_id": "r8-sept",
-      "number_label": "議第50号",
-      "kind": "議案",
-      "title": "焼津市病院事業の設置等に関する条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "yaizu-r8-sept-25",
-      "session_id": "r8-sept",
-      "number_label": "議第51号",
-      "kind": "議案",
-      "title": "衛生車（バキューム車）の取得について",
-      "result": "全会一致 可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "yaizu-r8-sept-26",
-      "session_id": "r8-sept",
-      "number_label": "議第52号",
-      "kind": "議案",
-      "title": "焼津市道路線の認定について",
-      "result": "全会一致 可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "yaizu-r8-sept-27",
-      "session_id": "r8-sept",
-      "number_label": "議第53号",
-      "kind": "議案",
-      "title": "焼津市道路線の変更について",
-      "result": "全会一致 可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "yaizu-r8-sept-28",
-      "session_id": "r8-sept",
-      "number_label": "議第54号",
-      "kind": "議案",
-      "title": "令和８年度焼津市一般会計補正予算（第５号）案",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "yaizu-r8-sept-29",
-      "session_id": "r8-sept",
-      "number_label": "報第19号",
-      "kind": "報告",
-      "title": "令和７年度焼津市土地開発公社の決算状況について",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "yaizu-r8-sept-30",
-      "session_id": "r8-sept",
-      "number_label": "報第20号",
-      "kind": "報告",
-      "title": "令和７年度の焼津市の財政の健全化に関する比率の報告について",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "yaizu-r8-sept-31",
-      "session_id": "r8-sept",
-      "number_label": "報第21号",
-      "kind": "報告",
-      "title": "私債権の放棄について",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "yaizu-r8-sept-32",
-      "session_id": "r8-sept",
-      "number_label": "焼154－39号",
-      "kind": "報告",
-      "title": "令和８年５月分例月出納検査結果報告書",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "yaizu-r8-sept-33",
-      "session_id": "r8-sept",
-      "number_label": "焼154－45号",
-      "kind": "報告",
-      "title": "令和８年６月分例月出納検査結果報告書",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "yaizu-r8-sept-34",
-      "session_id": "r8-sept",
-      "number_label": "焼154－61号",
-      "kind": "報告",
-      "title": "令和８年７月分例月出納検査結果報告書",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "yaizu-r8-sept-35",
-      "session_id": "r8-sept",
-      "number_label": "焼154－66号",
-      "kind": "報告",
-      "title": "令和８年８月分例月出納検査結果報告書",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 35
-    },
-    {
-      "id": "yaizu-r8-nov-01",
-      "session_id": "r8-nov",
-      "number_label": "認第31号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（鶴橋俊次氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 1
-    },
-    {
-      "id": "yaizu-r8-nov-02",
-      "session_id": "r8-nov",
-      "number_label": "認第32号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（柗村輝夫氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 2
-    },
-    {
-      "id": "yaizu-r8-nov-03",
-      "session_id": "r8-nov",
-      "number_label": "認第33号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（池谷めぐみ氏・新任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 3
-    },
-    {
-      "id": "yaizu-r8-nov-04",
-      "session_id": "r8-nov",
-      "number_label": "認第34号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（増田龍治氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 4
-    },
-    {
-      "id": "yaizu-r8-nov-05",
-      "session_id": "r8-nov",
-      "number_label": "認第35号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（石田芳雄氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 5
-    },
-    {
-      "id": "yaizu-r8-nov-06",
-      "session_id": "r8-nov",
-      "number_label": "認第36号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（美澤昭二氏・新任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 6
-    },
-    {
-      "id": "yaizu-r8-nov-07",
-      "session_id": "r8-nov",
-      "number_label": "認第37号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（西尾雅志氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 7
-    },
-    {
-      "id": "yaizu-r8-nov-08",
-      "session_id": "r8-nov",
-      "number_label": "認第38号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（川村和徳氏・新任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 8
-    },
-    {
-      "id": "yaizu-r8-nov-09",
-      "session_id": "r8-nov",
-      "number_label": "認第39号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（村松章氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 9
-    },
-    {
-      "id": "yaizu-r8-nov-10",
-      "session_id": "r8-nov",
-      "number_label": "認第40号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（横山文哉氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 10
-    },
-    {
-      "id": "yaizu-r8-nov-11",
-      "session_id": "r8-nov",
-      "number_label": "認第41号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（桜井亮平氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 11
-    },
-    {
-      "id": "yaizu-r8-nov-12",
-      "session_id": "r8-nov",
-      "number_label": "認第42号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（野田脩氏・新任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 12
-    },
-    {
-      "id": "yaizu-r8-nov-13",
-      "session_id": "r8-nov",
-      "number_label": "認第43号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（石間勝己氏・新任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 13
-    },
-    {
-      "id": "yaizu-r8-nov-14",
-      "session_id": "r8-nov",
-      "number_label": "認第44号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（有谷歳幸氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "yaizu-r8-nov-15",
-      "session_id": "r8-nov",
-      "number_label": "認第45号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（梅原利浩氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "yaizu-r8-nov-16",
-      "session_id": "r8-nov",
-      "number_label": "認第46号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（藁科光生氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "yaizu-r8-nov-17",
-      "session_id": "r8-nov",
-      "number_label": "認第47号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（深津三郎氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "yaizu-r8-nov-18",
-      "session_id": "r8-nov",
-      "number_label": "認第48号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（吉田とり氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "yaizu-r8-nov-19",
-      "session_id": "r8-nov",
-      "number_label": "認第49号",
-      "kind": "議案",
-      "title": "焼津市農業委員会委員の任命について（内田宏氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "yaizu-r8-nov-20",
-      "session_id": "r8-nov",
-      "number_label": "認第50号",
-      "kind": "議案",
-      "title": "人権擁護委員候補者の推薦について（小長谷弥生氏・再任）",
-      "result": "全会一致 同意",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 20
-    },
-    {
-      "id": "yaizu-r8-nov-21",
-      "session_id": "r8-nov",
-      "number_label": "議第55号",
-      "kind": "議案",
-      "title": "令和８年度焼津市一般会計補正予算（第６号）案",
-      "result": "賛成多数（賛成16・反対3） 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 21
-    },
-    {
-      "id": "yaizu-r8-nov-22",
-      "session_id": "r8-nov",
-      "number_label": "議第56号",
-      "kind": "議案",
-      "title": "令和８年度焼津市し尿処理事業特別会計補正予算（第１号）案",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 22
-    },
-    {
-      "id": "yaizu-r8-nov-23",
-      "session_id": "r8-nov",
-      "number_label": "議第57号",
-      "kind": "議案",
-      "title": "令和８年度焼津市国民健康保険事業特別会計補正予算（第１号）案",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 23
-    },
-    {
-      "id": "yaizu-r8-nov-24",
-      "session_id": "r8-nov",
-      "number_label": "議第58号",
-      "kind": "議案",
-      "title": "令和８年度焼津市温泉事業特別会計補正予算（第１号）案",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 24
-    },
-    {
-      "id": "yaizu-r8-nov-25",
-      "session_id": "r8-nov",
-      "number_label": "議第59号",
-      "kind": "議案",
-      "title": "令和８年度焼津市駐車場事業特別会計補正予算（第１号）案",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 25
-    },
-    {
-      "id": "yaizu-r8-nov-26",
-      "session_id": "r8-nov",
-      "number_label": "議第60号",
-      "kind": "議案",
-      "title": "令和８年度焼津市介護保険事業特別会計補正予算（第２号）案",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 26
-    },
-    {
-      "id": "yaizu-r8-nov-27",
-      "session_id": "r8-nov",
-      "number_label": "議第61号",
-      "kind": "議案",
-      "title": "令和８年度焼津市港湾事業特別会計補正予算（第２号）案",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 27
-    },
-    {
-      "id": "yaizu-r8-nov-28",
-      "session_id": "r8-nov",
-      "number_label": "議第62号",
-      "kind": "議案",
-      "title": "令和８年度焼津市病院事業会計補正予算（第１号）案",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 28
-    },
-    {
-      "id": "yaizu-r8-nov-29",
-      "session_id": "r8-nov",
-      "number_label": "議第63号",
-      "kind": "議案",
-      "title": "焼津市一般職の任期付職員の採用等に関する条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 29
-    },
-    {
-      "id": "yaizu-r8-nov-30",
-      "session_id": "r8-nov",
-      "number_label": "議第64号",
-      "kind": "議案",
-      "title": "焼津市議員報酬等支給条例の一部を改正する条例の制定について",
-      "result": "賛成多数（賛成16・反対3） 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "yaizu-r8-nov-31",
-      "session_id": "r8-nov",
-      "number_label": "議第65号",
-      "kind": "議案",
-      "title": "焼津市特別職の職員の給与に関する条例の一部を改正する条例の制定について",
-      "result": "賛成多数（賛成16・反対3） 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 31
-    },
-    {
-      "id": "yaizu-r8-nov-32",
-      "session_id": "r8-nov",
-      "number_label": "議第66号",
-      "kind": "議案",
-      "title": "焼津市職員の給与に関する条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 32
-    },
-    {
-      "id": "yaizu-r8-nov-33",
-      "session_id": "r8-nov",
-      "number_label": "議第67号",
-      "kind": "議案",
-      "title": "焼津市廃棄物の処理及び清掃に関する条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "yaizu-r8-nov-34",
-      "session_id": "r8-nov",
-      "number_label": "議第68号",
-      "kind": "議案",
-      "title": "焼津市景観まちづくり条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "yaizu-r8-nov-35",
-      "session_id": "r8-nov",
-      "number_label": "議第69号",
-      "kind": "議案",
-      "title": "焼津市病院事業管理者の給与等に関する条例の一部を改正する条例の制定について",
-      "result": "賛成多数（賛成16・反対3） 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 35
-    },
-    {
-      "id": "yaizu-r8-nov-36",
-      "session_id": "r8-nov",
-      "number_label": "議第70号",
-      "kind": "議案",
-      "title": "焼津市道路線の認定について",
-      "result": "全会一致 可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 36
-    },
-    {
-      "id": "yaizu-r8-nov-37",
-      "session_id": "r8-nov",
-      "number_label": "議第71号",
-      "kind": "議案",
-      "title": "静岡地方税滞納整理機構規約の変更について",
-      "result": "全会一致 可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 37
-    },
-    {
-      "id": "yaizu-r8-nov-38",
-      "session_id": "r8-nov",
-      "number_label": "議第72号",
-      "kind": "議案",
-      "title": "令和８・９・10年度焼津文化会館大規模改修工事（建築工事）（債務負担行為）請負契約の締結について",
-      "result": "全会一致 可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
-      "source_is_pdf": true,
-      "sort_order": 38
-    },
-    {
-      "id": "yaizu-r8-nov-39",
-      "session_id": "r8-nov",
-      "number_label": "議第73号",
-      "kind": "議案",
-      "title": "令和８・９・10年度焼津文化会館大規模改修工事（電気設備工事）（債務負担行為）請負契約の締結について",
-      "result": "全会一致 可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
+      "id": "kakegawa-r8-june-39",
+      "session_id": "r8-june",
+      "number_label": "陳情第1号",
+      "kind": "陳情",
+      "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
+      "result": "不採択",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
       "source_is_pdf": true,
       "sort_order": 39
     },
     {
-      "id": "yaizu-r8-nov-40",
-      "session_id": "r8-nov",
-      "number_label": "議第74号",
+      "id": "kakegawa-r8-aug-01",
+      "session_id": "r8-aug",
+      "number_label": "議案第98号",
       "kind": "議案",
-      "title": "令和８・９・10年度焼津文化会館大規模改修工事（機械設備工事）（債務負担行為）請負契約の締結について",
-      "result": "全会一致 可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
+      "title": "令和８年度掛川市一般会計補正予算（第３号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
       "source_is_pdf": true,
-      "sort_order": 40
+      "sort_order": 1
     },
     {
-      "id": "yaizu-r8-nov-41",
-      "session_id": "r8-nov",
-      "number_label": "議第75号",
+      "id": "kakegawa-r8-aug-02",
+      "session_id": "r8-aug",
+      "number_label": "議案第99号",
       "kind": "議案",
-      "title": "令和８・９年度焼津文化会館大規模改修工事（防水・外壁工事）（債務負担行為）請負契約の締結について",
-      "result": "全会一致 可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
+      "title": "令和８年度掛川市国民健康保険特別会計補正予算（第２号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
       "source_is_pdf": true,
-      "sort_order": 41
+      "sort_order": 2
     },
     {
-      "id": "yaizu-r8-nov-42",
-      "session_id": "r8-nov",
-      "number_label": "報第22号",
+      "id": "kakegawa-r8-aug-03",
+      "session_id": "r8-aug",
+      "number_label": "議案第100号",
+      "kind": "議案",
+      "title": "令和８年度掛川市後期高齢者医療保険特別会計補正予算（第１号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "kakegawa-r8-aug-04",
+      "session_id": "r8-aug",
+      "number_label": "議案第101号",
+      "kind": "議案",
+      "title": "令和８年度掛川市介護保険特別会計補正予算（第１号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "kakegawa-r8-aug-05",
+      "session_id": "r8-aug",
+      "number_label": "議案第102号",
+      "kind": "議案",
+      "title": "掛川市スポーツ施設条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "kakegawa-r8-aug-06",
+      "session_id": "r8-aug",
+      "number_label": "議案第103号",
+      "kind": "議案",
+      "title": "掛川市消防団員等公務災害補償条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "kakegawa-r8-aug-07",
+      "session_id": "r8-aug",
+      "number_label": "議案第104号",
+      "kind": "議案",
+      "title": "掛川市道路線の認定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "kakegawa-r8-aug-08",
+      "session_id": "r8-aug",
+      "number_label": "議案第105号",
+      "kind": "議案",
+      "title": "令和７年度掛川市水道事業会計剰余金の処分について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "kakegawa-r8-aug-09",
+      "session_id": "r8-aug",
+      "number_label": "議案第106号",
+      "kind": "議案",
+      "title": "令和７年度掛川市公共下水道事業会計剰余金の処分について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "kakegawa-r8-aug-10",
+      "session_id": "r8-aug",
+      "number_label": "議案第107号",
+      "kind": "議案",
+      "title": "人権擁護委員の推薦につき意見を求めることについて",
+      "result": "同意",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "kakegawa-r8-aug-11",
+      "session_id": "r8-aug",
+      "number_label": "認第１号",
+      "kind": "認定",
+      "title": "令和７年度掛川市一般会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "kakegawa-r8-aug-12",
+      "session_id": "r8-aug",
+      "number_label": "認第２号",
+      "kind": "認定",
+      "title": "令和７年度掛川市国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "kakegawa-r8-aug-13",
+      "session_id": "r8-aug",
+      "number_label": "認第３号",
+      "kind": "認定",
+      "title": "令和７年度掛川市後期高齢者医療保険特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "kakegawa-r8-aug-14",
+      "session_id": "r8-aug",
+      "number_label": "認第４号",
+      "kind": "認定",
+      "title": "令和７年度掛川市介護保険特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "kakegawa-r8-aug-15",
+      "session_id": "r8-aug",
+      "number_label": "認第５号",
+      "kind": "認定",
+      "title": "令和７年度掛川市公共用地取得特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "kakegawa-r8-aug-16",
+      "session_id": "r8-aug",
+      "number_label": "認第６号",
+      "kind": "認定",
+      "title": "令和７年度掛川駅周辺施設管理特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "kakegawa-r8-aug-17",
+      "session_id": "r8-aug",
+      "number_label": "認第7号",
+      "kind": "認定",
+      "title": "令和７年度上西郷財産区特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "kakegawa-r8-aug-18",
+      "session_id": "r8-aug",
+      "number_label": "認第8号",
+      "kind": "認定",
+      "title": "令和７年度桜木財産区特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "kakegawa-r8-aug-19",
+      "session_id": "r8-aug",
+      "number_label": "認第9号",
+      "kind": "認定",
+      "title": "令和７年度東山財産区特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "kakegawa-r8-aug-20",
+      "session_id": "r8-aug",
+      "number_label": "認第10号",
+      "kind": "認定",
+      "title": "令和７年度佐束財産区特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "kakegawa-r8-aug-21",
+      "session_id": "r8-aug",
+      "number_label": "認第11号",
+      "kind": "認定",
+      "title": "令和７年度倉真財産区特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "kakegawa-r8-aug-22",
+      "session_id": "r8-aug",
+      "number_label": "認第12号",
+      "kind": "認定",
+      "title": "令和７年度掛川市水道事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "kakegawa-r8-aug-23",
+      "session_id": "r8-aug",
+      "number_label": "認第13号",
+      "kind": "認定",
+      "title": "令和７年度掛川市簡易水道事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "kakegawa-r8-aug-24",
+      "session_id": "r8-aug",
+      "number_label": "認第14号",
+      "kind": "認定",
+      "title": "令和７年度掛川市公共下水道事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "kakegawa-r8-aug-25",
+      "session_id": "r8-aug",
+      "number_label": "認第15号",
+      "kind": "認定",
+      "title": "令和７年度掛川市農業集落排水事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "kakegawa-r8-aug-26",
+      "session_id": "r8-aug",
+      "number_label": "認第16号",
+      "kind": "認定",
+      "title": "令和７年度掛川市浄化槽市町村設置推進事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "kakegawa-r8-aug-27",
+      "session_id": "r8-aug",
+      "number_label": "報告第５号",
       "kind": "報告",
-      "title": "専決処分事件の報告について（焼津市役所大井川庁舎改修工事（建築工事）（債務負担）請負契約の一部を変更する契約の締結について）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
+      "title": "健全化判断比率の報告について",
+      "result": "受理",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
       "source_is_pdf": true,
-      "sort_order": 42
+      "sort_order": 27
     },
     {
-      "id": "yaizu-r8-nov-43",
-      "session_id": "r8-nov",
-      "number_label": "報第23号",
+      "id": "kakegawa-r8-aug-28",
+      "session_id": "r8-aug",
+      "number_label": "報告第６号",
       "kind": "報告",
-      "title": "専決処分事件の報告について（構築物破損事故に起因する損害賠償事件について）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
+      "title": "資金不足比率の報告について",
+      "result": "受理",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
       "source_is_pdf": true,
-      "sort_order": 43
+      "sort_order": 28
     },
     {
-      "id": "yaizu-r8-nov-44",
-      "session_id": "r8-nov",
-      "number_label": "報第24号",
-      "kind": "報告",
-      "title": "専決処分事件の報告について（道路管理瑕疵による自動車破損事故に起因する損害賠償事件について）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
+      "id": "kakegawa-r8-aug-29",
+      "session_id": "r8-aug",
+      "number_label": "議発第７号",
+      "kind": "議発",
+      "title": "「学校給食費の負担軽減の拡充及び財源措置の充実を求める意見書」の提出について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
       "source_is_pdf": true,
-      "sort_order": 44
+      "sort_order": 29
     },
     {
-      "id": "yaizu-r8-nov-45",
-      "session_id": "r8-nov",
-      "number_label": "報第25号",
-      "kind": "報告",
-      "title": "専決処分事件の報告について（浄化槽破損事故に起因する損害賠償事件について）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
+      "id": "kakegawa-r8-aug-30",
+      "session_id": "r8-aug",
+      "number_label": "請願第２号",
+      "kind": "請願",
+      "title": "非核三原則の堅持を求める意見書提出を求める請願書",
+      "result": "不採択",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
       "source_is_pdf": true,
-      "sort_order": 45
+      "sort_order": 30
     },
     {
-      "id": "yaizu-r8-nov-46",
+      "id": "kakegawa-r8-nov-01",
       "session_id": "r8-nov",
-      "number_label": "焼111－130号",
-      "kind": "報告",
-      "title": "令和８年度焼津市教育委員会事業評価報告書（令和７年度事業）",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
+      "number_label": "議案第108号",
+      "kind": "議案",
+      "title": "令和８年度掛川市一般会計補正予算（第４号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
       "source_is_pdf": true,
-      "sort_order": 46
+      "sort_order": 1
     },
     {
-      "id": "yaizu-r8-nov-47",
+      "id": "kakegawa-r8-nov-02",
       "session_id": "r8-nov",
-      "number_label": "焼154－72号",
-      "kind": "報告",
-      "title": "令和８年９月分例月出納検査結果報告書",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
+      "number_label": "議案第109号",
+      "kind": "議案",
+      "title": "令和８年度掛川市一般会計補正予算（第５号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
       "source_is_pdf": true,
-      "sort_order": 47
+      "sort_order": 2
     },
     {
-      "id": "yaizu-r8-nov-48",
+      "id": "kakegawa-r8-nov-03",
       "session_id": "r8-nov",
-      "number_label": "焼154－79号",
-      "kind": "報告",
-      "title": "令和８年10月分例月出納検査結果報告書",
-      "result": "了承",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
+      "number_label": "議案第110号",
+      "kind": "議案",
+      "title": "令和８年度掛川市国民健康保険特別会計補正予算（第３号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
       "source_is_pdf": true,
-      "sort_order": 48
+      "sort_order": 3
     },
     {
-      "id": "yaizu-r8-nov-49",
+      "id": "kakegawa-r8-nov-04",
       "session_id": "r8-nov",
-      "number_label": "発議案第５号",
-      "kind": "発議案",
-      "title": "焼津市議会個人情報保護条例の一部を改正する条例の制定について",
-      "result": "全会一致 原案可決",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf",
+      "number_label": "議案第111号",
+      "kind": "議案",
+      "title": "令和８年度掛川市後期高齢者医療保険特別会計補正予算（第２号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
       "source_is_pdf": true,
-      "sort_order": 49
+      "sort_order": 4
+    },
+    {
+      "id": "kakegawa-r8-nov-05",
+      "session_id": "r8-nov",
+      "number_label": "議案第112号",
+      "kind": "議案",
+      "title": "令和８年度掛川市介護保険特別会計補正予算（第２号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "kakegawa-r8-nov-06",
+      "session_id": "r8-nov",
+      "number_label": "議案第113号",
+      "kind": "議案",
+      "title": "令和８年度掛川市水道事業会計補正予算（第１号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "kakegawa-r8-nov-07",
+      "session_id": "r8-nov",
+      "number_label": "議案第114号",
+      "kind": "議案",
+      "title": "令和８年度掛川市水道事業会計補正予算（第２号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "kakegawa-r8-nov-08",
+      "session_id": "r8-nov",
+      "number_label": "議案第115号",
+      "kind": "議案",
+      "title": "令和８年度掛川市簡易水道事業会計補正予算（第１号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "kakegawa-r8-nov-09",
+      "session_id": "r8-nov",
+      "number_label": "議案第116号",
+      "kind": "議案",
+      "title": "令和８年度掛川市公共下水道事業会計補正予算（第１号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "kakegawa-r8-nov-10",
+      "session_id": "r8-nov",
+      "number_label": "議案第117号",
+      "kind": "議案",
+      "title": "令和８年度掛川市農業集落排水事業会計補正予算（第１号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "kakegawa-r8-nov-11",
+      "session_id": "r8-nov",
+      "number_label": "議案第118号",
+      "kind": "議案",
+      "title": "令和８年度掛川市浄化槽市町村設置推進事業会計補正予算（第１号）について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "kakegawa-r8-nov-12",
+      "session_id": "r8-nov",
+      "number_label": "議案第119号",
+      "kind": "議案",
+      "title": "掛川市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "kakegawa-r8-nov-13",
+      "session_id": "r8-nov",
+      "number_label": "議案第120号",
+      "kind": "議案",
+      "title": "掛川市特別職の職員で常勤のものの給料等に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "kakegawa-r8-nov-14",
+      "session_id": "r8-nov",
+      "number_label": "議案第121号",
+      "kind": "議案",
+      "title": "掛川市教育長の給与及び勤務時間等に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "kakegawa-r8-nov-15",
+      "session_id": "r8-nov",
+      "number_label": "議案第122号",
+      "kind": "議案",
+      "title": "掛川市職員の給与に関する条例及び掛川市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "kakegawa-r8-nov-16",
+      "session_id": "r8-nov",
+      "number_label": "議案第123号",
+      "kind": "議案",
+      "title": "掛川市職員の特殊勤務手当に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "kakegawa-r8-nov-17",
+      "session_id": "r8-nov",
+      "number_label": "議案第124号",
+      "kind": "議案",
+      "title": "掛川市認可地縁団体印鑑条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "kakegawa-r8-nov-18",
+      "session_id": "r8-nov",
+      "number_label": "議案第125号",
+      "kind": "議案",
+      "title": "掛川市立学校設置条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "kakegawa-r8-nov-19",
+      "session_id": "r8-nov",
+      "number_label": "議案第126号",
+      "kind": "議案",
+      "title": "静岡地方税滞納整理機構規約の変更について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "kakegawa-r8-nov-20",
+      "session_id": "r8-nov",
+      "number_label": "議案第127号",
+      "kind": "議案",
+      "title": "公の施設の指定管理者の指定について（掛川市清水邸）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
+    },
+    {
+      "id": "kakegawa-r8-nov-21",
+      "session_id": "r8-nov",
+      "number_label": "議案第128号",
+      "kind": "議案",
+      "title": "公の施設の指定管理者の指定について（掛川市スポーツ施設）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "kakegawa-r8-nov-22",
+      "session_id": "r8-nov",
+      "number_label": "議案第129号",
+      "kind": "議案",
+      "title": "公の施設の指定管理者の指定について（掛川市再開発住宅）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "kakegawa-r8-nov-23",
+      "session_id": "r8-nov",
+      "number_label": "議案第130号",
+      "kind": "議案",
+      "title": "公の施設の指定管理者の指定について（掛川市住環境整備モデル住宅）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "kakegawa-r8-nov-24",
+      "session_id": "r8-nov",
+      "number_label": "議案第131号",
+      "kind": "議案",
+      "title": "公の施設の指定管理者の指定について（遠州南部とうもんの里総合案内所）",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "kakegawa-r8-nov-25",
+      "session_id": "r8-nov",
+      "number_label": "議発第8号",
+      "kind": "議発",
+      "title": "掛川市議会の保有する個人情報の保護に関する条例の一部改正について",
+      "result": "原案可決",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "kakegawa-r8-nov-26",
+      "session_id": "r8-nov",
+      "number_label": "請願第3号",
+      "kind": "請願",
+      "title": "「要支援１」を令和９年度より“従前（介護保険）相当サービス”の対象から外すことの撤回を求める請願書",
+      "result": "不採択",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "kakegawa-r8-nov-27",
+      "session_id": "r8-nov",
+      "number_label": "請願第4号",
+      "kind": "請願",
+      "title": "国民健康保険税の引き下げを含めた見直しを求める請願書",
+      "result": "不採択",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "kakegawa-r8-nov-28",
+      "session_id": "r8-nov",
+      "number_label": "請願第5号",
+      "kind": "請願",
+      "title": "全ての小中学校の体育館にエアコンを設置し、学校体育館が子ども達の健やかな成長を保障し、緊急時の市民の生命・健康を守る施設となるよう整備することを求める請願書",
+      "result": "不採択",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "yaizu-r8-june-01",
+      "bill_id": "kakegawa-r8-june-01",
       "level": "normal",
-      "summary": "「専決処分事件の報告及び承認について（令和８年度焼津市一般会計補正予算（第２号））」は、令和8年6月定例会の公式資料に認第６号として掲載されています。結果は「全会一致 承認」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告及び承認について（令和８年度焼津市一般会計補正予算（第２号））」は、令和8年6月定例会の公式資料に認第６号として掲載されています。結果は「全会一致 承認」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「令和８年度掛川市一般会計補正予算（第１号）について」は、令和8年第2回（6月）定例会の公式資料に議案第67号として掲載されています。結果は「原案可決（賛成19・反対1）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市一般会計補正予算（第１号）について」は、令和8年第2回（6月）定例会の公式資料に議案第67号として掲載されています。結果は「原案可決（賛成19・反対1）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-02",
+      "bill_id": "kakegawa-r8-june-02",
       "level": "normal",
-      "summary": "「専決処分事件の報告及び承認について（焼津市税条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式資料に認第７号として掲載されています。結果は「全会一致 承認」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告及び承認について（焼津市税条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式資料に認第７号として掲載されています。結果は「全会一致 承認」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「令和８年度掛川市国民健康保険特別会計補正予算（第１号）について」は、令和8年第2回（6月）定例会の公式資料に議案第68号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市国民健康保険特別会計補正予算（第１号）について」は、令和8年第2回（6月）定例会の公式資料に議案第68号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-03",
+      "bill_id": "kakegawa-r8-june-03",
       "level": "normal",
-      "summary": "「専決処分事件の報告及び承認について（焼津市国民健康保険税条例の一部を改正する条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式資料に認第８号として掲載されています。結果は「全会一致 承認」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告及び承認について（焼津市国民健康保険税条例の一部を改正する条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式資料に認第８号として掲載されています。結果は「全会一致 承認」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市税条例の一部改正について」は、令和8年第2回（6月）定例会の公式資料に議案第69号として掲載されています。結果は「原案可決（賛成19・反対1）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市税条例の一部改正について」は、令和8年第2回（6月）定例会の公式資料に議案第69号として掲載されています。結果は「原案可決（賛成19・反対1）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-04",
+      "bill_id": "kakegawa-r8-june-04",
       "level": "normal",
-      "summary": "「専決処分事件の報告及び承認について（焼津市介護保険条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式資料に認第９号として掲載されています。結果は「全会一致 承認」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告及び承認について（焼津市介護保険条例の一部を改正する条例の制定について）」は、令和8年6月定例会の公式資料に認第９号として掲載されています。結果は「全会一致 承認」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市都市計画税条例の一部改正について」は、令和8年第2回（6月）定例会の公式資料に議案第70号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市都市計画税条例の一部改正について」は、令和8年第2回（6月）定例会の公式資料に議案第70号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-05",
+      "bill_id": "kakegawa-r8-june-05",
       "level": "normal",
-      "summary": "「焼津市ほか１組合公平委員会委員の選任について」は、令和8年6月定例会の公式資料に認第10号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市ほか１組合公平委員会委員の選任について」は、令和8年6月定例会の公式資料に認第10号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市介護保険条例の一部改正について」は、令和8年第2回（6月）定例会の公式資料に議案第71号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市介護保険条例の一部改正について」は、令和8年第2回（6月）定例会の公式資料に議案第71号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-06",
+      "bill_id": "kakegawa-r8-june-06",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年6月定例会の公式資料に認第11号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年6月定例会の公式資料に認第11号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「財産の処分について（第１期タブレット端末）」は、令和8年第2回（6月）定例会の公式資料に議案第72号として掲載されています。結果は「原案可決（賛成18・反対2）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の処分について（第１期タブレット端末）」は、令和8年第2回（6月）定例会の公式資料に議案第72号として掲載されています。結果は「原案可決（賛成18・反対2）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-07",
+      "bill_id": "kakegawa-r8-june-07",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年6月定例会の公式資料に認第12号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年6月定例会の公式資料に認第12号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市道路線の認定について」は、令和8年第2回（6月）定例会の公式資料に議案第73号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市道路線の認定について」は、令和8年第2回（6月）定例会の公式資料に議案第73号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-08",
+      "bill_id": "kakegawa-r8-june-08",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年6月定例会の公式資料に認第13号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年6月定例会の公式資料に認第13号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「専決処分の承認を求めることについて（掛川市税条例の一部改正）」は、令和8年第2回（6月）定例会の公式資料に議案第74号として掲載されています。結果は「承認」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（掛川市税条例の一部改正）」は、令和8年第2回（6月）定例会の公式資料に議案第74号として掲載されています。結果は「承認」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-09",
+      "bill_id": "kakegawa-r8-june-09",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年6月定例会の公式資料に認第14号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年6月定例会の公式資料に認第14号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「専決処分の承認を求めることについて（掛川市国民健康保険税条例の一部改正）」は、令和8年第2回（6月）定例会の公式資料に議案第75号として掲載されています。結果は「承認（賛成19・反対1）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（掛川市国民健康保険税条例の一部改正）」は、令和8年第2回（6月）定例会の公式資料に議案第75号として掲載されています。結果は「承認（賛成19・反対1）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-10",
+      "bill_id": "kakegawa-r8-june-10",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について」は、令和8年6月定例会の公式資料に認第15号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について」は、令和8年6月定例会の公式資料に認第15号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第76号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第76号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-11",
+      "bill_id": "kakegawa-r8-june-11",
       "level": "normal",
-      "summary": "「焼津市固定資産評価員の選任について」は、令和8年6月定例会の公式資料に認第16号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市固定資産評価員の選任について」は、令和8年6月定例会の公式資料に認第16号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第77号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第77号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-12",
+      "bill_id": "kakegawa-r8-june-12",
       "level": "normal",
-      "summary": "「焼津市税条例の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第34号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市税条例の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第34号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第78号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第78号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-13",
+      "bill_id": "kakegawa-r8-june-13",
       "level": "normal",
-      "summary": "「焼津市立幼稚園条例の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第35号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市立幼稚園条例の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第35号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第79号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第79号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-14",
+      "bill_id": "kakegawa-r8-june-14",
       "level": "normal",
-      "summary": "「焼津市介護保険条例の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第36号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市介護保険条例の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第36号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第80号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第80号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-15",
+      "bill_id": "kakegawa-r8-june-15",
       "level": "normal",
-      "summary": "「焼津市消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第37号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市消防団員等公務災害補償条例の一部を改正する条例の制定について」は、令和8年6月定例会の公式資料に議第37号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第81号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第81号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-16",
+      "bill_id": "kakegawa-r8-june-16",
       "level": "normal",
-      "summary": "「消防ポンプ自動車の取得について」は、令和8年6月定例会の公式資料に議第38号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「消防ポンプ自動車の取得について」は、令和8年6月定例会の公式資料に議第38号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第82号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第82号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-17",
+      "bill_id": "kakegawa-r8-june-17",
       "level": "normal",
-      "summary": "「デジタル同報無線操作卓の取得について」は、令和8年6月定例会の公式資料に議第39号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「デジタル同報無線操作卓の取得について」は、令和8年6月定例会の公式資料に議第39号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第83号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第83号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-18",
+      "bill_id": "kakegawa-r8-june-18",
       "level": "normal",
-      "summary": "「学習者用端末の取得について」は、令和8年6月定例会の公式資料に議第40号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「学習者用端末の取得について」は、令和8年6月定例会の公式資料に議第40号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第84号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第84号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-19",
+      "bill_id": "kakegawa-r8-june-19",
       "level": "normal",
-      "summary": "「令和７年度一般会計予算の繰越明許費に係る繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第３号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度一般会計予算の繰越明許費に係る繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第３号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第85号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第85号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-20",
+      "bill_id": "kakegawa-r8-june-20",
       "level": "normal",
-      "summary": "「令和７年度港湾事業特別会計予算の繰越明許費に係る繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第４号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度港湾事業特別会計予算の繰越明許費に係る繰越計算書の報告について」は、令和8年6月定例会の公式資料に報第４号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第86号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第86号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-21",
+      "bill_id": "kakegawa-r8-june-21",
       "level": "normal",
-      "summary": "「令和７年度焼津市水道事業会計予算の繰越しについて」は、令和8年6月定例会の公式資料に報第５号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市水道事業会計予算の繰越しについて」は、令和8年6月定例会の公式資料に報第５号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第87号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第87号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-22",
+      "bill_id": "kakegawa-r8-june-22",
       "level": "normal",
-      "summary": "「令和７年度焼津市公共下水道事業会計予算の繰越しについて」は、令和8年6月定例会の公式資料に報第６号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市公共下水道事業会計予算の繰越しについて」は、令和8年6月定例会の公式資料に報第６号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第88号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第88号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-23",
+      "bill_id": "kakegawa-r8-june-23",
       "level": "normal",
-      "summary": "「焼津市土地開発公社の令和８年度事業計画について」は、令和8年6月定例会の公式資料に報第７号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市土地開発公社の令和８年度事業計画について」は、令和8年6月定例会の公式資料に報第７号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第89号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第89号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-24",
+      "bill_id": "kakegawa-r8-june-24",
       "level": "normal",
-      "summary": "「一般財団法人焼津市勤労者福祉サービスセンターの令和７年度決算状況及び令和８年度事業計画について」は、令和8年6月定例会の公式資料に報第８号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「一般財団法人焼津市勤労者福祉サービスセンターの令和７年度決算状況及び令和８年度事業計画について」は、令和8年6月定例会の公式資料に報第８号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第90号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第90号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-25",
+      "bill_id": "kakegawa-r8-june-25",
       "level": "normal",
-      "summary": "「専決処分事件の報告について（令和６年度焼津市豊田地域交流拠点施設建設工事（建築工事）（債務負担行為）請負契約の一部を変更する契約の締結について）」は、令和8年6月定例会の公式資料に報第９号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告について（令和６年度焼津市豊田地域交流拠点施設建設工事（建築工事）（債務負担行為）請負契約の一部を変更する契約の締結について）」は、令和8年6月定例会の公式資料に報第９号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第91号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第91号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-26",
+      "bill_id": "kakegawa-r8-june-26",
       "level": "normal",
-      "summary": "「専決処分事件の報告について（道路管理瑕疵による構築物破損事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第10号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告について（道路管理瑕疵による構築物破損事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第10号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第92号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第92号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-27",
+      "bill_id": "kakegawa-r8-june-27",
       "level": "normal",
-      "summary": "「専決処分事件の報告について（道路管理瑕疵による構築物破損事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第11号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告について（道路管理瑕疵による構築物破損事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第11号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第93号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第93号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-28",
+      "bill_id": "kakegawa-r8-june-28",
       "level": "normal",
-      "summary": "「専決処分事件の報告について（道路管理瑕疵による自動車破損事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第12号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告について（道路管理瑕疵による自動車破損事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第12号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第94号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第94号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-29",
+      "bill_id": "kakegawa-r8-june-29",
       "level": "normal",
-      "summary": "「専決処分事件の報告について（損害賠償の額の決定について）」は、令和8年6月定例会の公式資料に報第13号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告について（損害賠償の額の決定について）」は、令和8年6月定例会の公式資料に報第13号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第95号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第95号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-30",
+      "bill_id": "kakegawa-r8-june-30",
       "level": "normal",
-      "summary": "「専決処分事件の報告について（道路管理瑕疵による自動車破損事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第14号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告について（道路管理瑕疵による自動車破損事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第14号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第96号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第96号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-31",
+      "bill_id": "kakegawa-r8-june-31",
       "level": "normal",
-      "summary": "「専決処分事件の報告について（道路管理瑕疵による自動車破損事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第15号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告について（道路管理瑕疵による自動車破損事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第15号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「令和８年度掛川市一般会計補正予算（第２号）について」は、令和8年第2回（6月）定例会の公式資料に議案第97号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市一般会計補正予算（第２号）について」は、令和8年第2回（6月）定例会の公式資料に議案第97号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-32",
+      "bill_id": "kakegawa-r8-june-32",
       "level": "normal",
-      "summary": "「株式会社焼津水産振興センターの令和７年度事業報告及び令和８年度事業計画について」は、令和8年6月定例会の公式資料に報第16号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「株式会社焼津水産振興センターの令和７年度事業報告及び令和８年度事業計画について」は、令和8年6月定例会の公式資料に報第16号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「令和７年度掛川市一般会計繰越明許費の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第１号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市一般会計繰越明許費の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第１号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-33",
+      "bill_id": "kakegawa-r8-june-33",
       "level": "normal",
-      "summary": "「専決処分事件の報告について（構築物破損事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第17号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告について（構築物破損事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第17号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「令和７年度掛川市一般会計事故繰越しの報告について」は、令和8年第2回（6月）定例会の公式資料に報告第２号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市一般会計事故繰越しの報告について」は、令和8年第2回（6月）定例会の公式資料に報告第２号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-34",
+      "bill_id": "kakegawa-r8-june-34",
       "level": "normal",
-      "summary": "「専決処分事件の報告について（交通事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第18号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告について（交通事故に起因する損害賠償事件について）」は、令和8年6月定例会の公式資料に報第18号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「令和７年度掛川市水道事業会計予算繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第３号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市水道事業会計予算繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第３号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-35",
+      "bill_id": "kakegawa-r8-june-35",
       "level": "normal",
-      "summary": "「令和８年２月分例月出納検査報告書」は、令和8年6月定例会の公式資料に焼154－5024号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年２月分例月出納検査報告書」は、令和8年6月定例会の公式資料に焼154－5024号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「令和７年度掛川市公共下水道事業会計予算繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第４号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市公共下水道事業会計予算繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第４号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-36",
+      "bill_id": "kakegawa-r8-june-36",
       "level": "normal",
-      "summary": "「令和８年３月分例月出納検査報告書」は、令和8年6月定例会の公式資料に焼154－９号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年３月分例月出納検査報告書」は、令和8年6月定例会の公式資料に焼154－９号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「「物価高騰等に対応した中小企業・小規模事業者への緊急支援を求める意見書」の提出について」は、令和8年第2回（6月）定例会の公式資料に議発第5号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「「物価高騰等に対応した中小企業・小規模事業者への緊急支援を求める意見書」の提出について」は、令和8年第2回（6月）定例会の公式資料に議発第5号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-37",
+      "bill_id": "kakegawa-r8-june-37",
       "level": "normal",
-      "summary": "「令和８年４月分例月出納検査結果報告書」は、令和8年6月定例会の公式資料に焼154－23号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年４月分例月出納検査結果報告書」は、令和8年6月定例会の公式資料に焼154－23号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「宿泊税検討特別委員会の設置について」は、令和8年第2回（6月）定例会の公式資料に議発第6号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「宿泊税検討特別委員会の設置について」は、令和8年第2回（6月）定例会の公式資料に議発第6号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-june-38",
+      "bill_id": "kakegawa-r8-june-38",
       "level": "normal",
-      "summary": "「非核三原則の堅持を求める意見書（案）」は、令和8年6月定例会の公式資料に発議案第４号として掲載されています。結果は「賛成多数 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「非核三原則の堅持を求める意見書（案）」は、令和8年6月定例会の公式資料に発議案第４号として掲載されています。結果は「賛成多数 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20260626singikekka.pdf"
+      "summary": "「経済状況悪化が進行する中で、市内中小事業者への支援を求める請願」は、令和8年第2回（6月）定例会の公式資料に請願第1号として掲載されています。結果は「不採択（賛成4・反対16）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「経済状況悪化が進行する中で、市内中小事業者への支援を求める請願」は、令和8年第2回（6月）定例会の公式資料に請願第1号として掲載されています。結果は「不採択（賛成4・反対16）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-01",
+      "bill_id": "kakegawa-r8-june-39",
       "level": "normal",
-      "summary": "「令和７年度焼津市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第17号として掲載されています。結果は「賛成多数（賛成17・反対2） 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第17号として掲載されています。結果は「賛成多数（賛成17・反対2） 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情」は、令和8年第2回（6月）定例会の公式資料に陳情第1号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情」は、令和8年第2回（6月）定例会の公式資料に陳情第1号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-02",
+      "bill_id": "kakegawa-r8-aug-01",
       "level": "normal",
-      "summary": "「令和７年度焼津市し尿処理事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第18号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市し尿処理事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第18号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市一般会計補正予算（第３号）について」は、令和8年第3回（8月）定例会の公式資料に議案第98号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市一般会計補正予算（第３号）について」は、令和8年第3回（8月）定例会の公式資料に議案第98号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-03",
+      "bill_id": "kakegawa-r8-aug-02",
       "level": "normal",
-      "summary": "「令和７年度焼津市土地取得事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第19号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市土地取得事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第19号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市国民健康保険特別会計補正予算（第２号）について」は、令和8年第3回（8月）定例会の公式資料に議案第99号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市国民健康保険特別会計補正予算（第２号）について」は、令和8年第3回（8月）定例会の公式資料に議案第99号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-04",
+      "bill_id": "kakegawa-r8-aug-03",
       "level": "normal",
-      "summary": "「令和７年度焼津市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第20号として掲載されています。結果は「賛成多数（賛成17・反対2） 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市国民健康保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第20号として掲載されています。結果は「賛成多数（賛成17・反対2） 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市後期高齢者医療保険特別会計補正予算（第１号）について」は、令和8年第3回（8月）定例会の公式資料に議案第100号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市後期高齢者医療保険特別会計補正予算（第１号）について」は、令和8年第3回（8月）定例会の公式資料に議案第100号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-05",
+      "bill_id": "kakegawa-r8-aug-04",
       "level": "normal",
-      "summary": "「令和７年度焼津市温泉事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第21号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市温泉事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第21号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市介護保険特別会計補正予算（第１号）について」は、令和8年第3回（8月）定例会の公式資料に議案第101号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市介護保険特別会計補正予算（第１号）について」は、令和8年第3回（8月）定例会の公式資料に議案第101号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-06",
+      "bill_id": "kakegawa-r8-aug-05",
       "level": "normal",
-      "summary": "「令和７年度焼津市駐車場事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第22号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市駐車場事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第22号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「掛川市スポーツ施設条例の一部改正について」は、令和8年第3回（8月）定例会の公式資料に議案第102号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市スポーツ施設条例の一部改正について」は、令和8年第3回（8月）定例会の公式資料に議案第102号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-07",
+      "bill_id": "kakegawa-r8-aug-06",
       "level": "normal",
-      "summary": "「令和７年度焼津市介護保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第23号として掲載されています。結果は「賛成多数（賛成17・反対2） 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市介護保険事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第23号として掲載されています。結果は「賛成多数（賛成17・反対2） 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「掛川市消防団員等公務災害補償条例の一部改正について」は、令和8年第3回（8月）定例会の公式資料に議案第103号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市消防団員等公務災害補償条例の一部改正について」は、令和8年第3回（8月）定例会の公式資料に議案第103号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-08",
+      "bill_id": "kakegawa-r8-aug-07",
       "level": "normal",
-      "summary": "「令和７年度焼津市後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第24号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市後期高齢者医療事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第24号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「掛川市道路線の認定について」は、令和8年第3回（8月）定例会の公式資料に議案第104号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市道路線の認定について」は、令和8年第3回（8月）定例会の公式資料に議案第104号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-09",
+      "bill_id": "kakegawa-r8-aug-08",
       "level": "normal",
-      "summary": "「令和７年度焼津市港湾事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第25号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市港湾事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第25号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度掛川市水道事業会計剰余金の処分について」は、令和8年第3回（8月）定例会の公式資料に議案第105号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市水道事業会計剰余金の処分について」は、令和8年第3回（8月）定例会の公式資料に議案第105号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-10",
+      "bill_id": "kakegawa-r8-aug-09",
       "level": "normal",
-      "summary": "「令和７年度焼津市水道事業会計決算認定及び剰余金処分案について」は、令和8年9月定例会の公式資料に認第26号として掲載されています。結果は「賛成多数（賛成17・反対2） 認定及び原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市水道事業会計決算認定及び剰余金処分案について」は、令和8年9月定例会の公式資料に認第26号として掲載されています。結果は「賛成多数（賛成17・反対2） 認定及び原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度掛川市公共下水道事業会計剰余金の処分について」は、令和8年第3回（8月）定例会の公式資料に議案第106号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市公共下水道事業会計剰余金の処分について」は、令和8年第3回（8月）定例会の公式資料に議案第106号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-11",
+      "bill_id": "kakegawa-r8-aug-10",
       "level": "normal",
-      "summary": "「令和７年度焼津市病院事業会計決算認定について」は、令和8年9月定例会の公式資料に認第27号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市病院事業会計決算認定について」は、令和8年9月定例会の公式資料に認第27号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回（8月）定例会の公式資料に議案第107号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回（8月）定例会の公式資料に議案第107号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-12",
+      "bill_id": "kakegawa-r8-aug-11",
       "level": "normal",
-      "summary": "「令和７年度焼津市公共下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に認第28号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市公共下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に認第28号として掲載されています。結果は「全会一致 認定」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度掛川市一般会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第１号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市一般会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第１号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-13",
+      "bill_id": "kakegawa-r8-aug-12",
       "level": "normal",
-      "summary": "「専決処分事件の報告及び承認について（令和８年度焼津市一般会計補正予算（第３号））」は、令和8年9月定例会の公式資料に認第29号として掲載されています。結果は「全会一致 承認」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告及び承認について（令和８年度焼津市一般会計補正予算（第３号））」は、令和8年9月定例会の公式資料に認第29号として掲載されています。結果は「全会一致 承認」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度掛川市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第２号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第２号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-14",
+      "bill_id": "kakegawa-r8-aug-13",
       "level": "normal",
-      "summary": "「焼津市教育委員会委員の任命について（増田澄浩氏・新任）」は、令和8年9月定例会の公式資料に認第30号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市教育委員会委員の任命について（増田澄浩氏・新任）」は、令和8年9月定例会の公式資料に認第30号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度掛川市後期高齢者医療保険特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第３号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市後期高齢者医療保険特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第３号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-15",
+      "bill_id": "kakegawa-r8-aug-14",
       "level": "normal",
-      "summary": "「令和８年度焼津市一般会計補正予算（第４号）案」は、令和8年9月定例会の公式資料に議第41号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度焼津市一般会計補正予算（第４号）案」は、令和8年9月定例会の公式資料に議第41号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度掛川市介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第４号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第４号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-16",
+      "bill_id": "kakegawa-r8-aug-15",
       "level": "normal",
-      "summary": "「令和８年度焼津市介護保険事業特別会計補正予算（第１号）案」は、令和8年9月定例会の公式資料に議第42号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度焼津市介護保険事業特別会計補正予算（第１号）案」は、令和8年9月定例会の公式資料に議第42号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度掛川市公共用地取得特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第５号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市公共用地取得特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第５号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-17",
+      "bill_id": "kakegawa-r8-aug-16",
       "level": "normal",
-      "summary": "「令和８年度焼津市港湾事業特別会計補正予算（第１号）案」は、令和8年9月定例会の公式資料に議第43号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度焼津市港湾事業特別会計補正予算（第１号）案」は、令和8年9月定例会の公式資料に議第43号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度掛川駅周辺施設管理特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第６号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川駅周辺施設管理特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第６号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-18",
+      "bill_id": "kakegawa-r8-aug-17",
       "level": "normal",
-      "summary": "「焼津市監査委員条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第44号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市監査委員条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第44号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度上西郷財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度上西郷財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-19",
+      "bill_id": "kakegawa-r8-aug-18",
       "level": "normal",
-      "summary": "「焼津市認可地縁団体印鑑条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第45号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市認可地縁団体印鑑条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第45号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度桜木財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度桜木財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-20",
+      "bill_id": "kakegawa-r8-aug-19",
       "level": "normal",
-      "summary": "「焼津市税条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第46号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市税条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第46号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度東山財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度東山財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-21",
+      "bill_id": "kakegawa-r8-aug-20",
       "level": "normal",
-      "summary": "「焼津市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第47号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第47号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度佐束財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第10号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度佐束財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第10号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-22",
+      "bill_id": "kakegawa-r8-aug-21",
       "level": "normal",
-      "summary": "「焼津市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第48号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第48号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度倉真財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第11号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度倉真財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第11号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-23",
+      "bill_id": "kakegawa-r8-aug-22",
       "level": "normal",
-      "summary": "「焼津市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第49号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第49号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度掛川市水道事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第12号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市水道事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第12号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-24",
+      "bill_id": "kakegawa-r8-aug-23",
       "level": "normal",
-      "summary": "「焼津市病院事業の設置等に関する条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第50号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市病院事業の設置等に関する条例の一部を改正する条例の制定について」は、令和8年9月定例会の公式資料に議第50号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度掛川市簡易水道事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第13号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市簡易水道事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第13号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-25",
+      "bill_id": "kakegawa-r8-aug-24",
       "level": "normal",
-      "summary": "「衛生車（バキューム車）の取得について」は、令和8年9月定例会の公式資料に議第51号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「衛生車（バキューム車）の取得について」は、令和8年9月定例会の公式資料に議第51号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度掛川市公共下水道事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第14号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市公共下水道事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第14号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-26",
+      "bill_id": "kakegawa-r8-aug-25",
       "level": "normal",
-      "summary": "「焼津市道路線の認定について」は、令和8年9月定例会の公式資料に議第52号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市道路線の認定について」は、令和8年9月定例会の公式資料に議第52号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度掛川市農業集落排水事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第15号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市農業集落排水事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第15号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-27",
+      "bill_id": "kakegawa-r8-aug-26",
       "level": "normal",
-      "summary": "「焼津市道路線の変更について」は、令和8年9月定例会の公式資料に議第53号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市道路線の変更について」は、令和8年9月定例会の公式資料に議第53号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和７年度掛川市浄化槽市町村設置推進事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第16号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度掛川市浄化槽市町村設置推進事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第16号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-28",
+      "bill_id": "kakegawa-r8-aug-27",
       "level": "normal",
-      "summary": "「令和８年度焼津市一般会計補正予算（第５号）案」は、令和8年9月定例会の公式資料に議第54号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度焼津市一般会計補正予算（第５号）案」は、令和8年9月定例会の公式資料に議第54号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「健全化判断比率の報告について」は、令和8年第3回（8月）定例会の公式資料に報告第５号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「健全化判断比率の報告について」は、令和8年第3回（8月）定例会の公式資料に報告第５号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-29",
+      "bill_id": "kakegawa-r8-aug-28",
       "level": "normal",
-      "summary": "「令和７年度焼津市土地開発公社の決算状況について」は、令和8年9月定例会の公式資料に報第19号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度焼津市土地開発公社の決算状況について」は、令和8年9月定例会の公式資料に報第19号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「資金不足比率の報告について」は、令和8年第3回（8月）定例会の公式資料に報告第６号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「資金不足比率の報告について」は、令和8年第3回（8月）定例会の公式資料に報告第６号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-30",
+      "bill_id": "kakegawa-r8-aug-29",
       "level": "normal",
-      "summary": "「令和７年度の焼津市の財政の健全化に関する比率の報告について」は、令和8年9月定例会の公式資料に報第20号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度の焼津市の財政の健全化に関する比率の報告について」は、令和8年9月定例会の公式資料に報第20号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「「学校給食費の負担軽減の拡充及び財源措置の充実を求める意見書」の提出について」は、令和8年第3回（8月）定例会の公式資料に議発第７号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「「学校給食費の負担軽減の拡充及び財源措置の充実を求める意見書」の提出について」は、令和8年第3回（8月）定例会の公式資料に議発第７号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-31",
+      "bill_id": "kakegawa-r8-aug-30",
       "level": "normal",
-      "summary": "「私債権の放棄について」は、令和8年9月定例会の公式資料に報第21号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「私債権の放棄について」は、令和8年9月定例会の公式資料に報第21号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「非核三原則の堅持を求める意見書提出を求める請願書」は、令和8年第3回（8月）定例会の公式資料に請願第２号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「非核三原則の堅持を求める意見書提出を求める請願書」は、令和8年第3回（8月）定例会の公式資料に請願第２号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-32",
+      "bill_id": "kakegawa-r8-nov-01",
       "level": "normal",
-      "summary": "「令和８年５月分例月出納検査結果報告書」は、令和8年9月定例会の公式資料に焼154－39号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年５月分例月出納検査結果報告書」は、令和8年9月定例会の公式資料に焼154－39号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市一般会計補正予算（第４号）について」は、令和8年第4回（11月）定例会の公式資料に議案第108号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市一般会計補正予算（第４号）について」は、令和8年第4回（11月）定例会の公式資料に議案第108号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-33",
+      "bill_id": "kakegawa-r8-nov-02",
       "level": "normal",
-      "summary": "「令和８年６月分例月出納検査結果報告書」は、令和8年9月定例会の公式資料に焼154－45号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年６月分例月出納検査結果報告書」は、令和8年9月定例会の公式資料に焼154－45号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市一般会計補正予算（第５号）について」は、令和8年第4回（11月）定例会の公式資料に議案第109号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市一般会計補正予算（第５号）について」は、令和8年第4回（11月）定例会の公式資料に議案第109号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-34",
+      "bill_id": "kakegawa-r8-nov-03",
       "level": "normal",
-      "summary": "「令和８年７月分例月出納検査結果報告書」は、令和8年9月定例会の公式資料に焼154－61号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年７月分例月出納検査結果報告書」は、令和8年9月定例会の公式資料に焼154－61号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市国民健康保険特別会計補正予算（第３号）について」は、令和8年第4回（11月）定例会の公式資料に議案第110号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市国民健康保険特別会計補正予算（第３号）について」は、令和8年第4回（11月）定例会の公式資料に議案第110号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-sept-35",
+      "bill_id": "kakegawa-r8-nov-04",
       "level": "normal",
-      "summary": "「令和８年８月分例月出納検査結果報告書」は、令和8年9月定例会の公式資料に焼154－66号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年８月分例月出納検査結果報告書」は、令和8年9月定例会の公式資料に焼154－66号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261005shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市後期高齢者医療保険特別会計補正予算（第２号）について」は、令和8年第4回（11月）定例会の公式資料に議案第111号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市後期高齢者医療保険特別会計補正予算（第２号）について」は、令和8年第4回（11月）定例会の公式資料に議案第111号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-01",
+      "bill_id": "kakegawa-r8-nov-05",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（鶴橋俊次氏・再任）」は、令和8年11月定例会の公式資料に認第31号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（鶴橋俊次氏・再任）」は、令和8年11月定例会の公式資料に認第31号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市介護保険特別会計補正予算（第２号）について」は、令和8年第4回（11月）定例会の公式資料に議案第112号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市介護保険特別会計補正予算（第２号）について」は、令和8年第4回（11月）定例会の公式資料に議案第112号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-02",
+      "bill_id": "kakegawa-r8-nov-06",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（柗村輝夫氏・再任）」は、令和8年11月定例会の公式資料に認第32号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（柗村輝夫氏・再任）」は、令和8年11月定例会の公式資料に認第32号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市水道事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第113号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市水道事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第113号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-03",
+      "bill_id": "kakegawa-r8-nov-07",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（池谷めぐみ氏・新任）」は、令和8年11月定例会の公式資料に認第33号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（池谷めぐみ氏・新任）」は、令和8年11月定例会の公式資料に認第33号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市水道事業会計補正予算（第２号）について」は、令和8年第4回（11月）定例会の公式資料に議案第114号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市水道事業会計補正予算（第２号）について」は、令和8年第4回（11月）定例会の公式資料に議案第114号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-04",
+      "bill_id": "kakegawa-r8-nov-08",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（増田龍治氏・再任）」は、令和8年11月定例会の公式資料に認第34号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（増田龍治氏・再任）」は、令和8年11月定例会の公式資料に認第34号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市簡易水道事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第115号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市簡易水道事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第115号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-05",
+      "bill_id": "kakegawa-r8-nov-09",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（石田芳雄氏・再任）」は、令和8年11月定例会の公式資料に認第35号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（石田芳雄氏・再任）」は、令和8年11月定例会の公式資料に認第35号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市公共下水道事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第116号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市公共下水道事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第116号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-06",
+      "bill_id": "kakegawa-r8-nov-10",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（美澤昭二氏・新任）」は、令和8年11月定例会の公式資料に認第36号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（美澤昭二氏・新任）」は、令和8年11月定例会の公式資料に認第36号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市農業集落排水事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第117号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市農業集落排水事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第117号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-07",
+      "bill_id": "kakegawa-r8-nov-11",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（西尾雅志氏・再任）」は、令和8年11月定例会の公式資料に認第37号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（西尾雅志氏・再任）」は、令和8年11月定例会の公式資料に認第37号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「令和８年度掛川市浄化槽市町村設置推進事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第118号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度掛川市浄化槽市町村設置推進事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第118号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-08",
+      "bill_id": "kakegawa-r8-nov-12",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（川村和徳氏・新任）」は、令和8年11月定例会の公式資料に認第38号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（川村和徳氏・新任）」は、令和8年11月定例会の公式資料に認第38号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「掛川市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第119号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第119号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-09",
+      "bill_id": "kakegawa-r8-nov-13",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（村松章氏・再任）」は、令和8年11月定例会の公式資料に認第39号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（村松章氏・再任）」は、令和8年11月定例会の公式資料に認第39号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「掛川市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第120号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第120号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-10",
+      "bill_id": "kakegawa-r8-nov-14",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（横山文哉氏・再任）」は、令和8年11月定例会の公式資料に認第40号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（横山文哉氏・再任）」は、令和8年11月定例会の公式資料に認第40号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「掛川市教育長の給与及び勤務時間等に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第121号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市教育長の給与及び勤務時間等に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第121号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-11",
+      "bill_id": "kakegawa-r8-nov-15",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（桜井亮平氏・再任）」は、令和8年11月定例会の公式資料に認第41号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（桜井亮平氏・再任）」は、令和8年11月定例会の公式資料に認第41号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「掛川市職員の給与に関する条例及び掛川市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第122号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市職員の給与に関する条例及び掛川市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第122号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-12",
+      "bill_id": "kakegawa-r8-nov-16",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（野田脩氏・新任）」は、令和8年11月定例会の公式資料に認第42号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（野田脩氏・新任）」は、令和8年11月定例会の公式資料に認第42号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「掛川市職員の特殊勤務手当に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第123号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市職員の特殊勤務手当に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第123号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-13",
+      "bill_id": "kakegawa-r8-nov-17",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（石間勝己氏・新任）」は、令和8年11月定例会の公式資料に認第43号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（石間勝己氏・新任）」は、令和8年11月定例会の公式資料に認第43号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「掛川市認可地縁団体印鑑条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第124号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市認可地縁団体印鑑条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第124号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-14",
+      "bill_id": "kakegawa-r8-nov-18",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（有谷歳幸氏・再任）」は、令和8年11月定例会の公式資料に認第44号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（有谷歳幸氏・再任）」は、令和8年11月定例会の公式資料に認第44号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「掛川市立学校設置条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第125号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市立学校設置条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第125号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-15",
+      "bill_id": "kakegawa-r8-nov-19",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（梅原利浩氏・再任）」は、令和8年11月定例会の公式資料に認第45号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（梅原利浩氏・再任）」は、令和8年11月定例会の公式資料に認第45号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年第4回（11月）定例会の公式資料に議案第126号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年第4回（11月）定例会の公式資料に議案第126号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-16",
+      "bill_id": "kakegawa-r8-nov-20",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（藁科光生氏・再任）」は、令和8年11月定例会の公式資料に認第46号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（藁科光生氏・再任）」は、令和8年11月定例会の公式資料に認第46号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「公の施設の指定管理者の指定について（掛川市清水邸）」は、令和8年第4回（11月）定例会の公式資料に議案第127号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公の施設の指定管理者の指定について（掛川市清水邸）」は、令和8年第4回（11月）定例会の公式資料に議案第127号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-17",
+      "bill_id": "kakegawa-r8-nov-21",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（深津三郎氏・再任）」は、令和8年11月定例会の公式資料に認第47号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（深津三郎氏・再任）」は、令和8年11月定例会の公式資料に認第47号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「公の施設の指定管理者の指定について（掛川市スポーツ施設）」は、令和8年第4回（11月）定例会の公式資料に議案第128号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公の施設の指定管理者の指定について（掛川市スポーツ施設）」は、令和8年第4回（11月）定例会の公式資料に議案第128号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-18",
+      "bill_id": "kakegawa-r8-nov-22",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（吉田とり氏・再任）」は、令和8年11月定例会の公式資料に認第48号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（吉田とり氏・再任）」は、令和8年11月定例会の公式資料に認第48号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「公の施設の指定管理者の指定について（掛川市再開発住宅）」は、令和8年第4回（11月）定例会の公式資料に議案第129号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公の施設の指定管理者の指定について（掛川市再開発住宅）」は、令和8年第4回（11月）定例会の公式資料に議案第129号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-19",
+      "bill_id": "kakegawa-r8-nov-23",
       "level": "normal",
-      "summary": "「焼津市農業委員会委員の任命について（内田宏氏・再任）」は、令和8年11月定例会の公式資料に認第49号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市農業委員会委員の任命について（内田宏氏・再任）」は、令和8年11月定例会の公式資料に認第49号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「公の施設の指定管理者の指定について（掛川市住環境整備モデル住宅）」は、令和8年第4回（11月）定例会の公式資料に議案第130号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公の施設の指定管理者の指定について（掛川市住環境整備モデル住宅）」は、令和8年第4回（11月）定例会の公式資料に議案第130号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-20",
+      "bill_id": "kakegawa-r8-nov-24",
       "level": "normal",
-      "summary": "「人権擁護委員候補者の推薦について（小長谷弥生氏・再任）」は、令和8年11月定例会の公式資料に認第50号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員候補者の推薦について（小長谷弥生氏・再任）」は、令和8年11月定例会の公式資料に認第50号として掲載されています。結果は「全会一致 同意」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「公の施設の指定管理者の指定について（遠州南部とうもんの里総合案内所）」は、令和8年第4回（11月）定例会の公式資料に議案第131号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公の施設の指定管理者の指定について（遠州南部とうもんの里総合案内所）」は、令和8年第4回（11月）定例会の公式資料に議案第131号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-21",
+      "bill_id": "kakegawa-r8-nov-25",
       "level": "normal",
-      "summary": "「令和８年度焼津市一般会計補正予算（第６号）案」は、令和8年11月定例会の公式資料に議第55号として掲載されています。結果は「賛成多数（賛成16・反対3） 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度焼津市一般会計補正予算（第６号）案」は、令和8年11月定例会の公式資料に議第55号として掲載されています。結果は「賛成多数（賛成16・反対3） 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「掛川市議会の保有する個人情報の保護に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議発第8号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「掛川市議会の保有する個人情報の保護に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議発第8号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-22",
+      "bill_id": "kakegawa-r8-nov-26",
       "level": "normal",
-      "summary": "「令和８年度焼津市し尿処理事業特別会計補正予算（第１号）案」は、令和8年11月定例会の公式資料に議第56号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度焼津市し尿処理事業特別会計補正予算（第１号）案」は、令和8年11月定例会の公式資料に議第56号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「「要支援１」を令和９年度より“従前（介護保険）相当サービス”の対象から外すことの撤回を求める請願書」は、令和8年第4回（11月）定例会の公式資料に請願第3号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「「要支援１」を令和９年度より“従前（介護保険）相当サービス”の対象から外すことの撤回を求める請願書」は、令和8年第4回（11月）定例会の公式資料に請願第3号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-23",
+      "bill_id": "kakegawa-r8-nov-27",
       "level": "normal",
-      "summary": "「令和８年度焼津市国民健康保険事業特別会計補正予算（第１号）案」は、令和8年11月定例会の公式資料に議第57号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度焼津市国民健康保険事業特別会計補正予算（第１号）案」は、令和8年11月定例会の公式資料に議第57号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「国民健康保険税の引き下げを含めた見直しを求める請願書」は、令和8年第4回（11月）定例会の公式資料に請願第4号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「国民健康保険税の引き下げを含めた見直しを求める請願書」は、令和8年第4回（11月）定例会の公式資料に請願第4号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     },
     {
-      "bill_id": "yaizu-r8-nov-24",
+      "bill_id": "kakegawa-r8-nov-28",
       "level": "normal",
-      "summary": "「令和８年度焼津市温泉事業特別会計補正予算（第１号）案」は、令和8年11月定例会の公式資料に議第58号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度焼津市温泉事業特別会計補正予算（第１号）案」は、令和8年11月定例会の公式資料に議第58号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-25",
-      "level": "normal",
-      "summary": "「令和８年度焼津市駐車場事業特別会計補正予算（第１号）案」は、令和8年11月定例会の公式資料に議第59号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度焼津市駐車場事業特別会計補正予算（第１号）案」は、令和8年11月定例会の公式資料に議第59号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-26",
-      "level": "normal",
-      "summary": "「令和８年度焼津市介護保険事業特別会計補正予算（第２号）案」は、令和8年11月定例会の公式資料に議第60号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度焼津市介護保険事業特別会計補正予算（第２号）案」は、令和8年11月定例会の公式資料に議第60号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-27",
-      "level": "normal",
-      "summary": "「令和８年度焼津市港湾事業特別会計補正予算（第２号）案」は、令和8年11月定例会の公式資料に議第61号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度焼津市港湾事業特別会計補正予算（第２号）案」は、令和8年11月定例会の公式資料に議第61号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-28",
-      "level": "normal",
-      "summary": "「令和８年度焼津市病院事業会計補正予算（第１号）案」は、令和8年11月定例会の公式資料に議第62号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度焼津市病院事業会計補正予算（第１号）案」は、令和8年11月定例会の公式資料に議第62号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-29",
-      "level": "normal",
-      "summary": "「焼津市一般職の任期付職員の採用等に関する条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第63号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市一般職の任期付職員の採用等に関する条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第63号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-30",
-      "level": "normal",
-      "summary": "「焼津市議員報酬等支給条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第64号として掲載されています。結果は「賛成多数（賛成16・反対3） 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市議員報酬等支給条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第64号として掲載されています。結果は「賛成多数（賛成16・反対3） 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-31",
-      "level": "normal",
-      "summary": "「焼津市特別職の職員の給与に関する条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第65号として掲載されています。結果は「賛成多数（賛成16・反対3） 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市特別職の職員の給与に関する条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第65号として掲載されています。結果は「賛成多数（賛成16・反対3） 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-32",
-      "level": "normal",
-      "summary": "「焼津市職員の給与に関する条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第66号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市職員の給与に関する条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第66号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-33",
-      "level": "normal",
-      "summary": "「焼津市廃棄物の処理及び清掃に関する条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第67号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市廃棄物の処理及び清掃に関する条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第67号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-34",
-      "level": "normal",
-      "summary": "「焼津市景観まちづくり条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第68号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市景観まちづくり条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第68号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-35",
-      "level": "normal",
-      "summary": "「焼津市病院事業管理者の給与等に関する条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第69号として掲載されています。結果は「賛成多数（賛成16・反対3） 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市病院事業管理者の給与等に関する条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に議第69号として掲載されています。結果は「賛成多数（賛成16・反対3） 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-36",
-      "level": "normal",
-      "summary": "「焼津市道路線の認定について」は、令和8年11月定例会の公式資料に議第70号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市道路線の認定について」は、令和8年11月定例会の公式資料に議第70号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-37",
-      "level": "normal",
-      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式資料に議第71号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式資料に議第71号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-38",
-      "level": "normal",
-      "summary": "「令和８・９・10年度焼津文化会館大規模改修工事（建築工事）（債務負担行為）請負契約の締結について」は、令和8年11月定例会の公式資料に議第72号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８・９・10年度焼津文化会館大規模改修工事（建築工事）（債務負担行為）請負契約の締結について」は、令和8年11月定例会の公式資料に議第72号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-39",
-      "level": "normal",
-      "summary": "「令和８・９・10年度焼津文化会館大規模改修工事（電気設備工事）（債務負担行為）請負契約の締結について」は、令和8年11月定例会の公式資料に議第73号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８・９・10年度焼津文化会館大規模改修工事（電気設備工事）（債務負担行為）請負契約の締結について」は、令和8年11月定例会の公式資料に議第73号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-40",
-      "level": "normal",
-      "summary": "「令和８・９・10年度焼津文化会館大規模改修工事（機械設備工事）（債務負担行為）請負契約の締結について」は、令和8年11月定例会の公式資料に議第74号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８・９・10年度焼津文化会館大規模改修工事（機械設備工事）（債務負担行為）請負契約の締結について」は、令和8年11月定例会の公式資料に議第74号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-41",
-      "level": "normal",
-      "summary": "「令和８・９年度焼津文化会館大規模改修工事（防水・外壁工事）（債務負担行為）請負契約の締結について」は、令和8年11月定例会の公式資料に議第75号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８・９年度焼津文化会館大規模改修工事（防水・外壁工事）（債務負担行為）請負契約の締結について」は、令和8年11月定例会の公式資料に議第75号として掲載されています。結果は「全会一致 可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-42",
-      "level": "normal",
-      "summary": "「専決処分事件の報告について（焼津市役所大井川庁舎改修工事（建築工事）（債務負担）請負契約の一部を変更する契約の締結について）」は、令和8年11月定例会の公式資料に報第22号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告について（焼津市役所大井川庁舎改修工事（建築工事）（債務負担）請負契約の一部を変更する契約の締結について）」は、令和8年11月定例会の公式資料に報第22号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-43",
-      "level": "normal",
-      "summary": "「専決処分事件の報告について（構築物破損事故に起因する損害賠償事件について）」は、令和8年11月定例会の公式資料に報第23号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告について（構築物破損事故に起因する損害賠償事件について）」は、令和8年11月定例会の公式資料に報第23号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-44",
-      "level": "normal",
-      "summary": "「専決処分事件の報告について（道路管理瑕疵による自動車破損事故に起因する損害賠償事件について）」は、令和8年11月定例会の公式資料に報第24号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告について（道路管理瑕疵による自動車破損事故に起因する損害賠償事件について）」は、令和8年11月定例会の公式資料に報第24号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-45",
-      "level": "normal",
-      "summary": "「専決処分事件の報告について（浄化槽破損事故に起因する損害賠償事件について）」は、令和8年11月定例会の公式資料に報第25号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分事件の報告について（浄化槽破損事故に起因する損害賠償事件について）」は、令和8年11月定例会の公式資料に報第25号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-46",
-      "level": "normal",
-      "summary": "「令和８年度焼津市教育委員会事業評価報告書（令和７年度事業）」は、令和8年11月定例会の公式資料に焼111－130号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度焼津市教育委員会事業評価報告書（令和７年度事業）」は、令和8年11月定例会の公式資料に焼111－130号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-47",
-      "level": "normal",
-      "summary": "「令和８年９月分例月出納検査結果報告書」は、令和8年11月定例会の公式資料に焼154－72号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年９月分例月出納検査結果報告書」は、令和8年11月定例会の公式資料に焼154－72号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-48",
-      "level": "normal",
-      "summary": "「令和８年10月分例月出納検査結果報告書」は、令和8年11月定例会の公式資料に焼154－79号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年10月分例月出納検査結果報告書」は、令和8年11月定例会の公式資料に焼154－79号として掲載されています。結果は「了承」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
-    },
-    {
-      "bill_id": "yaizu-r8-nov-49",
-      "level": "normal",
-      "summary": "「焼津市議会個人情報保護条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に発議案第５号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「焼津市議会個人情報保護条例の一部を改正する条例の制定について」は、令和8年11月定例会の公式資料に発議案第５号として掲載されています。結果は「全会一致 原案可決」です。公式資料（焼津市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.yaizu.lg.jp/documents/2537/20261218shinngikeltuka.pdf"
+      "summary": "「全ての小中学校の体育館にエアコンを設置し、学校体育館が子ども達の健やかな成長を保障し、緊急時の市民の生命・健康を守る施設となるよう整備することを求める請願書」は、令和8年第4回（11月）定例会の公式資料に請願第5号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「全ての小中学校の体育館にエアコンを設置し、学校体育館が子ども達の健やかな成長を保障し、緊急時の市民の生命・健康を守る施設となるよう整備することを求める請願書」は、令和8年第4回（11月）定例会の公式資料に請願第5号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "深田ゆり子",
-      "faction": "日本共産党市議会議員団",
+      "member_name": "山田正彦",
+      "faction": "創世会",
       "topics": [
-        "質問項目は目視転記待ち（やいづ議会だよりNo.184掲載分）"
+        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "http://www.city.yaizu.lg.jp/documents/21039/n184_7_12.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "鈴木まゆみ",
-      "faction": null,
+      "member_name": "安田彰",
+      "faction": "創世会",
       "topics": [
-        "質問項目は目視転記待ち（やいづ議会だよりNo.184掲載分）"
+        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "http://www.city.yaizu.lg.jp/documents/21039/n184_7_12.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "池谷和正",
-      "faction": "凌雲の会",
+      "member_name": "窪野愛子",
+      "faction": "市民のこえ",
       "topics": [
-        "質問項目は目視転記待ち（やいづ議会だよりNo.184掲載分）"
+        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "http://www.city.yaizu.lg.jp/documents/21039/n184_7_12.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "四之宮慎一",
-      "faction": "凌雲の会",
+      "member_name": "勝川志保子",
+      "faction": "日本共産党議員団",
       "topics": [
-        "質問項目は目視転記待ち（やいづ議会だよりNo.184掲載分）"
+        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "http://www.city.yaizu.lg.jp/documents/21039/n184_7_12.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "杉田源太郎",
-      "faction": "日本共産党市議会議員団",
+      "member_name": "富田まゆみ",
+      "faction": "共に創る掛川",
       "topics": [
-        "質問項目は目視転記待ち（やいづ議会だよりNo.184掲載分）"
+        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "http://www.city.yaizu.lg.jp/documents/21039/n184_7_12.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "原崎洋一",
-      "faction": "自由みらい",
+      "member_name": "山下浩章",
+      "faction": "市民のこえ",
       "topics": [
-        "質問項目は目視転記待ち（やいづ議会だよりNo.184掲載分）"
+        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "http://www.city.yaizu.lg.jp/documents/21039/n184_7_12.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "秋山博子",
-      "faction": null,
+      "member_name": "川上志満",
+      "faction": "みんなの波",
       "topics": [
-        "質問項目は目視転記待ち（やいづ議会だよりNo.184掲載分）"
+        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "http://www.city.yaizu.lg.jp/documents/21039/n184_7_12.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "鈴木浩己",
-      "faction": "公明党議員団",
+      "member_name": "石川紀子",
+      "faction": "創世会",
       "topics": [
-        "質問項目は目視転記待ち（やいづ議会だよりNo.184掲載分）"
+        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "http://www.city.yaizu.lg.jp/documents/21039/n184_7_12.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-june",
-      "member_name": "井出哲哉",
-      "faction": "凌雲の会",
+      "member_name": "髙橋篤仁",
+      "faction": "創世会",
       "topics": [
-        "質問項目は目視転記待ち（やいづ議会だよりNo.184掲載分）"
+        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "http://www.city.yaizu.lg.jp/documents/21039/n184_7_12.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-june",
-      "member_name": "岡田光正",
-      "faction": null,
+      "member_name": "堀内宏樹",
+      "faction": "創世会",
       "topics": [
-        "質問項目は目視転記待ち（やいづ議会だよりNo.184掲載分）"
+        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "http://www.city.yaizu.lg.jp/documents/21039/n184_7_12.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
       "sort_order": 10
     },
     {
       "session_id": "r8-june",
-      "member_name": "藤岡雅哉",
-      "faction": null,
+      "member_name": "藤澤恭子",
+      "faction": "市民のこえ",
       "topics": [
-        "質問項目は目視転記待ち（やいづ議会だよりNo.184掲載分）"
+        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "http://www.city.yaizu.lg.jp/documents/21039/n184_7_12.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
       "sort_order": 11
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "鈴木まゆみ",
-      "faction": null,
+      "session_id": "r8-aug",
+      "member_name": "鈴木久裕",
+      "faction": "共に創る掛川",
       "topics": [
-        "災害時における市の対応体制について",
-        "市民の自助を支える防災対策について"
+        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/20260916_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "岡田光正",
-      "faction": null,
+      "session_id": "r8-aug",
+      "member_name": "小田つとむ",
+      "faction": "創世会",
       "topics": [
-        "「焼津市総合博物館（仮称）」構想について",
-        "市内の樹木管理体制の再点検について",
-        "「YaizuX（焼津トランスフォーメーション推進プラン）」について"
+        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/20260916_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "深田ゆり子",
-      "faction": "日本共産党市議会議員団",
+      "session_id": "r8-aug",
+      "member_name": "富田まゆみ",
+      "faction": "共に創る掛川",
       "topics": [
-        "生活悪化を踏まえた物価高騰対策の再構築",
-        "流域治水と冠水対策による水害リスクの低減に向けた取組状況",
-        "避難所の備蓄・体制・情報の周知と運営の質の向上",
-        "子どもの療育の充実と中学・高校・大学生への経済的支援"
+        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/20260916_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "吉田昇一",
-      "faction": "自由みらい",
+      "session_id": "r8-aug",
+      "member_name": "塩﨑克彦",
+      "faction": "創世会",
       "topics": [
-        "大井川港へのクルーズ船寄港について",
-        "パブリックコメントについて"
+        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/20260916_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "藤岡雅哉",
-      "faction": null,
+      "session_id": "r8-aug",
+      "member_name": "山田浩司",
+      "faction": "創世会",
       "topics": [
-        "焼津市立総合病院の経営強化と新病院整備について"
+        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/20260916_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "杉田源太郎",
-      "faction": "日本共産党市議会議員団",
+      "session_id": "r8-aug",
+      "member_name": "窪野愛子",
+      "faction": "市民のこえ",
       "topics": [
-        "農業と食料を守るための支援を",
-        "ヤングケアラー支援を 子どもの権利を守ることについて",
-        "浜岡原発再稼働は認めない 中部電力の原発の扱いについて",
-        "リニア中央新幹線静岡工区着工は中止を リニア静岡工区着工容認に対する市長の政治姿勢について"
+        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/20260916_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "村田正春",
-      "faction": "自由みらい",
+      "session_id": "r8-aug",
+      "member_name": "藤澤恭子",
+      "faction": "市民のこえ",
       "topics": [
-        "「海のまち焼津の子ども」のアイデンティティーを未来につなぐ持続可能な水泳授業について",
-        "「多文化共生のまち」をめざす焼津市について"
+        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/02_20260917_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "井出哲哉",
-      "faction": "凌雲の会",
+      "session_id": "r8-aug",
+      "member_name": "勝川志保子",
+      "faction": "日本共産党議員団",
       "topics": [
-        "大井川港クルーズ船初寄港について",
-        "地震対策について"
+        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/02_20260917_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
       "sort_order": 8
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "石田江利子",
-      "faction": "凌雲の会",
+      "session_id": "r8-aug",
+      "member_name": "鷲山記世",
+      "faction": "創世会",
       "topics": [
-        "家庭を支える支援体制について",
-        "若者が参画するまちづくりの推進について"
+        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/02_20260917_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
       "sort_order": 9
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "増井好典",
-      "faction": "凌雲の会",
+      "session_id": "r8-aug",
+      "member_name": "川上志満",
+      "faction": "みんなの波",
       "topics": [
-        "焼津市の人口減少対策について",
-        "焼津市の産業構造について"
+        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/02_20260917_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
       "sort_order": 10
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "原崎洋一",
-      "faction": "自由みらい",
+      "session_id": "r8-aug",
+      "member_name": "松本均",
+      "faction": "創世会",
       "topics": [
-        "焼津漁港における事業継続計画（BCP）について",
-        "異常気象におけるこども・若者の居場所の確保について"
+        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/02_20260917_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
       "sort_order": 11
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "内田修司",
-      "faction": "凌雲の会",
+      "session_id": "r8-aug",
+      "member_name": "山下浩章",
+      "faction": "市民のこえ",
       "topics": [
-        "高齢者の生きがいづくり・就労的活動支援について",
-        "地域見守りサービスについて"
+        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/02_20260917_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
       "sort_order": 12
     },
     {
-      "session_id": "r8-sept",
-      "member_name": "四之宮慎一",
-      "faction": "凌雲の会",
-      "topics": [
-        "上下水道カルテを踏まえた市民生活を守る上下水道について",
-        "市民の健康づくりと猛暑対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/20260918_shitsumonn.pdf",
-      "sort_order": 13
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "秋山博子",
-      "faction": null,
-      "topics": [
-        "人権を学ぶ場としての地域交流センターの機能強化を求めて",
-        "防災にインクルーシブとジェンダー視点の強化を求めて"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/20260918_shitsumonn.pdf",
-      "sort_order": 14
-    },
-    {
-      "session_id": "r8-sept",
-      "member_name": "鈴木浩己",
-      "faction": "公明党議員団",
-      "topics": [
-        "地震に強い木造住宅の耐震化に向けた取組について",
-        "住民票等各種証明書交付のデジタル化の進捗と交付手数料のキャッシュレス化"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21131/20260918_shitsumonn.pdf",
-      "sort_order": 15
-    },
-    {
       "session_id": "r8-nov",
-      "member_name": "藤岡雅哉",
-      "faction": null,
+      "member_name": "川上志満",
+      "faction": "みんなの波",
       "topics": [
-        "公会堂解体費用補助について",
-        "サイバー攻撃に対する個人情報保護について"
+        "米の生産と消費を拡大する取組について",
+        "掛川市の農業を守るための多様な取組について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21381/01_20261208_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-nov",
-      "member_name": "井出哲哉",
-      "faction": "凌雲の会",
+      "member_name": "山下浩章",
+      "faction": "市民のこえ",
       "topics": [
-        "持続可能な農業について",
-        "これからの公共交通について",
-        "ゼロカーボンシティへの取組状況について"
+        "掛川市の未来をみんなで創るために〜市の情報発信と情報共有の在り方〜",
+        "高齢者の運転寿命を支え、移動寿命を途切れさせないまちづくりについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21381/01_20261208_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-nov",
-      "member_name": "内田修司",
-      "faction": "凌雲の会",
+      "member_name": "山田浩司",
+      "faction": "創世会",
       "topics": [
-        "個人情報保護と情報セキュリティ対策について",
-        "子ども発達相談の現状と充実について",
-        "会下ノ島石津土地区画整理事業の状況とこれまでの土地区画整理事業について"
+        "持続可能な南部地域の医療体制の構築について",
+        "オーラルフレイルの早期発見と予防による健康寿命の延伸について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21381/01_20261208_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-nov",
-      "member_name": "杉田源太郎",
-      "faction": "日本共産党市議会議員団",
+      "member_name": "藤澤恭子",
+      "faction": "市民のこえ",
       "topics": [
-        "地域の環境整備対策（河川清掃について）",
-        "防災（防災訓練の在り方、支援を必要とする住民への対応について）",
-        "中部電力による浜岡原発のデータ不正問題や不測の事態への対応について",
-        "学校司書の配置と位置づけ"
+        "市長の公約「久保田が描く10年後の掛川の未来」の進捗と達成率について",
+        "国の「防災庁」発足に伴う本市の危機管理体制の変化と今後の対応について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21381/01_20261208_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-nov",
-      "member_name": "鈴木まゆみ",
-      "faction": null,
+      "member_name": "石川紀子",
+      "faction": "創世会",
       "topics": [
-        "有機農業(自然農法含む)の担い手を育てる新規就農支援の充実について",
-        "やいづ健康いきいきプランに基づく学校と地域の食育について"
+        "市民サービス向上のための職員の専門性確保と人材育成について",
+        "地域環境の維持管理と新たな共創の仕組みについて"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21381/01_20261208_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-nov",
-      "member_name": "岡田光正",
-      "faction": null,
+      "member_name": "髙橋篤仁",
+      "faction": "創世会",
       "topics": [
-        "幹線道路及び生活道路の現状と課題を踏まえた今後の道路政策について",
-        "人と動物が共生する地域社会の実現に向けた猫対策について"
+        "大規模災害時における広域避難所や車中泊避難者への対応について",
+        "受動喫煙対策による分煙環境の整備について",
+        "スポーツを生かした交流人口、関係人口の拡大と地域活性化について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21381/01_20261208_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-nov",
-      "member_name": "四之宮慎一",
-      "faction": "凌雲の会",
+      "member_name": "杉山康弘",
+      "faction": "創世会",
       "topics": [
-        "持続可能な介護保険サービス提供体制の構築について",
-        "食を活かした観光戦略の推進について"
+        "「掛川市中山間地域振興計画」の進捗状況と今後の展開について",
+        "人口減少、高齢化、物価高の時代における掛川市営住宅政策の今後について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21381/02_20261209_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-nov",
-      "member_name": "深田ゆり子",
-      "faction": "日本共産党市議会議員団",
+      "member_name": "勝川志保子",
+      "faction": "日本共産党議員団",
       "topics": [
-        "水道料金の値下げと負担軽減策を",
-        "公共下水道事業等ウォーターPPP導入（更新支援型）と市内業者・市民への影響",
-        "国の新たな対策方針を踏まえた排水整備の前倒しと水害ハザードマップの早期実現",
-        "中学生のために～学校給食無償化実現と令和10年度廃止予定の平日部活動に子どもたちの意見表明権を"
+        "市民要望に答えうる市内全域の利便性のよい公共交通体系の構築を",
+        "公共の役割を果たすために会計年度任用職員（非正規職員）の待遇改善を"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21381/02_20261209_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-nov",
-      "member_name": "秋山博子",
-      "faction": null,
+      "member_name": "鈴木久裕",
+      "faction": "共に創る掛川",
       "topics": [
-        "開発行為による調整池の維持管理体制の充実を求めて",
-        "生活保護行政の加算や扶助の漏れを防ぐ体制と相談しやすい環境づくりを求めて",
-        "重症心身障害児者など実効性のある個別避難計画を求めて",
-        "ふるさと納税の制度変更への対応と地域産業の強化を求めて"
+        "市の助成事業における申請手続等の住民負担軽減と適正な執行について",
+        "掛川駅から掛川城公園及びその周辺の維持管理と景観向上策について",
+        "静岡市アリーナが当市に与える影響と対策について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21381/02_20261209_shitsumonn.pdf",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
       "sort_order": 9
-    },
-    {
-      "session_id": "r8-nov",
-      "member_name": "原崎洋一",
-      "faction": "自由みらい",
-      "topics": [
-        "サイバーセキュリティ対策及び個人情報保護について",
-        "大災害後を見据えた生活再建と地域産業の復旧・復興対策について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21381/02_20261209_shitsumonn.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-nov",
-      "member_name": "池谷和正",
-      "faction": "凌雲の会",
-      "topics": [
-        "合併20年を見据えた大井川地区のまちづくりについて",
-        "焼津市立総合病院の経営改善と新病院整備について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.yaizu.lg.jp/documents/21381/02_20261209_shitsumonn.pdf",
-      "sort_order": 11
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "四之宮慎一",
-      "role": null,
-      "faction": "凌雲の会",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "name": "藤原正光",
+      "role": "議長",
+      "faction": "創世会",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 2,
-      "name": "鈴木まゆみ",
+      "name": "川上志満",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "みんなの波",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 3,
-      "name": "井出哲哉",
+      "name": "山下浩章",
       "role": null,
-      "faction": "凌雲の会",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "市民のこえ",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 4,
-      "name": "藤岡雅哉",
+      "name": "塩﨑克彦",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "創世会",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 5,
-      "name": "村田正春",
+      "name": "杉山康弘",
       "role": null,
-      "faction": "自由みらい",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "創世会",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 6,
-      "name": "原崎洋一",
+      "name": "小田つとむ",
       "role": null,
-      "faction": "自由みらい",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "創世会",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 7,
-      "name": "吉田昇一",
+      "name": "山田正彦",
       "role": null,
-      "faction": "自由みらい",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "創世会",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 8,
-      "name": "奥川清孝",
+      "name": "堀内宏樹",
       "role": null,
-      "faction": "自由みらい",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "創世会",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+    },
+    {
+      "seat_number": 9,
+      "name": "鷲山記世",
+      "role": null,
+      "faction": "創世会",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 10,
-      "name": "内田修司",
+      "name": "安田彰",
       "role": null,
-      "faction": "凌雲の会",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "創世会",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 11,
-      "name": "増井好典",
+      "name": "石川紀子",
       "role": null,
-      "faction": "凌雲の会",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "創世会",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 12,
-      "name": "河合一也",
+      "name": "山田浩司",
       "role": null,
-      "faction": "凌雲の会",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "創世会",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 13,
-      "name": "石田江利子",
+      "name": "髙橋篤仁",
       "role": null,
-      "faction": "凌雲の会",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "創世会",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 14,
-      "name": "村松幸昌",
-      "role": "議長",
-      "faction": "凌雲の会",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "name": "富田まゆみ",
+      "role": null,
+      "faction": "共に創る掛川",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 15,
-      "name": "川島要",
-      "role": "副議長",
-      "faction": "公明党議員団",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "name": "勝川志保子",
+      "role": null,
+      "faction": "日本共産党議員団",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 16,
-      "name": "杉田源太郎",
+      "name": "鈴木久裕",
       "role": null,
-      "faction": "日本共産党市議会議員団",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "共に創る掛川",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 17,
-      "name": "岡田光正",
+      "name": "藤澤恭子",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "市民のこえ",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 18,
-      "name": "秋山博子",
+      "name": "松本均",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "創世会",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 19,
-      "name": "池谷和正",
+      "name": "窪野愛子",
       "role": null,
-      "faction": "凌雲の会",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "市民のこえ",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 20,
-      "name": "鈴木浩己",
+      "name": "山本行男",
       "role": null,
-      "faction": "公明党議員団",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "faction": "公明党かけがわ",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     },
     {
       "seat_number": 21,
-      "name": "深田ゆり子",
-      "role": null,
-      "faction": "日本共産党市議会議員団",
-      "source_url": "https://www.city.yaizu.lg.jp/city-info/city-council/members/list_19th.html"
+      "name": "嶺岡慎悟",
+      "role": "副議長",
+      "faction": "市民のこえ",
+      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
     }
   ]
 }
