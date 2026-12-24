@@ -1,2344 +1,2644 @@
 {
   "sessions": [
     {
-      "id": "r8-june",
-      "name": "令和8年第2回（6月）定例会",
-      "kind": "定例会",
-      "starts_on": "2026-06-04",
-      "ends_on": "2026-07-01",
+      "id": "r8-may",
+      "name": "令和8年5月藤枝市議会開会議会",
+      "kind": "開会議会",
+      "starts_on": null,
+      "ends_on": null,
       "status": "held",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/7982.html",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27304.html",
       "sort_order": 1,
-      "summary": "会期は6月4日から7月1日まで。公式「付議事件及び審議結果」PDFの39件を全件収録しました。請願第1号と陳情第1号はいずれも不採択でした。賛否が分かれた案件の賛成・反対数は議会だよりの賛否表の○・×を数えたもので、議長は採決に参加していません。一般質問は11議員で、答弁要旨はかけがわ市議会だより第100号に掲載済みですが縦書きのため目視転記待ちです。"
+      "summary": "通年議会の開会議会。公式の議案等審議結果ページ（2026年5月15日更新）に掲載された議案は第34号議案1件のみで、全会一致で原案同意とされました。正確な開催日は公式ページで未確認です。4月閉会議会の議案は公式一覧に掲載がありませんでした。"
     },
     {
-      "id": "r8-aug",
-      "name": "令和8年第3回（8月）定例会",
-      "kind": "定例会",
-      "starts_on": "2026-08-28",
-      "ends_on": "2026-09-29",
+      "id": "r8-june",
+      "name": "令和8年6月定例月議会",
+      "kind": "定例月議会",
+      "starts_on": "2026-06-09",
+      "ends_on": "2026-06-30",
       "status": "held",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "sort_order": 2,
-      "summary": "会期は8月28日から9月29日まで。公式「付議事件及び審議結果」PDFの30件を全件収録しました。請願第2号「非核三原則の堅持を求める意見書提出を求める請願書」は不採択で、否決・不認定はありませんでした。審議結果PDFには賛成・反対数の記載がありません。一般質問は12議員で、答弁要旨はかけがわ市議会だより第101号に掲載済みですが縦書きのため目視転記待ちです。"
+      "summary": "通年議会の6月定例月議会。会期は6月9日から6月30日まで。市長提出31件と議員発議案1件の計32件を収録しました。全議案とも原案どおり可決・同意・適当とされました。請願・陳情・報告の有無と発議案第1号の結果表現、賛否表の有無は公式資料の目視確認待ちです。一般質問は収録済み18議員で、答弁要旨はふじえだ市議会だより第239号に掲載済みですが縦書きのため目視転記待ちです。"
     },
     {
-      "id": "r8-nov",
-      "name": "令和8年第4回（11月）定例会",
-      "kind": "定例会",
-      "starts_on": "2026-11-20",
-      "ends_on": "2026-12-21",
+      "id": "r8-september",
+      "name": "令和8年9月定例月議会",
+      "kind": "定例月議会",
+      "starts_on": "2026-09-01",
+      "ends_on": "2026-10-02",
       "status": "held",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
       "sort_order": 3,
-      "summary": "会期は11月20日から12月21日まで。公式「付議事件及び審議結果」PDFの28件を全件収録しました。請願第3号・第4号・第5号はいずれも不採択で、否決・不認定はありませんでした。11月定例会の賛否の公表は未掲載のため賛成・反対数は未確認です。一般質問は9議員で通告段階です。答弁要旨は11月定例会分の議会だより未発行のため未公表です。"
+      "summary": "通年議会の9月定例月議会。会期は9月1日から10月2日まで。市長提出28件と議員発議案1件の計29件を収録しました。全議案とも原案どおり認定・可決・同意とされました。第63・68・71・73号議案は賛成19・反対2で可決しました（議員別賛否表の記号を数えたもの、議長は採決に加わっていません）。請願・陳情・報告の有無と発議案第2号の結果表現は公式資料の目視確認待ちです。一般質問は収録済み19議員で、答弁要旨はふじえだ市議会だより第240号に掲載済みですが縦書きのため目視転記待ちです。"
     },
     {
-      "id": "r9-feb",
-      "name": "令和9年2月定例会",
-      "kind": "定例会",
-      "starts_on": "2027-02-17",
-      "ends_on": "2027-03-24",
-      "status": "scheduled",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/2/7/8/6/5/_/__8______________.pdf",
+      "id": "r8-november",
+      "name": "令和8年11月定例月議会",
+      "kind": "定例月議会",
+      "starts_on": "2026-11-24",
+      "ends_on": "2026-12-17",
+      "status": "held",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
       "sort_order": 4,
-      "summary": "開催予定のみ。行事予定（案）では2027年2月17日から3月24日までで、議案・質問は未公表です。"
+      "summary": "通年議会の11月定例月議会。会期は11月24日から12月17日まで。第81〜112号議案、諮問第4号、発議案第3・4号、陳第1号の計36件を収録しました。第108〜112号議案（新学校給食センター関係）は賛成19・反対2で原案可決し、陳第1号は項目別に趣旨採択・不採択・採択とされました。その他は全会一致でした。一般質問は17議員で、答弁要旨は議会だより最新第240号（2026年11月5日発行）に未掲載のため通告段階です。"
+    },
+    {
+      "id": "r9-february",
+      "name": "令和9年2月定例月議会",
+      "kind": "定例月議会",
+      "starts_on": null,
+      "ends_on": null,
+      "status": "scheduled",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/nittei_R08.pdf",
+      "sort_order": 5,
+      "summary": "開催予定です。年間開催日程（案）に2月定例月議会（期間32日）がありますが、正確な日程は公式資料で未確認です。"
     }
   ],
   "bills": [
     {
-      "id": "kakegawa-r8-june-01",
+      "id": "fujieda-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "議案第67号",
+      "number_label": "第35号議案",
       "kind": "議案",
-      "title": "令和８年度掛川市一般会計補正予算（第１号）について",
-      "result": "原案可決（賛成19・反対1）",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "title": "令和8年度藤枝市一般会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kakegawa-r8-june-02",
+      "id": "fujieda-r8-june-02",
       "session_id": "r8-june",
-      "number_label": "議案第68号",
+      "number_label": "第36号議案",
       "kind": "議案",
-      "title": "令和８年度掛川市国民健康保険特別会計補正予算（第１号）について",
+      "title": "令和8年度藤枝市介護保険特別会計補正予算（第1号）",
       "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "kakegawa-r8-june-03",
+      "id": "fujieda-r8-june-03",
       "session_id": "r8-june",
-      "number_label": "議案第69号",
+      "number_label": "第37号議案",
       "kind": "議案",
-      "title": "掛川市税条例の一部改正について",
-      "result": "原案可決（賛成19・反対1）",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "title": "藤枝市行政手続条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "kakegawa-r8-june-04",
+      "id": "fujieda-r8-june-04",
       "session_id": "r8-june",
-      "number_label": "議案第70号",
+      "number_label": "第38号議案",
       "kind": "議案",
-      "title": "掛川市都市計画税条例の一部改正について",
+      "title": "藤枝市消防団員等公務災害補償条例の一部を改正する条例",
       "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "kakegawa-r8-june-05",
+      "id": "fujieda-r8-june-05",
       "session_id": "r8-june",
-      "number_label": "議案第71号",
+      "number_label": "第39号議案",
       "kind": "議案",
-      "title": "掛川市介護保険条例の一部改正について",
+      "title": "藤枝市税条例の一部を改正する条例",
       "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "kakegawa-r8-june-06",
+      "id": "fujieda-r8-june-06",
       "session_id": "r8-june",
-      "number_label": "議案第72号",
+      "number_label": "第40号議案",
       "kind": "議案",
-      "title": "財産の処分について（第１期タブレット端末）",
-      "result": "原案可決（賛成18・反対2）",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "title": "藤枝市都市計画税条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "kakegawa-r8-june-07",
+      "id": "fujieda-r8-june-07",
       "session_id": "r8-june",
-      "number_label": "議案第73号",
+      "number_label": "第41号議案",
       "kind": "議案",
-      "title": "掛川市道路線の認定について",
+      "title": "藤枝市印鑑条例の一部を改正する条例",
       "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "kakegawa-r8-june-08",
+      "id": "fujieda-r8-june-08",
       "session_id": "r8-june",
-      "number_label": "議案第74号",
+      "number_label": "第42号議案",
       "kind": "議案",
-      "title": "専決処分の承認を求めることについて（掛川市税条例の一部改正）",
-      "result": "承認",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "title": "藤枝市介護保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "kakegawa-r8-june-09",
+      "id": "fujieda-r8-june-09",
       "session_id": "r8-june",
-      "number_label": "議案第75号",
+      "number_label": "第43号議案",
       "kind": "議案",
-      "title": "専決処分の承認を求めることについて（掛川市国民健康保険税条例の一部改正）",
-      "result": "承認（賛成19・反対1）",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "title": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "kakegawa-r8-june-10",
+      "id": "fujieda-r8-june-10",
       "session_id": "r8-june",
-      "number_label": "議案第76号",
+      "number_label": "第44号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "title": "市道路線の廃止について",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "kakegawa-r8-june-11",
+      "id": "fujieda-r8-june-11",
       "session_id": "r8-june",
-      "number_label": "議案第77号",
+      "number_label": "第45号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
-      "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "title": "市道路線の認定について",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "kakegawa-r8-june-12",
+      "id": "fujieda-r8-june-12",
       "session_id": "r8-june",
-      "number_label": "議案第78号",
+      "number_label": "第46号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
+      "title": "農業委員会委員の任命について（栗原博司）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "kakegawa-r8-june-13",
+      "id": "fujieda-r8-june-13",
       "session_id": "r8-june",
-      "number_label": "議案第79号",
+      "number_label": "第47号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
+      "title": "農業委員会委員の任命について（岩本光雄）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "kakegawa-r8-june-14",
+      "id": "fujieda-r8-june-14",
       "session_id": "r8-june",
-      "number_label": "議案第80号",
+      "number_label": "第48号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
+      "title": "農業委員会委員の任命について（髙橋君雄）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "kakegawa-r8-june-15",
+      "id": "fujieda-r8-june-15",
       "session_id": "r8-june",
-      "number_label": "議案第81号",
+      "number_label": "第49号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
+      "title": "農業委員会委員の任命について（桒原伸充）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "kakegawa-r8-june-16",
+      "id": "fujieda-r8-june-16",
       "session_id": "r8-june",
-      "number_label": "議案第82号",
+      "number_label": "第50号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
+      "title": "農業委員会委員の任命について（増田俊平）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "kakegawa-r8-june-17",
+      "id": "fujieda-r8-june-17",
       "session_id": "r8-june",
-      "number_label": "議案第83号",
+      "number_label": "第51号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
+      "title": "農業委員会委員の任命について（仲田好毅）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "kakegawa-r8-june-18",
+      "id": "fujieda-r8-june-18",
       "session_id": "r8-june",
-      "number_label": "議案第84号",
+      "number_label": "第52号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
+      "title": "農業委員会委員の任命について（杉本裕明）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "kakegawa-r8-june-19",
+      "id": "fujieda-r8-june-19",
       "session_id": "r8-june",
-      "number_label": "議案第85号",
+      "number_label": "第53号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
+      "title": "農業委員会委員の任命について（大石康弘）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "kakegawa-r8-june-20",
+      "id": "fujieda-r8-june-20",
       "session_id": "r8-june",
-      "number_label": "議案第86号",
+      "number_label": "第54号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
+      "title": "農業委員会委員の任命について（藪﨑眞古人）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "kakegawa-r8-june-21",
+      "id": "fujieda-r8-june-21",
       "session_id": "r8-june",
-      "number_label": "議案第87号",
+      "number_label": "第55号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
+      "title": "農業委員会委員の任命について（桑山壽美男）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "kakegawa-r8-june-22",
+      "id": "fujieda-r8-june-22",
       "session_id": "r8-june",
-      "number_label": "議案第88号",
+      "number_label": "第56号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
+      "title": "農業委員会委員の任命について（松浦久美子）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "kakegawa-r8-june-23",
+      "id": "fujieda-r8-june-23",
       "session_id": "r8-june",
-      "number_label": "議案第89号",
+      "number_label": "第57号議案",
       "kind": "議案",
-      "title": "掛川市農業委員会委員の任命について",
+      "title": "農業委員会委員の任命について（田森喜治）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "kakegawa-r8-june-24",
+      "id": "fujieda-r8-june-24",
       "session_id": "r8-june",
-      "number_label": "議案第90号",
+      "number_label": "第58号議案",
       "kind": "議案",
-      "title": "掛川市桜木財産区管理委員の選任について",
+      "title": "農業委員会委員の任命について（上山優）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "kakegawa-r8-june-25",
+      "id": "fujieda-r8-june-25",
       "session_id": "r8-june",
-      "number_label": "議案第91号",
+      "number_label": "第59号議案",
       "kind": "議案",
-      "title": "掛川市桜木財産区管理委員の選任について",
+      "title": "農業委員会委員の任命について（海野みのり）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "kakegawa-r8-june-26",
+      "id": "fujieda-r8-june-26",
       "session_id": "r8-june",
-      "number_label": "議案第92号",
+      "number_label": "第60号議案",
       "kind": "議案",
-      "title": "掛川市桜木財産区管理委員の選任について",
+      "title": "農業委員会委員の任命について（澤口のり子）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "kakegawa-r8-june-27",
+      "id": "fujieda-r8-june-27",
       "session_id": "r8-june",
-      "number_label": "議案第93号",
+      "number_label": "第61号議案",
       "kind": "議案",
-      "title": "掛川市桜木財産区管理委員の選任について",
+      "title": "農業委員会委員の任命について（梅原康浩）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "kakegawa-r8-june-28",
+      "id": "fujieda-r8-june-28",
       "session_id": "r8-june",
-      "number_label": "議案第94号",
+      "number_label": "第62号議案",
       "kind": "議案",
-      "title": "掛川市桜木財産区管理委員の選任について",
+      "title": "農業委員会委員の任命について（木野浩満）",
       "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 28
     },
     {
-      "id": "kakegawa-r8-june-29",
+      "id": "fujieda-r8-june-29",
       "session_id": "r8-june",
-      "number_label": "議案第95号",
-      "kind": "議案",
-      "title": "掛川市桜木財産区管理委員の選任について",
-      "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "number_label": "諮問第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について（戸塚敏雄）",
+      "result": "適当と認める趣旨の答申",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 29
     },
     {
-      "id": "kakegawa-r8-june-30",
+      "id": "fujieda-r8-june-30",
       "session_id": "r8-june",
-      "number_label": "議案第96号",
-      "kind": "議案",
-      "title": "掛川市桜木財産区管理委員の選任について",
-      "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "number_label": "諮問第2号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について（竹下蓉子）",
+      "result": "適当と認める趣旨の答申",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 30
     },
     {
-      "id": "kakegawa-r8-june-31",
+      "id": "fujieda-r8-june-31",
       "session_id": "r8-june",
-      "number_label": "議案第97号",
-      "kind": "議案",
-      "title": "令和８年度掛川市一般会計補正予算（第２号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "number_label": "諮問第3号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について（森豊通）",
+      "result": "適当と認める趣旨の答申",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 31
     },
     {
-      "id": "kakegawa-r8-june-32",
+      "id": "fujieda-r8-june-32",
       "session_id": "r8-june",
-      "number_label": "報告第１号",
-      "kind": "報告",
-      "title": "令和７年度掛川市一般会計繰越明許費の報告について",
-      "result": "受理",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
+      "number_label": "発議案第1号",
+      "kind": "発議案",
+      "title": "すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書",
+      "result": "結果の表現は公式資料で未確認（議会だより第239号の目視確認待ち）",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "source_is_pdf": true,
       "sort_order": 32
     },
     {
-      "id": "kakegawa-r8-june-33",
-      "session_id": "r8-june",
-      "number_label": "報告第２号",
-      "kind": "報告",
-      "title": "令和７年度掛川市一般会計事故繰越しの報告について",
-      "result": "受理",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
-      "source_is_pdf": true,
-      "sort_order": 33
-    },
-    {
-      "id": "kakegawa-r8-june-34",
-      "session_id": "r8-june",
-      "number_label": "報告第３号",
-      "kind": "報告",
-      "title": "令和７年度掛川市水道事業会計予算繰越計算書の報告について",
-      "result": "受理",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
-      "source_is_pdf": true,
-      "sort_order": 34
-    },
-    {
-      "id": "kakegawa-r8-june-35",
-      "session_id": "r8-june",
-      "number_label": "報告第４号",
-      "kind": "報告",
-      "title": "令和７年度掛川市公共下水道事業会計予算繰越計算書の報告について",
-      "result": "受理",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
-      "source_is_pdf": true,
-      "sort_order": 35
-    },
-    {
-      "id": "kakegawa-r8-june-36",
-      "session_id": "r8-june",
-      "number_label": "議発第5号",
-      "kind": "議発",
-      "title": "「物価高騰等に対応した中小企業・小規模事業者への緊急支援を求める意見書」の提出について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
-      "source_is_pdf": true,
-      "sort_order": 36
-    },
-    {
-      "id": "kakegawa-r8-june-37",
-      "session_id": "r8-june",
-      "number_label": "議発第6号",
-      "kind": "議発",
-      "title": "宿泊税検討特別委員会の設置について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
-      "source_is_pdf": true,
-      "sort_order": 37
-    },
-    {
-      "id": "kakegawa-r8-june-38",
-      "session_id": "r8-june",
-      "number_label": "請願第1号",
-      "kind": "請願",
-      "title": "経済状況悪化が進行する中で、市内中小事業者への支援を求める請願",
-      "result": "不採択（賛成4・反対16）",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
-      "source_is_pdf": true,
-      "sort_order": 38
-    },
-    {
-      "id": "kakegawa-r8-june-39",
-      "session_id": "r8-june",
-      "number_label": "陳情第1号",
-      "kind": "陳情",
-      "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
-      "result": "不採択",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf",
-      "source_is_pdf": true,
-      "sort_order": 39
-    },
-    {
-      "id": "kakegawa-r8-aug-01",
-      "session_id": "r8-aug",
-      "number_label": "議案第98号",
-      "kind": "議案",
-      "title": "令和８年度掛川市一般会計補正予算（第３号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "認第1号",
+      "kind": "認定",
+      "title": "令和7年度藤枝市一般会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "kakegawa-r8-aug-02",
-      "session_id": "r8-aug",
-      "number_label": "議案第99号",
-      "kind": "議案",
-      "title": "令和８年度掛川市国民健康保険特別会計補正予算（第２号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "認第2号",
+      "kind": "認定",
+      "title": "令和7年度藤枝市国民健康保険事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "kakegawa-r8-aug-03",
-      "session_id": "r8-aug",
-      "number_label": "議案第100号",
-      "kind": "議案",
-      "title": "令和８年度掛川市後期高齢者医療保険特別会計補正予算（第１号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "認第3号",
+      "kind": "認定",
+      "title": "令和7年度藤枝市土地取得特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "kakegawa-r8-aug-04",
-      "session_id": "r8-aug",
-      "number_label": "議案第101号",
-      "kind": "議案",
-      "title": "令和８年度掛川市介護保険特別会計補正予算（第１号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "認第4号",
+      "kind": "認定",
+      "title": "令和7年度藤枝市駐車場事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "kakegawa-r8-aug-05",
-      "session_id": "r8-aug",
-      "number_label": "議案第102号",
-      "kind": "議案",
-      "title": "掛川市スポーツ施設条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "認第5号",
+      "kind": "認定",
+      "title": "令和7年度藤枝市介護保険特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "kakegawa-r8-aug-06",
-      "session_id": "r8-aug",
-      "number_label": "議案第103号",
-      "kind": "議案",
-      "title": "掛川市消防団員等公務災害補償条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "認第6号",
+      "kind": "認定",
+      "title": "令和7年度藤枝市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "kakegawa-r8-aug-07",
-      "session_id": "r8-aug",
-      "number_label": "議案第104号",
-      "kind": "議案",
-      "title": "掛川市道路線の認定について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "認第7号",
+      "kind": "認定",
+      "title": "令和7年度藤枝市内陸フロンティア事業特別会計歳入歳出決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "kakegawa-r8-aug-08",
-      "session_id": "r8-aug",
-      "number_label": "議案第105号",
-      "kind": "議案",
-      "title": "令和７年度掛川市水道事業会計剰余金の処分について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "認第8号",
+      "kind": "認定",
+      "title": "令和7年度藤枝市病院事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "kakegawa-r8-aug-09",
-      "session_id": "r8-aug",
-      "number_label": "議案第106号",
-      "kind": "議案",
-      "title": "令和７年度掛川市公共下水道事業会計剰余金の処分について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "認第9号",
+      "kind": "認定",
+      "title": "令和7年度藤枝市水道事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "kakegawa-r8-aug-10",
-      "session_id": "r8-aug",
-      "number_label": "議案第107号",
-      "kind": "議案",
-      "title": "人権擁護委員の推薦につき意見を求めることについて",
-      "result": "同意",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "認第10号",
+      "kind": "認定",
+      "title": "令和7年度藤枝市下水道事業会計決算の認定について",
+      "result": "認定",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "kakegawa-r8-aug-11",
-      "session_id": "r8-aug",
-      "number_label": "認第１号",
-      "kind": "認定",
-      "title": "令和７年度掛川市一般会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "第63号議案",
+      "kind": "議案",
+      "title": "令和8年度藤枝市一般会計補正予算（第3号）",
+      "result": "原案可決（賛成19・反対2）",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "kakegawa-r8-aug-12",
-      "session_id": "r8-aug",
-      "number_label": "認第２号",
-      "kind": "認定",
-      "title": "令和７年度掛川市国民健康保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "第64号議案",
+      "kind": "議案",
+      "title": "令和8年度藤枝市病院事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "kakegawa-r8-aug-13",
-      "session_id": "r8-aug",
-      "number_label": "認第３号",
-      "kind": "認定",
-      "title": "令和７年度掛川市後期高齢者医療保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "第65号議案",
+      "kind": "議案",
+      "title": "令和8年度藤枝市一般会計補正予算（第4号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "kakegawa-r8-aug-14",
-      "session_id": "r8-aug",
-      "number_label": "認第４号",
-      "kind": "認定",
-      "title": "令和７年度掛川市介護保険特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "第66号議案",
+      "kind": "議案",
+      "title": "令和8年度藤枝市国民健康保険事業特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "kakegawa-r8-aug-15",
-      "session_id": "r8-aug",
-      "number_label": "認第５号",
-      "kind": "認定",
-      "title": "令和７年度掛川市公共用地取得特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "第67号議案",
+      "kind": "議案",
+      "title": "令和8年度藤枝市介護保険特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "kakegawa-r8-aug-16",
-      "session_id": "r8-aug",
-      "number_label": "認第６号",
-      "kind": "認定",
-      "title": "令和７年度掛川駅周辺施設管理特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "第68号議案",
+      "kind": "議案",
+      "title": "公共施設等の使用料改定に伴う関係条例の整備に関する条例",
+      "result": "原案可決（賛成19・反対2）",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "kakegawa-r8-aug-17",
-      "session_id": "r8-aug",
-      "number_label": "認第7号",
-      "kind": "認定",
-      "title": "令和７年度上西郷財産区特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "第69号議案",
+      "kind": "議案",
+      "title": "藤枝市自転車の快適で安全な利用の推進に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "kakegawa-r8-aug-18",
-      "session_id": "r8-aug",
-      "number_label": "認第8号",
-      "kind": "認定",
-      "title": "令和７年度桜木財産区特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "第70号議案",
+      "kind": "議案",
+      "title": "藤枝市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "kakegawa-r8-aug-19",
-      "session_id": "r8-aug",
-      "number_label": "認第9号",
-      "kind": "認定",
-      "title": "令和７年度東山財産区特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "第71号議案",
+      "kind": "議案",
+      "title": "藤枝市家庭的保育事業等の設備及び運営に関する基準を定める条例及び藤枝市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の一部を改正する条例",
+      "result": "原案可決（賛成19・反対2）",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "kakegawa-r8-aug-20",
-      "session_id": "r8-aug",
-      "number_label": "認第10号",
-      "kind": "認定",
-      "title": "令和７年度佐束財産区特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "第72号議案",
+      "kind": "議案",
+      "title": "藤枝市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "kakegawa-r8-aug-21",
-      "session_id": "r8-aug",
-      "number_label": "認第11号",
-      "kind": "認定",
-      "title": "令和７年度倉真財産区特別会計歳入歳出決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "第73号議案",
+      "kind": "議案",
+      "title": "藤枝市立総合病院使用料及び手数料条例の一部を改正する条例",
+      "result": "原案可決（賛成19・反対2）",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "kakegawa-r8-aug-22",
-      "session_id": "r8-aug",
-      "number_label": "認第12号",
-      "kind": "認定",
-      "title": "令和７年度掛川市水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "第74号議案",
+      "kind": "議案",
+      "title": "市有財産（土地）の取得について（岡部町内谷）",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "kakegawa-r8-aug-23",
-      "session_id": "r8-aug",
-      "number_label": "認第13号",
-      "kind": "認定",
-      "title": "令和７年度掛川市簡易水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "第75号議案",
+      "kind": "議案",
+      "title": "市有財産の取得について（電気式コンビオーブン）",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "kakegawa-r8-aug-24",
-      "session_id": "r8-aug",
-      "number_label": "認第14号",
-      "kind": "認定",
-      "title": "令和７年度掛川市公共下水道事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "第76号議案",
+      "kind": "議案",
+      "title": "建設工事変更請負契約の締結について（令和6年災査定第29号 市道7地区155号線道路災害復旧工事）",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "kakegawa-r8-aug-25",
-      "session_id": "r8-aug",
-      "number_label": "認第15号",
-      "kind": "認定",
-      "title": "令和７年度掛川市農業集落排水事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "第77号議案",
+      "kind": "議案",
+      "title": "建設工事請負契約の締結について（令和8年度（道補）ふれあい大橋長寿命化工事）",
+      "result": "原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "kakegawa-r8-aug-26",
-      "session_id": "r8-aug",
-      "number_label": "認第16号",
-      "kind": "認定",
-      "title": "令和７年度掛川市浄化槽市町村設置推進事業会計決算の認定について",
-      "result": "認定",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "第78号議案",
+      "kind": "議案",
+      "title": "公平委員会委員の選任について（詰坂一代）",
+      "result": "同意",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "kakegawa-r8-aug-27",
-      "session_id": "r8-aug",
-      "number_label": "報告第５号",
-      "kind": "報告",
-      "title": "健全化判断比率の報告について",
-      "result": "受理",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "第79号議案",
+      "kind": "議案",
+      "title": "固定資産評価審査委員会委員の選任について（増田和宏）",
+      "result": "同意",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "kakegawa-r8-aug-28",
-      "session_id": "r8-aug",
-      "number_label": "報告第６号",
-      "kind": "報告",
-      "title": "資金不足比率の報告について",
-      "result": "受理",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "第80号議案",
+      "kind": "議案",
+      "title": "教育委員会委員の任命について（永田恵実子）",
+      "result": "同意",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf",
       "source_is_pdf": true,
       "sort_order": 28
     },
     {
-      "id": "kakegawa-r8-aug-29",
-      "session_id": "r8-aug",
-      "number_label": "議発第７号",
-      "kind": "議発",
-      "title": "「学校給食費の負担軽減の拡充及び財源措置の充実を求める意見書」の提出について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
+      "id": "fujieda-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "発議案第2号",
+      "kind": "発議案",
+      "title": "「防災庁」発足を見据えた地方自治体との連携および防災体制の強化を求める意見書",
+      "result": "結果の表現は公式資料で未確認（議会だより第240号の目視確認待ち）",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
       "source_is_pdf": true,
       "sort_order": 29
     },
     {
-      "id": "kakegawa-r8-aug-30",
-      "session_id": "r8-aug",
-      "number_label": "請願第２号",
-      "kind": "請願",
-      "title": "非核三原則の堅持を求める意見書提出を求める請願書",
-      "result": "不採択",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf",
-      "source_is_pdf": true,
-      "sort_order": 30
-    },
-    {
-      "id": "kakegawa-r8-nov-01",
-      "session_id": "r8-nov",
-      "number_label": "議案第108号",
+      "id": "fujieda-r8-may-01",
+      "session_id": "r8-may",
+      "number_label": "第34号議案",
       "kind": "議案",
-      "title": "令和８年度掛川市一般会計補正予算（第４号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "監査委員の選任について",
+      "result": "全会一致で原案同意",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27304.html",
+      "source_is_pdf": false,
       "sort_order": 1
     },
     {
-      "id": "kakegawa-r8-nov-02",
-      "session_id": "r8-nov",
-      "number_label": "議案第109号",
+      "id": "fujieda-r8-november-01",
+      "session_id": "r8-november",
+      "number_label": "第81号議案",
       "kind": "議案",
-      "title": "令和８年度掛川市一般会計補正予算（第５号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "令和8年度藤枝市一般会計補正予算（第5号）",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "fujieda-r8-november-02",
+      "session_id": "r8-november",
+      "number_label": "第82号議案",
+      "kind": "議案",
+      "title": "令和8年度藤枝市国民健康保険事業特別会計補正予算（第2号）",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 2
     },
     {
-      "id": "kakegawa-r8-nov-03",
-      "session_id": "r8-nov",
-      "number_label": "議案第110号",
+      "id": "fujieda-r8-november-03",
+      "session_id": "r8-november",
+      "number_label": "第83号議案",
       "kind": "議案",
-      "title": "令和８年度掛川市国民健康保険特別会計補正予算（第３号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "令和8年度藤枝市駐車場事業特別会計補正予算（第1号）",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 3
     },
     {
-      "id": "kakegawa-r8-nov-04",
-      "session_id": "r8-nov",
-      "number_label": "議案第111号",
+      "id": "fujieda-r8-november-04",
+      "session_id": "r8-november",
+      "number_label": "第84号議案",
       "kind": "議案",
-      "title": "令和８年度掛川市後期高齢者医療保険特別会計補正予算（第２号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "令和8年度藤枝市介護保険特別会計補正予算（第3号）",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 4
     },
     {
-      "id": "kakegawa-r8-nov-05",
-      "session_id": "r8-nov",
-      "number_label": "議案第112号",
+      "id": "fujieda-r8-november-05",
+      "session_id": "r8-november",
+      "number_label": "第85号議案",
       "kind": "議案",
-      "title": "令和８年度掛川市介護保険特別会計補正予算（第２号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "令和8年度藤枝市病院事業会計補正予算（第2号）",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 5
     },
     {
-      "id": "kakegawa-r8-nov-06",
-      "session_id": "r8-nov",
-      "number_label": "議案第113号",
+      "id": "fujieda-r8-november-06",
+      "session_id": "r8-november",
+      "number_label": "第86号議案",
       "kind": "議案",
-      "title": "令和８年度掛川市水道事業会計補正予算（第１号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "特別職の職員の給与に関する条例の一部を改正する条例",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 6
     },
     {
-      "id": "kakegawa-r8-nov-07",
-      "session_id": "r8-nov",
-      "number_label": "議案第114号",
+      "id": "fujieda-r8-november-07",
+      "session_id": "r8-november",
+      "number_label": "第87号議案",
       "kind": "議案",
-      "title": "令和８年度掛川市水道事業会計補正予算（第２号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市職員の給与に関する条例の一部を改正する条例",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 7
     },
     {
-      "id": "kakegawa-r8-nov-08",
-      "session_id": "r8-nov",
-      "number_label": "議案第115号",
+      "id": "fujieda-r8-november-08",
+      "session_id": "r8-november",
+      "number_label": "第88号議案",
       "kind": "議案",
-      "title": "令和８年度掛川市簡易水道事業会計補正予算（第１号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市議会議員の議員報酬及び期末手当の支給並びに費用弁償条例の一部を改正する条例",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 8
     },
     {
-      "id": "kakegawa-r8-nov-09",
-      "session_id": "r8-nov",
-      "number_label": "議案第116号",
+      "id": "fujieda-r8-november-09",
+      "session_id": "r8-november",
+      "number_label": "第89号議案",
       "kind": "議案",
-      "title": "令和８年度掛川市公共下水道事業会計補正予算（第１号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 9
     },
     {
-      "id": "kakegawa-r8-nov-10",
-      "session_id": "r8-nov",
-      "number_label": "議案第117号",
+      "id": "fujieda-r8-november-10",
+      "session_id": "r8-november",
+      "number_label": "第90号議案",
       "kind": "議案",
-      "title": "令和８年度掛川市農業集落排水事業会計補正予算（第１号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市税条例の一部を改正する条例",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 10
     },
     {
-      "id": "kakegawa-r8-nov-11",
-      "session_id": "r8-nov",
-      "number_label": "議案第118号",
+      "id": "fujieda-r8-november-11",
+      "session_id": "r8-november",
+      "number_label": "第91号議案",
       "kind": "議案",
-      "title": "令和８年度掛川市浄化槽市町村設置推進事業会計補正予算（第１号）について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市霊きゅう自動車使用条例を廃止する条例",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 11
     },
     {
-      "id": "kakegawa-r8-nov-12",
-      "session_id": "r8-nov",
-      "number_label": "議案第119号",
+      "id": "fujieda-r8-november-12",
+      "session_id": "r8-november",
+      "number_label": "第92号議案",
       "kind": "議案",
-      "title": "掛川市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市民の歯や口の健康づくり条例の一部を改正する条例",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 12
     },
     {
-      "id": "kakegawa-r8-nov-13",
-      "session_id": "r8-nov",
-      "number_label": "議案第120号",
+      "id": "fujieda-r8-november-13",
+      "session_id": "r8-november",
+      "number_label": "第93号議案",
       "kind": "議案",
-      "title": "掛川市特別職の職員で常勤のものの給料等に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市景観条例の一部を改正する条例",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 13
     },
     {
-      "id": "kakegawa-r8-nov-14",
-      "session_id": "r8-nov",
-      "number_label": "議案第121号",
+      "id": "fujieda-r8-november-14",
+      "session_id": "r8-november",
+      "number_label": "第94号議案",
       "kind": "議案",
-      "title": "掛川市教育長の給与及び勤務時間等に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市普通河川条例の一部を改正する条例",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 14
     },
     {
-      "id": "kakegawa-r8-nov-15",
-      "session_id": "r8-nov",
-      "number_label": "議案第122号",
+      "id": "fujieda-r8-november-15",
+      "session_id": "r8-november",
+      "number_label": "第95号議案",
       "kind": "議案",
-      "title": "掛川市職員の給与に関する条例及び掛川市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市立総合病院使用料及び手数料条例の一部を改正する条例",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 15
     },
     {
-      "id": "kakegawa-r8-nov-16",
-      "session_id": "r8-nov",
-      "number_label": "議案第123号",
+      "id": "fujieda-r8-november-16",
+      "session_id": "r8-november",
+      "number_label": "第96号議案",
       "kind": "議案",
-      "title": "掛川市職員の特殊勤務手当に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市これからの部活動及び学びの環境応援基金条例",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 16
     },
     {
-      "id": "kakegawa-r8-nov-17",
-      "session_id": "r8-nov",
-      "number_label": "議案第124号",
+      "id": "fujieda-r8-november-17",
+      "session_id": "r8-november",
+      "number_label": "第97号議案",
       "kind": "議案",
-      "title": "掛川市認可地縁団体印鑑条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市岡部玉露の里の指定管理者の指定について",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 17
     },
     {
-      "id": "kakegawa-r8-nov-18",
-      "session_id": "r8-nov",
-      "number_label": "議案第125号",
+      "id": "fujieda-r8-november-18",
+      "session_id": "r8-november",
+      "number_label": "第98号議案",
       "kind": "議案",
-      "title": "掛川市立学校設置条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝総合運動公園の指定管理者の指定について",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 18
     },
     {
-      "id": "kakegawa-r8-nov-19",
-      "session_id": "r8-nov",
-      "number_label": "議案第126号",
+      "id": "fujieda-r8-november-19",
+      "session_id": "r8-november",
+      "number_label": "第99号議案",
       "kind": "議案",
-      "title": "静岡地方税滞納整理機構規約の変更について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市民グラウンド・藤枝市民テニス場の指定管理者の指定について",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 19
     },
     {
-      "id": "kakegawa-r8-nov-20",
-      "session_id": "r8-nov",
-      "number_label": "議案第127号",
+      "id": "fujieda-r8-november-20",
+      "session_id": "r8-november",
+      "number_label": "第100号議案",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（掛川市清水邸）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市民体育館・藤枝市武道館の指定管理者の指定について",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 20
     },
     {
-      "id": "kakegawa-r8-nov-21",
-      "session_id": "r8-nov",
-      "number_label": "議案第128号",
+      "id": "fujieda-r8-november-21",
+      "session_id": "r8-november",
+      "number_label": "第101号議案",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（掛川市スポーツ施設）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "大久保グラススキー場・大久保キャンプ場の指定管理者の指定について",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 21
     },
     {
-      "id": "kakegawa-r8-nov-22",
-      "session_id": "r8-nov",
-      "number_label": "議案第129号",
+      "id": "fujieda-r8-november-22",
+      "session_id": "r8-november",
+      "number_label": "第102号議案",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（掛川市再開発住宅）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市福祉センターきすみれの指定管理者の指定について",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 22
     },
     {
-      "id": "kakegawa-r8-nov-23",
-      "session_id": "r8-nov",
-      "number_label": "議案第130号",
+      "id": "fujieda-r8-november-23",
+      "session_id": "r8-november",
+      "number_label": "第103号議案",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（掛川市住環境整備モデル住宅）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "養護老人ホーム藤枝市立円月荘の指定管理者の指定について",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 23
     },
     {
-      "id": "kakegawa-r8-nov-24",
-      "session_id": "r8-nov",
-      "number_label": "議案第131号",
+      "id": "fujieda-r8-november-24",
+      "session_id": "r8-november",
+      "number_label": "第104号議案",
       "kind": "議案",
-      "title": "公の施設の指定管理者の指定について（遠州南部とうもんの里総合案内所）",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "title": "藤枝市老人福祉センター藤美園の指定管理者の指定について",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 24
     },
     {
-      "id": "kakegawa-r8-nov-25",
-      "session_id": "r8-nov",
-      "number_label": "議発第8号",
-      "kind": "議発",
-      "title": "掛川市議会の保有する個人情報の保護に関する条例の一部改正について",
-      "result": "原案可決",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "id": "fujieda-r8-november-25",
+      "session_id": "r8-november",
+      "number_label": "第105号議案",
+      "kind": "議案",
+      "title": "いきいきサロン藤の里の指定管理者の指定について",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 25
     },
     {
-      "id": "kakegawa-r8-nov-26",
-      "session_id": "r8-nov",
-      "number_label": "請願第3号",
-      "kind": "請願",
-      "title": "「要支援１」を令和９年度より“従前（介護保険）相当サービス”の対象から外すことの撤回を求める請願書",
-      "result": "不採択",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "id": "fujieda-r8-november-26",
+      "session_id": "r8-november",
+      "number_label": "第106号議案",
+      "kind": "議案",
+      "title": "志太・榛原地域救急医療センターの指定管理者の指定について",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 26
     },
     {
-      "id": "kakegawa-r8-nov-27",
-      "session_id": "r8-nov",
-      "number_label": "請願第4号",
-      "kind": "請願",
-      "title": "国民健康保険税の引き下げを含めた見直しを求める請願書",
-      "result": "不採択",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "id": "fujieda-r8-november-27",
+      "session_id": "r8-november",
+      "number_label": "第107号議案",
+      "kind": "議案",
+      "title": "静岡地方税滞納整理機構規約の変更について",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 27
     },
     {
-      "id": "kakegawa-r8-nov-28",
-      "session_id": "r8-nov",
-      "number_label": "請願第5号",
-      "kind": "請願",
-      "title": "全ての小中学校の体育館にエアコンを設置し、学校体育館が子ども達の健やかな成長を保障し、緊急時の市民の生命・健康を守る施設となるよう整備することを求める請願書",
-      "result": "不採択",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf",
-      "source_is_pdf": true,
+      "id": "fujieda-r8-november-28",
+      "session_id": "r8-november",
+      "number_label": "第108号議案",
+      "kind": "議案",
+      "title": "市有財産の取得について（（仮称）新学校給食センター厨房機器等）",
+      "result": "賛成多数で原案可決（賛成19・反対2）",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
       "sort_order": 28
+    },
+    {
+      "id": "fujieda-r8-november-29",
+      "session_id": "r8-november",
+      "number_label": "第109号議案",
+      "kind": "議案",
+      "title": "建設工事請負契約の締結について（（仮称）新学校給食センター建築工事）",
+      "result": "賛成多数で原案可決（賛成19・反対2）",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
+      "sort_order": 29
+    },
+    {
+      "id": "fujieda-r8-november-30",
+      "session_id": "r8-november",
+      "number_label": "第110号議案",
+      "kind": "議案",
+      "title": "建設工事請負契約の締結について（（仮称）新学校給食センター電気設備工事）",
+      "result": "賛成多数で原案可決（賛成19・反対2）",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
+      "sort_order": 30
+    },
+    {
+      "id": "fujieda-r8-november-31",
+      "session_id": "r8-november",
+      "number_label": "第111号議案",
+      "kind": "議案",
+      "title": "建設工事請負契約の締結について（（仮称）新学校給食センター空調設備工事）",
+      "result": "賛成多数で原案可決（賛成19・反対2）",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
+      "sort_order": 31
+    },
+    {
+      "id": "fujieda-r8-november-32",
+      "session_id": "r8-november",
+      "number_label": "第112号議案",
+      "kind": "議案",
+      "title": "建設工事請負契約の締結について（（仮称）新学校給食センター衛生設備工事）",
+      "result": "賛成多数で原案可決（賛成19・反対2）",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
+      "sort_order": 32
+    },
+    {
+      "id": "fujieda-r8-november-33",
+      "session_id": "r8-november",
+      "number_label": "諮問第4号",
+      "kind": "諮問",
+      "title": "人権擁護委員候補者の推薦について",
+      "result": "全会一致で適当と認める",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
+      "sort_order": 33
+    },
+    {
+      "id": "fujieda-r8-november-34",
+      "session_id": "r8-november",
+      "number_label": "発議案第3号",
+      "kind": "発議案",
+      "title": "労働時間法制の検討に向けた丁寧かつ建設的な議論を求める意見書",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
+      "sort_order": 34
+    },
+    {
+      "id": "fujieda-r8-november-35",
+      "session_id": "r8-november",
+      "number_label": "発議案第4号",
+      "kind": "発議案",
+      "title": "藤枝市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "全会一致で原案可決",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
+      "sort_order": 35
+    },
+    {
+      "id": "fujieda-r8-november-36",
+      "session_id": "r8-november",
+      "number_label": "陳第1号",
+      "kind": "陳情",
+      "title": "子育て世帯への経済的支援の拡充を求める陳情",
+      "result": "項目別審査（項目1趣旨採択 賛成11・反対10、項目2不採択 賛成10・反対11、項目3・4趣旨採択 賛成11・反対10、項目5採択 賛成11・反対10）",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html",
+      "source_is_pdf": false,
+      "sort_order": 36
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "kakegawa-r8-june-01",
+      "bill_id": "fujieda-r8-june-01",
       "level": "normal",
-      "summary": "「令和８年度掛川市一般会計補正予算（第１号）について」は、令和8年第2回（6月）定例会の公式資料に議案第67号として掲載されています。結果は「原案可決（賛成19・反対1）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市一般会計補正予算（第１号）について」は、令和8年第2回（6月）定例会の公式資料に議案第67号として掲載されています。結果は「原案可決（賛成19・反対1）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「令和8年度藤枝市一般会計補正予算（第2号）」は、令和8年6月定例月議会の公式資料に第35号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度藤枝市一般会計補正予算（第2号）」は、令和8年6月定例月議会の公式資料に第35号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-02",
+      "bill_id": "fujieda-r8-june-02",
       "level": "normal",
-      "summary": "「令和８年度掛川市国民健康保険特別会計補正予算（第１号）について」は、令和8年第2回（6月）定例会の公式資料に議案第68号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市国民健康保険特別会計補正予算（第１号）について」は、令和8年第2回（6月）定例会の公式資料に議案第68号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「令和8年度藤枝市介護保険特別会計補正予算（第1号）」は、令和8年6月定例月議会の公式資料に第36号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度藤枝市介護保険特別会計補正予算（第1号）」は、令和8年6月定例月議会の公式資料に第36号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-03",
+      "bill_id": "fujieda-r8-june-03",
       "level": "normal",
-      "summary": "「掛川市税条例の一部改正について」は、令和8年第2回（6月）定例会の公式資料に議案第69号として掲載されています。結果は「原案可決（賛成19・反対1）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市税条例の一部改正について」は、令和8年第2回（6月）定例会の公式資料に議案第69号として掲載されています。結果は「原案可決（賛成19・反対1）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「藤枝市行政手続条例の一部を改正する条例」は、令和8年6月定例月議会の公式資料に第37号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市行政手続条例の一部を改正する条例」は、令和8年6月定例月議会の公式資料に第37号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-04",
+      "bill_id": "fujieda-r8-june-04",
       "level": "normal",
-      "summary": "「掛川市都市計画税条例の一部改正について」は、令和8年第2回（6月）定例会の公式資料に議案第70号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市都市計画税条例の一部改正について」は、令和8年第2回（6月）定例会の公式資料に議案第70号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「藤枝市消防団員等公務災害補償条例の一部を改正する条例」は、令和8年6月定例月議会の公式資料に第38号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市消防団員等公務災害補償条例の一部を改正する条例」は、令和8年6月定例月議会の公式資料に第38号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-05",
+      "bill_id": "fujieda-r8-june-05",
       "level": "normal",
-      "summary": "「掛川市介護保険条例の一部改正について」は、令和8年第2回（6月）定例会の公式資料に議案第71号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市介護保険条例の一部改正について」は、令和8年第2回（6月）定例会の公式資料に議案第71号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「藤枝市税条例の一部を改正する条例」は、令和8年6月定例月議会の公式資料に第39号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市税条例の一部を改正する条例」は、令和8年6月定例月議会の公式資料に第39号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-06",
+      "bill_id": "fujieda-r8-june-06",
       "level": "normal",
-      "summary": "「財産の処分について（第１期タブレット端末）」は、令和8年第2回（6月）定例会の公式資料に議案第72号として掲載されています。結果は「原案可決（賛成18・反対2）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の処分について（第１期タブレット端末）」は、令和8年第2回（6月）定例会の公式資料に議案第72号として掲載されています。結果は「原案可決（賛成18・反対2）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「藤枝市都市計画税条例の一部を改正する条例」は、令和8年6月定例月議会の公式資料に第40号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市都市計画税条例の一部を改正する条例」は、令和8年6月定例月議会の公式資料に第40号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-07",
+      "bill_id": "fujieda-r8-june-07",
       "level": "normal",
-      "summary": "「掛川市道路線の認定について」は、令和8年第2回（6月）定例会の公式資料に議案第73号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市道路線の認定について」は、令和8年第2回（6月）定例会の公式資料に議案第73号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「藤枝市印鑑条例の一部を改正する条例」は、令和8年6月定例月議会の公式資料に第41号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市印鑑条例の一部を改正する条例」は、令和8年6月定例月議会の公式資料に第41号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-08",
+      "bill_id": "fujieda-r8-june-08",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（掛川市税条例の一部改正）」は、令和8年第2回（6月）定例会の公式資料に議案第74号として掲載されています。結果は「承認」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（掛川市税条例の一部改正）」は、令和8年第2回（6月）定例会の公式資料に議案第74号として掲載されています。結果は「承認」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「藤枝市介護保険条例の一部を改正する条例」は、令和8年6月定例月議会の公式資料に第42号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市介護保険条例の一部を改正する条例」は、令和8年6月定例月議会の公式資料に第42号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-09",
+      "bill_id": "fujieda-r8-june-09",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（掛川市国民健康保険税条例の一部改正）」は、令和8年第2回（6月）定例会の公式資料に議案第75号として掲載されています。結果は「承認（賛成19・反対1）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（掛川市国民健康保険税条例の一部改正）」は、令和8年第2回（6月）定例会の公式資料に議案第75号として掲載されています。結果は「承認（賛成19・反対1）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例」は、令和8年6月定例月議会の公式資料に第43号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例」は、令和8年6月定例月議会の公式資料に第43号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-10",
+      "bill_id": "fujieda-r8-june-10",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第76号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第76号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「市道路線の廃止について」は、令和8年6月定例月議会の公式資料に第44号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市道路線の廃止について」は、令和8年6月定例月議会の公式資料に第44号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-11",
+      "bill_id": "fujieda-r8-june-11",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第77号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第77号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「市道路線の認定について」は、令和8年6月定例月議会の公式資料に第45号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市道路線の認定について」は、令和8年6月定例月議会の公式資料に第45号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-12",
+      "bill_id": "fujieda-r8-june-12",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第78号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第78号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（栗原博司）」は、令和8年6月定例月議会の公式資料に第46号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（栗原博司）」は、令和8年6月定例月議会の公式資料に第46号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-13",
+      "bill_id": "fujieda-r8-june-13",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第79号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第79号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（岩本光雄）」は、令和8年6月定例月議会の公式資料に第47号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（岩本光雄）」は、令和8年6月定例月議会の公式資料に第47号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-14",
+      "bill_id": "fujieda-r8-june-14",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第80号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第80号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（髙橋君雄）」は、令和8年6月定例月議会の公式資料に第48号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（髙橋君雄）」は、令和8年6月定例月議会の公式資料に第48号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-15",
+      "bill_id": "fujieda-r8-june-15",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第81号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第81号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（桒原伸充）」は、令和8年6月定例月議会の公式資料に第49号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（桒原伸充）」は、令和8年6月定例月議会の公式資料に第49号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-16",
+      "bill_id": "fujieda-r8-june-16",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第82号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第82号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（増田俊平）」は、令和8年6月定例月議会の公式資料に第50号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（増田俊平）」は、令和8年6月定例月議会の公式資料に第50号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-17",
+      "bill_id": "fujieda-r8-june-17",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第83号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第83号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（仲田好毅）」は、令和8年6月定例月議会の公式資料に第51号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（仲田好毅）」は、令和8年6月定例月議会の公式資料に第51号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-18",
+      "bill_id": "fujieda-r8-june-18",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第84号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第84号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（杉本裕明）」は、令和8年6月定例月議会の公式資料に第52号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（杉本裕明）」は、令和8年6月定例月議会の公式資料に第52号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-19",
+      "bill_id": "fujieda-r8-june-19",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第85号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第85号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（大石康弘）」は、令和8年6月定例月議会の公式資料に第53号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（大石康弘）」は、令和8年6月定例月議会の公式資料に第53号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-20",
+      "bill_id": "fujieda-r8-june-20",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第86号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第86号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（藪﨑眞古人）」は、令和8年6月定例月議会の公式資料に第54号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（藪﨑眞古人）」は、令和8年6月定例月議会の公式資料に第54号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-21",
+      "bill_id": "fujieda-r8-june-21",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第87号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第87号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（桑山壽美男）」は、令和8年6月定例月議会の公式資料に第55号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（桑山壽美男）」は、令和8年6月定例月議会の公式資料に第55号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-22",
+      "bill_id": "fujieda-r8-june-22",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第88号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第88号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（松浦久美子）」は、令和8年6月定例月議会の公式資料に第56号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（松浦久美子）」は、令和8年6月定例月議会の公式資料に第56号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-23",
+      "bill_id": "fujieda-r8-june-23",
       "level": "normal",
-      "summary": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第89号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市農業委員会委員の任命について」は、令和8年第2回（6月）定例会の公式資料に議案第89号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（田森喜治）」は、令和8年6月定例月議会の公式資料に第57号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（田森喜治）」は、令和8年6月定例月議会の公式資料に第57号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-24",
+      "bill_id": "fujieda-r8-june-24",
       "level": "normal",
-      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第90号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第90号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（上山優）」は、令和8年6月定例月議会の公式資料に第58号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（上山優）」は、令和8年6月定例月議会の公式資料に第58号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-25",
+      "bill_id": "fujieda-r8-june-25",
       "level": "normal",
-      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第91号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第91号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（海野みのり）」は、令和8年6月定例月議会の公式資料に第59号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（海野みのり）」は、令和8年6月定例月議会の公式資料に第59号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-26",
+      "bill_id": "fujieda-r8-june-26",
       "level": "normal",
-      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第92号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第92号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（澤口のり子）」は、令和8年6月定例月議会の公式資料に第60号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（澤口のり子）」は、令和8年6月定例月議会の公式資料に第60号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-27",
+      "bill_id": "fujieda-r8-june-27",
       "level": "normal",
-      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第93号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第93号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（梅原康浩）」は、令和8年6月定例月議会の公式資料に第61号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（梅原康浩）」は、令和8年6月定例月議会の公式資料に第61号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-28",
+      "bill_id": "fujieda-r8-june-28",
       "level": "normal",
-      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第94号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第94号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「農業委員会委員の任命について（木野浩満）」は、令和8年6月定例月議会の公式資料に第62号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命について（木野浩満）」は、令和8年6月定例月議会の公式資料に第62号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-29",
+      "bill_id": "fujieda-r8-june-29",
       "level": "normal",
-      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第95号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第95号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「人権擁護委員候補者の推薦について（戸塚敏雄）」は、令和8年6月定例月議会の公式資料に諮問第1号として掲載されています。結果は「適当と認める趣旨の答申」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について（戸塚敏雄）」は、令和8年6月定例月議会の公式資料に諮問第1号として掲載されています。結果は「適当と認める趣旨の答申」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-30",
+      "bill_id": "fujieda-r8-june-30",
       "level": "normal",
-      "summary": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第96号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市桜木財産区管理委員の選任について」は、令和8年第2回（6月）定例会の公式資料に議案第96号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「人権擁護委員候補者の推薦について（竹下蓉子）」は、令和8年6月定例月議会の公式資料に諮問第2号として掲載されています。結果は「適当と認める趣旨の答申」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について（竹下蓉子）」は、令和8年6月定例月議会の公式資料に諮問第2号として掲載されています。結果は「適当と認める趣旨の答申」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-31",
+      "bill_id": "fujieda-r8-june-31",
       "level": "normal",
-      "summary": "「令和８年度掛川市一般会計補正予算（第２号）について」は、令和8年第2回（6月）定例会の公式資料に議案第97号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市一般会計補正予算（第２号）について」は、令和8年第2回（6月）定例会の公式資料に議案第97号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「人権擁護委員候補者の推薦について（森豊通）」は、令和8年6月定例月議会の公式資料に諮問第3号として掲載されています。結果は「適当と認める趣旨の答申」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について（森豊通）」は、令和8年6月定例月議会の公式資料に諮問第3号として掲載されています。結果は「適当と認める趣旨の答申」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/R80609giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-32",
+      "bill_id": "fujieda-r8-june-32",
       "level": "normal",
-      "summary": "「令和７年度掛川市一般会計繰越明許費の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第１号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市一般会計繰越明許費の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第１号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書」は、令和8年6月定例月議会の公式資料に発議案第1号として掲載されています。結果は「結果の表現は公式資料で未確認（議会だより第239号の目視確認待ち）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書」は、令和8年6月定例月議会の公式資料に発議案第1号として掲載されています。結果は「結果の表現は公式資料で未確認（議会だより第239号の目視確認待ち）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-33",
+      "bill_id": "fujieda-r8-september-01",
       "level": "normal",
-      "summary": "「令和７年度掛川市一般会計事故繰越しの報告について」は、令和8年第2回（6月）定例会の公式資料に報告第２号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市一般会計事故繰越しの報告について」は、令和8年第2回（6月）定例会の公式資料に報告第２号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「令和7年度藤枝市一般会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第1号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度藤枝市一般会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第1号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-34",
+      "bill_id": "fujieda-r8-september-02",
       "level": "normal",
-      "summary": "「令和７年度掛川市水道事業会計予算繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第３号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市水道事業会計予算繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第３号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「令和7年度藤枝市国民健康保険事業特別会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第2号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度藤枝市国民健康保険事業特別会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第2号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-35",
+      "bill_id": "fujieda-r8-september-03",
       "level": "normal",
-      "summary": "「令和７年度掛川市公共下水道事業会計予算繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第４号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市公共下水道事業会計予算繰越計算書の報告について」は、令和8年第2回（6月）定例会の公式資料に報告第４号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「令和7年度藤枝市土地取得特別会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第3号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度藤枝市土地取得特別会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第3号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-36",
+      "bill_id": "fujieda-r8-september-04",
       "level": "normal",
-      "summary": "「「物価高騰等に対応した中小企業・小規模事業者への緊急支援を求める意見書」の提出について」は、令和8年第2回（6月）定例会の公式資料に議発第5号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「「物価高騰等に対応した中小企業・小規模事業者への緊急支援を求める意見書」の提出について」は、令和8年第2回（6月）定例会の公式資料に議発第5号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「令和7年度藤枝市駐車場事業特別会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第4号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度藤枝市駐車場事業特別会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第4号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-37",
+      "bill_id": "fujieda-r8-september-05",
       "level": "normal",
-      "summary": "「宿泊税検討特別委員会の設置について」は、令和8年第2回（6月）定例会の公式資料に議発第6号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「宿泊税検討特別委員会の設置について」は、令和8年第2回（6月）定例会の公式資料に議発第6号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「令和7年度藤枝市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第5号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度藤枝市介護保険特別会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第5号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-38",
+      "bill_id": "fujieda-r8-september-06",
       "level": "normal",
-      "summary": "「経済状況悪化が進行する中で、市内中小事業者への支援を求める請願」は、令和8年第2回（6月）定例会の公式資料に請願第1号として掲載されています。結果は「不採択（賛成4・反対16）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「経済状況悪化が進行する中で、市内中小事業者への支援を求める請願」は、令和8年第2回（6月）定例会の公式資料に請願第1号として掲載されています。結果は「不採択（賛成4・反対16）」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「令和7年度藤枝市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第6号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度藤枝市後期高齢者医療特別会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第6号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-june-39",
+      "bill_id": "fujieda-r8-september-07",
       "level": "normal",
-      "summary": "「公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情」は、令和8年第2回（6月）定例会の公式資料に陳情第1号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情」は、令和8年第2回（6月）定例会の公式資料に陳情第1号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/5/9/9/_/__8_6__________.pdf"
+      "summary": "「令和7年度藤枝市内陸フロンティア事業特別会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度藤枝市内陸フロンティア事業特別会計歳入歳出決算の認定について」は、令和8年9月定例月議会の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-01",
+      "bill_id": "fujieda-r8-september-08",
       "level": "normal",
-      "summary": "「令和８年度掛川市一般会計補正予算（第３号）について」は、令和8年第3回（8月）定例会の公式資料に議案第98号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市一般会計補正予算（第３号）について」は、令和8年第3回（8月）定例会の公式資料に議案第98号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「令和7年度藤枝市病院事業会計決算の認定について」は、令和8年9月定例月議会の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度藤枝市病院事業会計決算の認定について」は、令和8年9月定例月議会の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-02",
+      "bill_id": "fujieda-r8-september-09",
       "level": "normal",
-      "summary": "「令和８年度掛川市国民健康保険特別会計補正予算（第２号）について」は、令和8年第3回（8月）定例会の公式資料に議案第99号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市国民健康保険特別会計補正予算（第２号）について」は、令和8年第3回（8月）定例会の公式資料に議案第99号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「令和7年度藤枝市水道事業会計決算の認定について」は、令和8年9月定例月議会の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度藤枝市水道事業会計決算の認定について」は、令和8年9月定例月議会の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-03",
+      "bill_id": "fujieda-r8-september-10",
       "level": "normal",
-      "summary": "「令和８年度掛川市後期高齢者医療保険特別会計補正予算（第１号）について」は、令和8年第3回（8月）定例会の公式資料に議案第100号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市後期高齢者医療保険特別会計補正予算（第１号）について」は、令和8年第3回（8月）定例会の公式資料に議案第100号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「令和7年度藤枝市下水道事業会計決算の認定について」は、令和8年9月定例月議会の公式資料に認第10号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和7年度藤枝市下水道事業会計決算の認定について」は、令和8年9月定例月議会の公式資料に認第10号として掲載されています。結果は「認定」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-04",
+      "bill_id": "fujieda-r8-september-11",
       "level": "normal",
-      "summary": "「令和８年度掛川市介護保険特別会計補正予算（第１号）について」は、令和8年第3回（8月）定例会の公式資料に議案第101号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市介護保険特別会計補正予算（第１号）について」は、令和8年第3回（8月）定例会の公式資料に議案第101号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「令和8年度藤枝市一般会計補正予算（第3号）」は、令和8年9月定例月議会の公式資料に第63号議案として掲載されています。結果は「原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度藤枝市一般会計補正予算（第3号）」は、令和8年9月定例月議会の公式資料に第63号議案として掲載されています。結果は「原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-05",
+      "bill_id": "fujieda-r8-september-12",
       "level": "normal",
-      "summary": "「掛川市スポーツ施設条例の一部改正について」は、令和8年第3回（8月）定例会の公式資料に議案第102号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市スポーツ施設条例の一部改正について」は、令和8年第3回（8月）定例会の公式資料に議案第102号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「令和8年度藤枝市病院事業会計補正予算（第1号）」は、令和8年9月定例月議会の公式資料に第64号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度藤枝市病院事業会計補正予算（第1号）」は、令和8年9月定例月議会の公式資料に第64号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-06",
+      "bill_id": "fujieda-r8-september-13",
       "level": "normal",
-      "summary": "「掛川市消防団員等公務災害補償条例の一部改正について」は、令和8年第3回（8月）定例会の公式資料に議案第103号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市消防団員等公務災害補償条例の一部改正について」は、令和8年第3回（8月）定例会の公式資料に議案第103号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「令和8年度藤枝市一般会計補正予算（第4号）」は、令和8年9月定例月議会の公式資料に第65号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度藤枝市一般会計補正予算（第4号）」は、令和8年9月定例月議会の公式資料に第65号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-07",
+      "bill_id": "fujieda-r8-september-14",
       "level": "normal",
-      "summary": "「掛川市道路線の認定について」は、令和8年第3回（8月）定例会の公式資料に議案第104号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市道路線の認定について」は、令和8年第3回（8月）定例会の公式資料に議案第104号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「令和8年度藤枝市国民健康保険事業特別会計補正予算（第1号）」は、令和8年9月定例月議会の公式資料に第66号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度藤枝市国民健康保険事業特別会計補正予算（第1号）」は、令和8年9月定例月議会の公式資料に第66号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-08",
+      "bill_id": "fujieda-r8-september-15",
       "level": "normal",
-      "summary": "「令和７年度掛川市水道事業会計剰余金の処分について」は、令和8年第3回（8月）定例会の公式資料に議案第105号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市水道事業会計剰余金の処分について」は、令和8年第3回（8月）定例会の公式資料に議案第105号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「令和8年度藤枝市介護保険特別会計補正予算（第2号）」は、令和8年9月定例月議会の公式資料に第67号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度藤枝市介護保険特別会計補正予算（第2号）」は、令和8年9月定例月議会の公式資料に第67号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-09",
+      "bill_id": "fujieda-r8-september-16",
       "level": "normal",
-      "summary": "「令和７年度掛川市公共下水道事業会計剰余金の処分について」は、令和8年第3回（8月）定例会の公式資料に議案第106号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市公共下水道事業会計剰余金の処分について」は、令和8年第3回（8月）定例会の公式資料に議案第106号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「公共施設等の使用料改定に伴う関係条例の整備に関する条例」は、令和8年9月定例月議会の公式資料に第68号議案として掲載されています。結果は「原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公共施設等の使用料改定に伴う関係条例の整備に関する条例」は、令和8年9月定例月議会の公式資料に第68号議案として掲載されています。結果は「原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-10",
+      "bill_id": "fujieda-r8-september-17",
       "level": "normal",
-      "summary": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回（8月）定例会の公式資料に議案第107号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「人権擁護委員の推薦につき意見を求めることについて」は、令和8年第3回（8月）定例会の公式資料に議案第107号として掲載されています。結果は「同意」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「藤枝市自転車の快適で安全な利用の推進に関する条例の一部を改正する条例」は、令和8年9月定例月議会の公式資料に第69号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市自転車の快適で安全な利用の推進に関する条例の一部を改正する条例」は、令和8年9月定例月議会の公式資料に第69号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-11",
+      "bill_id": "fujieda-r8-september-18",
       "level": "normal",
-      "summary": "「令和７年度掛川市一般会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第１号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市一般会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第１号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「藤枝市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、令和8年9月定例月議会の公式資料に第70号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、令和8年9月定例月議会の公式資料に第70号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-12",
+      "bill_id": "fujieda-r8-september-19",
       "level": "normal",
-      "summary": "「令和７年度掛川市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第２号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市国民健康保険特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第２号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「藤枝市家庭的保育事業等の設備及び運営に関する基準を定める条例及び藤枝市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の一部を改正する条例」は、令和8年9月定例月議会の公式資料に第71号議案として掲載されています。結果は「原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市家庭的保育事業等の設備及び運営に関する基準を定める条例及び藤枝市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の一部を改正する条例」は、令和8年9月定例月議会の公式資料に第71号議案として掲載されています。結果は「原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-13",
+      "bill_id": "fujieda-r8-september-20",
       "level": "normal",
-      "summary": "「令和７年度掛川市後期高齢者医療保険特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第３号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市後期高齢者医療保険特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第３号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「藤枝市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年9月定例月議会の公式資料に第72号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年9月定例月議会の公式資料に第72号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-14",
+      "bill_id": "fujieda-r8-september-21",
       "level": "normal",
-      "summary": "「令和７年度掛川市介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第４号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市介護保険特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第４号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「藤枝市立総合病院使用料及び手数料条例の一部を改正する条例」は、令和8年9月定例月議会の公式資料に第73号議案として掲載されています。結果は「原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市立総合病院使用料及び手数料条例の一部を改正する条例」は、令和8年9月定例月議会の公式資料に第73号議案として掲載されています。結果は「原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-15",
+      "bill_id": "fujieda-r8-september-22",
       "level": "normal",
-      "summary": "「令和７年度掛川市公共用地取得特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第５号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市公共用地取得特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第５号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「市有財産（土地）の取得について（岡部町内谷）」は、令和8年9月定例月議会の公式資料に第74号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市有財産（土地）の取得について（岡部町内谷）」は、令和8年9月定例月議会の公式資料に第74号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-16",
+      "bill_id": "fujieda-r8-september-23",
       "level": "normal",
-      "summary": "「令和７年度掛川駅周辺施設管理特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第６号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川駅周辺施設管理特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第６号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「市有財産の取得について（電気式コンビオーブン）」は、令和8年9月定例月議会の公式資料に第75号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市有財産の取得について（電気式コンビオーブン）」は、令和8年9月定例月議会の公式資料に第75号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-17",
+      "bill_id": "fujieda-r8-september-24",
       "level": "normal",
-      "summary": "「令和７年度上西郷財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度上西郷財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第7号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「建設工事変更請負契約の締結について（令和6年災査定第29号 市道7地区155号線道路災害復旧工事）」は、令和8年9月定例月議会の公式資料に第76号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「建設工事変更請負契約の締結について（令和6年災査定第29号 市道7地区155号線道路災害復旧工事）」は、令和8年9月定例月議会の公式資料に第76号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-18",
+      "bill_id": "fujieda-r8-september-25",
       "level": "normal",
-      "summary": "「令和７年度桜木財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度桜木財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第8号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「建設工事請負契約の締結について（令和8年度（道補）ふれあい大橋長寿命化工事）」は、令和8年9月定例月議会の公式資料に第77号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「建設工事請負契約の締結について（令和8年度（道補）ふれあい大橋長寿命化工事）」は、令和8年9月定例月議会の公式資料に第77号議案として掲載されています。結果は「原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-19",
+      "bill_id": "fujieda-r8-september-26",
       "level": "normal",
-      "summary": "「令和７年度東山財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度東山財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第9号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「公平委員会委員の選任について（詰坂一代）」は、令和8年9月定例月議会の公式資料に第78号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「公平委員会委員の選任について（詰坂一代）」は、令和8年9月定例月議会の公式資料に第78号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-20",
+      "bill_id": "fujieda-r8-september-27",
       "level": "normal",
-      "summary": "「令和７年度佐束財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第10号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度佐束財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第10号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「固定資産評価審査委員会委員の選任について（増田和宏）」は、令和8年9月定例月議会の公式資料に第79号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「固定資産評価審査委員会委員の選任について（増田和宏）」は、令和8年9月定例月議会の公式資料に第79号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-21",
+      "bill_id": "fujieda-r8-september-28",
       "level": "normal",
-      "summary": "「令和７年度倉真財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第11号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度倉真財産区特別会計歳入歳出決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第11号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「教育委員会委員の任命について（永田恵実子）」は、令和8年9月定例月議会の公式資料に第80号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「教育委員会委員の任命について（永田恵実子）」は、令和8年9月定例月議会の公式資料に第80号議案として掲載されています。結果は「同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/135/080901giansyu.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-22",
+      "bill_id": "fujieda-r8-september-29",
       "level": "normal",
-      "summary": "「令和７年度掛川市水道事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第12号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市水道事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第12号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「「防災庁」発足を見据えた地方自治体との連携および防災体制の強化を求める意見書」は、令和8年9月定例月議会の公式資料に発議案第2号として掲載されています。結果は「結果の表現は公式資料で未確認（議会だより第240号の目視確認待ち）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「「防災庁」発足を見据えた地方自治体との連携および防災体制の強化を求める意見書」は、令和8年9月定例月議会の公式資料に発議案第2号として掲載されています。結果は「結果の表現は公式資料で未確認（議会だより第240号の目視確認待ち）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
-      "bill_id": "kakegawa-r8-aug-23",
+      "bill_id": "fujieda-r8-may-01",
       "level": "normal",
-      "summary": "「令和７年度掛川市簡易水道事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第13号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市簡易水道事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第13号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「監査委員の選任について」は、令和8年5月藤枝市議会開会議会の公式資料に第34号議案として掲載されています。結果は「全会一致で原案同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「監査委員の選任について」は、令和8年5月藤枝市議会開会議会の公式資料に第34号議案として掲載されています。結果は「全会一致で原案同意」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27304.html"
     },
     {
-      "bill_id": "kakegawa-r8-aug-24",
+      "bill_id": "fujieda-r8-november-01",
       "level": "normal",
-      "summary": "「令和７年度掛川市公共下水道事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第14号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市公共下水道事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第14号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「令和8年度藤枝市一般会計補正予算（第5号）」は、令和8年11月定例月議会の公式資料に第81号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度藤枝市一般会計補正予算（第5号）」は、令和8年11月定例月議会の公式資料に第81号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-aug-25",
+      "bill_id": "fujieda-r8-november-02",
       "level": "normal",
-      "summary": "「令和７年度掛川市農業集落排水事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第15号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市農業集落排水事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第15号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「令和8年度藤枝市国民健康保険事業特別会計補正予算（第2号）」は、令和8年11月定例月議会の公式資料に第82号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度藤枝市国民健康保険事業特別会計補正予算（第2号）」は、令和8年11月定例月議会の公式資料に第82号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-aug-26",
+      "bill_id": "fujieda-r8-november-03",
       "level": "normal",
-      "summary": "「令和７年度掛川市浄化槽市町村設置推進事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第16号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和７年度掛川市浄化槽市町村設置推進事業会計決算の認定について」は、令和8年第3回（8月）定例会の公式資料に認第16号として掲載されています。結果は「認定」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「令和8年度藤枝市駐車場事業特別会計補正予算（第1号）」は、令和8年11月定例月議会の公式資料に第83号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度藤枝市駐車場事業特別会計補正予算（第1号）」は、令和8年11月定例月議会の公式資料に第83号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-aug-27",
+      "bill_id": "fujieda-r8-november-04",
       "level": "normal",
-      "summary": "「健全化判断比率の報告について」は、令和8年第3回（8月）定例会の公式資料に報告第５号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「健全化判断比率の報告について」は、令和8年第3回（8月）定例会の公式資料に報告第５号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「令和8年度藤枝市介護保険特別会計補正予算（第3号）」は、令和8年11月定例月議会の公式資料に第84号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度藤枝市介護保険特別会計補正予算（第3号）」は、令和8年11月定例月議会の公式資料に第84号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-aug-28",
+      "bill_id": "fujieda-r8-november-05",
       "level": "normal",
-      "summary": "「資金不足比率の報告について」は、令和8年第3回（8月）定例会の公式資料に報告第６号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「資金不足比率の報告について」は、令和8年第3回（8月）定例会の公式資料に報告第６号として掲載されています。結果は「受理」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「令和8年度藤枝市病院事業会計補正予算（第2号）」は、令和8年11月定例月議会の公式資料に第85号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和8年度藤枝市病院事業会計補正予算（第2号）」は、令和8年11月定例月議会の公式資料に第85号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-aug-29",
+      "bill_id": "fujieda-r8-november-06",
       "level": "normal",
-      "summary": "「「学校給食費の負担軽減の拡充及び財源措置の充実を求める意見書」の提出について」は、令和8年第3回（8月）定例会の公式資料に議発第７号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「「学校給食費の負担軽減の拡充及び財源措置の充実を求める意見書」の提出について」は、令和8年第3回（8月）定例会の公式資料に議発第７号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「特別職の職員の給与に関する条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第86号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「特別職の職員の給与に関する条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第86号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-aug-30",
+      "bill_id": "fujieda-r8-november-07",
       "level": "normal",
-      "summary": "「非核三原則の堅持を求める意見書提出を求める請願書」は、令和8年第3回（8月）定例会の公式資料に請願第２号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「非核三原則の堅持を求める意見書提出を求める請願書」は、令和8年第3回（8月）定例会の公式資料に請願第２号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/2/4/3/4/_/__8_8__________.pdf"
+      "summary": "「藤枝市職員の給与に関する条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第87号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市職員の給与に関する条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第87号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-01",
+      "bill_id": "fujieda-r8-november-08",
       "level": "normal",
-      "summary": "「令和８年度掛川市一般会計補正予算（第４号）について」は、令和8年第4回（11月）定例会の公式資料に議案第108号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市一般会計補正予算（第４号）について」は、令和8年第4回（11月）定例会の公式資料に議案第108号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市議会議員の議員報酬及び期末手当の支給並びに費用弁償条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第88号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市議会議員の議員報酬及び期末手当の支給並びに費用弁償条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第88号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-02",
+      "bill_id": "fujieda-r8-november-09",
       "level": "normal",
-      "summary": "「令和８年度掛川市一般会計補正予算（第５号）について」は、令和8年第4回（11月）定例会の公式資料に議案第109号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市一般会計補正予算（第５号）について」は、令和8年第4回（11月）定例会の公式資料に議案第109号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第89号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第89号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-03",
+      "bill_id": "fujieda-r8-november-10",
       "level": "normal",
-      "summary": "「令和８年度掛川市国民健康保険特別会計補正予算（第３号）について」は、令和8年第4回（11月）定例会の公式資料に議案第110号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市国民健康保険特別会計補正予算（第３号）について」は、令和8年第4回（11月）定例会の公式資料に議案第110号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市税条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第90号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市税条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第90号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-04",
+      "bill_id": "fujieda-r8-november-11",
       "level": "normal",
-      "summary": "「令和８年度掛川市後期高齢者医療保険特別会計補正予算（第２号）について」は、令和8年第4回（11月）定例会の公式資料に議案第111号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市後期高齢者医療保険特別会計補正予算（第２号）について」は、令和8年第4回（11月）定例会の公式資料に議案第111号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市霊きゅう自動車使用条例を廃止する条例」は、令和8年11月定例月議会の公式資料に第91号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市霊きゅう自動車使用条例を廃止する条例」は、令和8年11月定例月議会の公式資料に第91号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-05",
+      "bill_id": "fujieda-r8-november-12",
       "level": "normal",
-      "summary": "「令和８年度掛川市介護保険特別会計補正予算（第２号）について」は、令和8年第4回（11月）定例会の公式資料に議案第112号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市介護保険特別会計補正予算（第２号）について」は、令和8年第4回（11月）定例会の公式資料に議案第112号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市民の歯や口の健康づくり条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第92号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市民の歯や口の健康づくり条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第92号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-06",
+      "bill_id": "fujieda-r8-november-13",
       "level": "normal",
-      "summary": "「令和８年度掛川市水道事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第113号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市水道事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第113号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市景観条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第93号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市景観条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第93号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-07",
+      "bill_id": "fujieda-r8-november-14",
       "level": "normal",
-      "summary": "「令和８年度掛川市水道事業会計補正予算（第２号）について」は、令和8年第4回（11月）定例会の公式資料に議案第114号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市水道事業会計補正予算（第２号）について」は、令和8年第4回（11月）定例会の公式資料に議案第114号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市普通河川条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第94号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市普通河川条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第94号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-08",
+      "bill_id": "fujieda-r8-november-15",
       "level": "normal",
-      "summary": "「令和８年度掛川市簡易水道事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第115号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市簡易水道事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第115号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市立総合病院使用料及び手数料条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第95号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市立総合病院使用料及び手数料条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に第95号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-09",
+      "bill_id": "fujieda-r8-november-16",
       "level": "normal",
-      "summary": "「令和８年度掛川市公共下水道事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第116号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市公共下水道事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第116号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市これからの部活動及び学びの環境応援基金条例」は、令和8年11月定例月議会の公式資料に第96号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市これからの部活動及び学びの環境応援基金条例」は、令和8年11月定例月議会の公式資料に第96号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-10",
+      "bill_id": "fujieda-r8-november-17",
       "level": "normal",
-      "summary": "「令和８年度掛川市農業集落排水事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第117号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市農業集落排水事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第117号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市岡部玉露の里の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第97号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市岡部玉露の里の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第97号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-11",
+      "bill_id": "fujieda-r8-november-18",
       "level": "normal",
-      "summary": "「令和８年度掛川市浄化槽市町村設置推進事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第118号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度掛川市浄化槽市町村設置推進事業会計補正予算（第１号）について」は、令和8年第4回（11月）定例会の公式資料に議案第118号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝総合運動公園の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第98号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝総合運動公園の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第98号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-12",
+      "bill_id": "fujieda-r8-november-19",
       "level": "normal",
-      "summary": "「掛川市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第119号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第119号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市民グラウンド・藤枝市民テニス場の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第99号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市民グラウンド・藤枝市民テニス場の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第99号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-13",
+      "bill_id": "fujieda-r8-november-20",
       "level": "normal",
-      "summary": "「掛川市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第120号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第120号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市民体育館・藤枝市武道館の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第100号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市民体育館・藤枝市武道館の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第100号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-14",
+      "bill_id": "fujieda-r8-november-21",
       "level": "normal",
-      "summary": "「掛川市教育長の給与及び勤務時間等に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第121号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市教育長の給与及び勤務時間等に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第121号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「大久保グラススキー場・大久保キャンプ場の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第101号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「大久保グラススキー場・大久保キャンプ場の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第101号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-15",
+      "bill_id": "fujieda-r8-november-22",
       "level": "normal",
-      "summary": "「掛川市職員の給与に関する条例及び掛川市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第122号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市職員の給与に関する条例及び掛川市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第122号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市福祉センターきすみれの指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第102号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市福祉センターきすみれの指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第102号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-16",
+      "bill_id": "fujieda-r8-november-23",
       "level": "normal",
-      "summary": "「掛川市職員の特殊勤務手当に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第123号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市職員の特殊勤務手当に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第123号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「養護老人ホーム藤枝市立円月荘の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第103号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「養護老人ホーム藤枝市立円月荘の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第103号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-17",
+      "bill_id": "fujieda-r8-november-24",
       "level": "normal",
-      "summary": "「掛川市認可地縁団体印鑑条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第124号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市認可地縁団体印鑑条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第124号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市老人福祉センター藤美園の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第104号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市老人福祉センター藤美園の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第104号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-18",
+      "bill_id": "fujieda-r8-november-25",
       "level": "normal",
-      "summary": "「掛川市立学校設置条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第125号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市立学校設置条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議案第125号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「いきいきサロン藤の里の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第105号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「いきいきサロン藤の里の指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第105号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-19",
+      "bill_id": "fujieda-r8-november-26",
       "level": "normal",
-      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年第4回（11月）定例会の公式資料に議案第126号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年第4回（11月）定例会の公式資料に議案第126号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「志太・榛原地域救急医療センターの指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第106号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「志太・榛原地域救急医療センターの指定管理者の指定について」は、令和8年11月定例月議会の公式資料に第106号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-20",
+      "bill_id": "fujieda-r8-november-27",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（掛川市清水邸）」は、令和8年第4回（11月）定例会の公式資料に議案第127号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（掛川市清水邸）」は、令和8年第4回（11月）定例会の公式資料に議案第127号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例月議会の公式資料に第107号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例月議会の公式資料に第107号議案として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-21",
+      "bill_id": "fujieda-r8-november-28",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（掛川市スポーツ施設）」は、令和8年第4回（11月）定例会の公式資料に議案第128号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（掛川市スポーツ施設）」は、令和8年第4回（11月）定例会の公式資料に議案第128号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「市有財産の取得について（（仮称）新学校給食センター厨房機器等）」は、令和8年11月定例月議会の公式資料に第108号議案として掲載されています。結果は「賛成多数で原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市有財産の取得について（（仮称）新学校給食センター厨房機器等）」は、令和8年11月定例月議会の公式資料に第108号議案として掲載されています。結果は「賛成多数で原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-22",
+      "bill_id": "fujieda-r8-november-29",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（掛川市再開発住宅）」は、令和8年第4回（11月）定例会の公式資料に議案第129号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（掛川市再開発住宅）」は、令和8年第4回（11月）定例会の公式資料に議案第129号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「建設工事請負契約の締結について（（仮称）新学校給食センター建築工事）」は、令和8年11月定例月議会の公式資料に第109号議案として掲載されています。結果は「賛成多数で原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「建設工事請負契約の締結について（（仮称）新学校給食センター建築工事）」は、令和8年11月定例月議会の公式資料に第109号議案として掲載されています。結果は「賛成多数で原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-23",
+      "bill_id": "fujieda-r8-november-30",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（掛川市住環境整備モデル住宅）」は、令和8年第4回（11月）定例会の公式資料に議案第130号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（掛川市住環境整備モデル住宅）」は、令和8年第4回（11月）定例会の公式資料に議案第130号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「建設工事請負契約の締結について（（仮称）新学校給食センター電気設備工事）」は、令和8年11月定例月議会の公式資料に第110号議案として掲載されています。結果は「賛成多数で原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「建設工事請負契約の締結について（（仮称）新学校給食センター電気設備工事）」は、令和8年11月定例月議会の公式資料に第110号議案として掲載されています。結果は「賛成多数で原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-24",
+      "bill_id": "fujieda-r8-november-31",
       "level": "normal",
-      "summary": "「公の施設の指定管理者の指定について（遠州南部とうもんの里総合案内所）」は、令和8年第4回（11月）定例会の公式資料に議案第131号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「公の施設の指定管理者の指定について（遠州南部とうもんの里総合案内所）」は、令和8年第4回（11月）定例会の公式資料に議案第131号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「建設工事請負契約の締結について（（仮称）新学校給食センター空調設備工事）」は、令和8年11月定例月議会の公式資料に第111号議案として掲載されています。結果は「賛成多数で原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「建設工事請負契約の締結について（（仮称）新学校給食センター空調設備工事）」は、令和8年11月定例月議会の公式資料に第111号議案として掲載されています。結果は「賛成多数で原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-25",
+      "bill_id": "fujieda-r8-november-32",
       "level": "normal",
-      "summary": "「掛川市議会の保有する個人情報の保護に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議発第8号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「掛川市議会の保有する個人情報の保護に関する条例の一部改正について」は、令和8年第4回（11月）定例会の公式資料に議発第8号として掲載されています。結果は「原案可決」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「建設工事請負契約の締結について（（仮称）新学校給食センター衛生設備工事）」は、令和8年11月定例月議会の公式資料に第112号議案として掲載されています。結果は「賛成多数で原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「建設工事請負契約の締結について（（仮称）新学校給食センター衛生設備工事）」は、令和8年11月定例月議会の公式資料に第112号議案として掲載されています。結果は「賛成多数で原案可決（賛成19・反対2）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-26",
+      "bill_id": "fujieda-r8-november-33",
       "level": "normal",
-      "summary": "「「要支援１」を令和９年度より“従前（介護保険）相当サービス”の対象から外すことの撤回を求める請願書」は、令和8年第4回（11月）定例会の公式資料に請願第3号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「「要支援１」を令和９年度より“従前（介護保険）相当サービス”の対象から外すことの撤回を求める請願書」は、令和8年第4回（11月）定例会の公式資料に請願第3号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「人権擁護委員候補者の推薦について」は、令和8年11月定例月議会の公式資料に諮問第4号として掲載されています。結果は「全会一致で適当と認める」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人権擁護委員候補者の推薦について」は、令和8年11月定例月議会の公式資料に諮問第4号として掲載されています。結果は「全会一致で適当と認める」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-27",
+      "bill_id": "fujieda-r8-november-34",
       "level": "normal",
-      "summary": "「国民健康保険税の引き下げを含めた見直しを求める請願書」は、令和8年第4回（11月）定例会の公式資料に請願第4号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「国民健康保険税の引き下げを含めた見直しを求める請願書」は、令和8年第4回（11月）定例会の公式資料に請願第4号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「労働時間法制の検討に向けた丁寧かつ建設的な議論を求める意見書」は、令和8年11月定例月議会の公式資料に発議案第3号として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「労働時間法制の検討に向けた丁寧かつ建設的な議論を求める意見書」は、令和8年11月定例月議会の公式資料に発議案第3号として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     },
     {
-      "bill_id": "kakegawa-r8-nov-28",
+      "bill_id": "fujieda-r8-november-35",
       "level": "normal",
-      "summary": "「全ての小中学校の体育館にエアコンを設置し、学校体育館が子ども達の健やかな成長を保障し、緊急時の市民の生命・健康を守る施設となるよう整備することを求める請願書」は、令和8年第4回（11月）定例会の公式資料に請願第5号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「全ての小中学校の体育館にエアコンを設置し、学校体育館が子ども達の健やかな成長を保障し、緊急時の市民の生命・健康を守る施設となるよう整備することを求める請願書」は、令和8年第4回（11月）定例会の公式資料に請願第5号として掲載されています。結果は「不採択」です。公式資料（掛川市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/7/4/7/8/_/__8_11__________.pdf"
+      "summary": "「藤枝市議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に発議案第4号として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「藤枝市議会の個人情報の保護に関する条例の一部を改正する条例」は、令和8年11月定例月議会の公式資料に発議案第4号として掲載されています。結果は「全会一致で原案可決」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
+    },
+    {
+      "bill_id": "fujieda-r8-november-36",
+      "level": "normal",
+      "summary": "「子育て世帯への経済的支援の拡充を求める陳情」は、令和8年11月定例月議会の公式資料に陳第1号として掲載されています。結果は「項目別審査（項目1趣旨採択 賛成11・反対10、項目2不採択 賛成10・反対11、項目3・4趣旨採択 賛成11・反対10、項目5採択 賛成11・反対10）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「子育て世帯への経済的支援の拡充を求める陳情」は、令和8年11月定例月議会の公式資料に陳第1号として掲載されています。結果は「項目別審査（項目1趣旨採択 賛成11・反対10、項目2不採択 賛成10・反対11、項目3・4趣旨採択 賛成11・反対10、項目5採択 賛成11・反対10）」です。公式資料（藤枝市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/shigikai/G002/G012/R8_8/27308.html"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "山田正彦",
-      "faction": "創世会",
+      "member_name": "大石保幸",
+      "faction": "公明党",
       "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "安田彰",
-      "faction": "創世会",
+      "member_name": "秋田隆久",
+      "faction": "藤新会",
       "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "窪野愛子",
-      "faction": "市民のこえ",
+      "member_name": "薮崎正幸",
+      "faction": "藤新会",
       "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "勝川志保子",
-      "faction": "日本共産党議員団",
+      "member_name": "大石心平",
+      "faction": "藤新会",
       "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "富田まゆみ",
-      "faction": "共に創る掛川",
+      "member_name": "川島美希子",
+      "faction": null,
       "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "山下浩章",
-      "faction": "市民のこえ",
+      "member_name": "寺田亜記子",
+      "faction": "藤のまち未来",
       "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "川上志満",
-      "faction": "みんなの波",
+      "member_name": "木野浩満",
+      "faction": "藤新会",
       "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "石川紀子",
-      "faction": "創世会",
+      "member_name": "河口理麻",
+      "faction": "藤のまち未来",
       "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-june",
-      "member_name": "髙橋篤仁",
-      "faction": "創世会",
+      "member_name": "山川智己",
+      "faction": "藤新会",
       "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-june",
-      "member_name": "堀内宏樹",
-      "faction": "創世会",
+      "member_name": "勝治伸也",
+      "faction": "藤のまち未来",
       "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "sort_order": 10
     },
     {
       "session_id": "r8-june",
-      "member_name": "藤澤恭子",
-      "faction": "市民のこえ",
+      "member_name": "植田裕明",
+      "faction": "藤新会",
       "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第100号掲載分）"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/8/5/9/3/_/_____100_.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "sort_order": 11
     },
     {
-      "session_id": "r8-aug",
-      "member_name": "鈴木久裕",
-      "faction": "共に創る掛川",
+      "session_id": "r8-june",
+      "member_name": "さとうまりこ",
+      "faction": "日本共産党",
       "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-aug",
-      "member_name": "小田つとむ",
-      "faction": "創世会",
-      "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-aug",
-      "member_name": "富田まゆみ",
-      "faction": "共に創る掛川",
-      "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-aug",
-      "member_name": "塩﨑克彦",
-      "faction": "創世会",
-      "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-aug",
-      "member_name": "山田浩司",
-      "faction": "創世会",
-      "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-aug",
-      "member_name": "窪野愛子",
-      "faction": "市民のこえ",
-      "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-aug",
-      "member_name": "藤澤恭子",
-      "faction": "市民のこえ",
-      "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-aug",
-      "member_name": "勝川志保子",
-      "faction": "日本共産党議員団",
-      "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-aug",
-      "member_name": "鷲山記世",
-      "faction": "創世会",
-      "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-aug",
-      "member_name": "川上志満",
-      "faction": "みんなの波",
-      "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-aug",
-      "member_name": "松本均",
-      "faction": "創世会",
-      "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-aug",
-      "member_name": "山下浩章",
-      "faction": "市民のこえ",
-      "topics": [
-        "質問項目は目視転記待ち（かけがわ市議会だより第101号掲載分）"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/4/6/1/5/_/gikaidayori_101.pdf",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
       "sort_order": 12
     },
     {
-      "session_id": "r8-nov",
-      "member_name": "川上志満",
-      "faction": "みんなの波",
+      "session_id": "r8-june",
+      "member_name": "八木勝",
+      "faction": "藤のまち未来",
       "topics": [
-        "米の生産と消費を拡大する取組について",
-        "掛川市の農業を守るための多様な取組について"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "山本信行",
+      "faction": "公明党",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "石井通春",
+      "faction": "日本共産党",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "多田晃",
+      "faction": "藤新会",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
+      "sort_order": 16
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "遠藤久仁雄",
+      "faction": "藤のまち未来",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
+      "sort_order": 17
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "深津寧子",
+      "faction": "藤新会",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第239号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/239.pdf",
+      "sort_order": 18
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "勝治伸也",
+      "faction": "藤のまち未来",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-nov",
-      "member_name": "山下浩章",
-      "faction": "市民のこえ",
+      "session_id": "r8-september",
+      "member_name": "大石保幸",
+      "faction": "公明党",
       "topics": [
-        "掛川市の未来をみんなで創るために〜市の情報発信と情報共有の在り方〜",
-        "高齢者の運転寿命を支え、移動寿命を途切れさせないまちづくりについて"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-nov",
-      "member_name": "山田浩司",
-      "faction": "創世会",
+      "session_id": "r8-september",
+      "member_name": "木野浩満",
+      "faction": "藤新会",
       "topics": [
-        "持続可能な南部地域の医療体制の構築について",
-        "オーラルフレイルの早期発見と予防による健康寿命の延伸について"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-nov",
-      "member_name": "藤澤恭子",
-      "faction": "市民のこえ",
+      "session_id": "r8-september",
+      "member_name": "川島美希子",
+      "faction": null,
       "topics": [
-        "市長の公約「久保田が描く10年後の掛川の未来」の進捗と達成率について",
-        "国の「防災庁」発足に伴う本市の危機管理体制の変化と今後の対応について"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-nov",
-      "member_name": "石川紀子",
-      "faction": "創世会",
+      "session_id": "r8-september",
+      "member_name": "深津寧子",
+      "faction": "藤新会",
       "topics": [
-        "市民サービス向上のための職員の専門性確保と人材育成について",
-        "地域環境の維持管理と新たな共創の仕組みについて"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-nov",
-      "member_name": "髙橋篤仁",
-      "faction": "創世会",
+      "session_id": "r8-september",
+      "member_name": "植田裕明",
+      "faction": "藤新会",
       "topics": [
-        "大規模災害時における広域避難所や車中泊避難者への対応について",
-        "受動喫煙対策による分煙環境の整備について",
-        "スポーツを生かした交流人口、関係人口の拡大と地域活性化について"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-nov",
-      "member_name": "杉山康弘",
-      "faction": "創世会",
+      "session_id": "r8-september",
+      "member_name": "八木勝",
+      "faction": "藤のまち未来",
       "topics": [
-        "「掛川市中山間地域振興計画」の進捗状況と今後の展開について",
-        "人口減少、高齢化、物価高の時代における掛川市営住宅政策の今後について"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-nov",
-      "member_name": "勝川志保子",
-      "faction": "日本共産党議員団",
+      "session_id": "r8-september",
+      "member_name": "さとうまりこ",
+      "faction": "日本共産党",
       "topics": [
-        "市民要望に答えうる市内全域の利便性のよい公共交通体系の構築を",
-        "公共の役割を果たすために会計年度任用職員（非正規職員）の待遇改善を"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
       ],
       "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
       "sort_order": 8
     },
     {
-      "session_id": "r8-nov",
-      "member_name": "鈴木久裕",
-      "faction": "共に創る掛川",
+      "session_id": "r8-september",
+      "member_name": "薮崎正幸",
+      "faction": "藤新会",
       "topics": [
-        "市の助成事業における申請手続等の住民負担軽減と適正な執行について",
-        "掛川駅から掛川城公園及びその周辺の維持管理と景観向上策について",
-        "静岡市アリーナが当市に与える影響と対策について"
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "山川智己",
+      "faction": "藤新会",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "多田晃",
+      "faction": "藤新会",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "遠藤久仁雄",
+      "faction": "藤のまち未来",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "石井通春",
+      "faction": "日本共産党",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "大石心平",
+      "faction": "藤新会",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "寺田亜記子",
+      "faction": "藤のまち未来",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "秋田隆久",
+      "faction": "藤新会",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
+      "sort_order": 16
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "池田博",
+      "faction": null,
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
+      "sort_order": 17
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "山本信行",
+      "faction": "公明党",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
+      "sort_order": 18
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "河口理麻",
+      "faction": "藤のまち未来",
+      "topics": [
+        "質問項目は目視転記待ち（ふじえだ市議会だより第240号掲載分）"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf",
+      "sort_order": 19
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "八木勝",
+      "faction": "藤のまち未来",
+      "topics": [
+        "商店街のアーケード撤去後の商業環境への対応について",
+        "公共工事の施工時期の平準化の進捗と実効性の確保について"
       ],
       "answer_summary": null,
       "notice_only": true,
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/4/5/8/2/3/_/__8_11_____________ver.4.pdf",
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "河口理麻",
+      "faction": "藤のまち未来",
+      "topics": [
+        "多世代同居を促進する既存住宅の活用支援について",
+        "子どもの発達段階に応じたデジタル教育のあり方について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "寺田亜記子",
+      "faction": "藤のまち未来",
+      "topics": [
+        "働く人を守り、市民の声を大切にするカスタマーハラスメント対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "遠藤久仁雄",
+      "faction": "藤のまち未来",
+      "topics": [
+        "「重点支援地域」に選定された日本遺産「駿州の旅」と岡部町の文化財について",
+        "「人権のまち藤枝」を目指して"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "さとうまりこ",
+      "faction": "日本共産党",
+      "topics": [
+        "町内会非加入世帯のゴミ捨て問題から考える ～持続可能な自治会・町内会の在り方～",
+        "市職員の時間外労働の改善と非正規職員の待遇改善を",
+        "水道事業は直営で ～ウォーターＰＰＰストップ～"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "薮崎正幸",
+      "faction": "藤新会",
+      "topics": [
+        "旧東海道（かしばや～岡部支所間）の舗装改修について",
+        "自動運転技術の活用に対する市の考え方について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "山川智己",
+      "faction": "藤新会",
+      "topics": [
+        "系統用蓄電池の設置に関する基準の明確化について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "川島美希子",
+      "faction": null,
+      "topics": [
+        "高齢者の健康寿命延伸に向けた介護予防と外出機会の充実"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "木野浩満",
+      "faction": "藤新会",
+      "topics": [
+        "元気な森林を次世代につなぐ森林整備と活用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
       "sort_order": 9
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "勝治伸也",
+      "faction": "藤のまち未来",
+      "topics": [
+        "鳥獣被害対策と市民の安全を守る危機管理体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "秋田隆久",
+      "faction": "藤新会",
+      "topics": [
+        "関係人口・二地域居住の推進について ― 藤枝を「訪れる」から「関わり、支える」人の循環づくり ―"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "植田裕明",
+      "faction": "藤新会",
+      "topics": [
+        "令和９年度予算編成と市政経営の概要について",
+        "国指定史跡・志太郡衙の活用について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "石井通春",
+      "faction": "日本共産党",
+      "topics": [
+        "新学校給食センター。美味しい給食のためになるか",
+        "あいつぐ不正、UPZ自治体は中電に対する態度を明確に"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "山本信行",
+      "faction": "公明党",
+      "topics": [
+        "児童生徒の通学路の安全確保を",
+        "町内会活動への保険制度の創設を"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "深津寧子",
+      "faction": "藤新会",
+      "topics": [
+        "不登校児童生徒の学びと成長を支える支援について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "大石保幸",
+      "faction": "公明党",
+      "topics": [
+        "系統用蓄電所への対応について",
+        "遺贈寄付への取組について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 16
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "大石心平",
+      "faction": "藤新会",
+      "topics": [
+        "行政におけるAI活用について",
+        "子どもたちの学びと成長を支える教育環境について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "http://fujieda.gijiroku.com/g07_Shitsumon.asp",
+      "sort_order": 17
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "藤原正光",
-      "role": "議長",
-      "faction": "創世会",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "name": "勝治伸也",
+      "role": null,
+      "faction": "藤のまち未来",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 2,
-      "name": "川上志満",
+      "name": "河口理麻",
       "role": null,
-      "faction": "みんなの波",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "藤のまち未来",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 3,
-      "name": "山下浩章",
+      "name": "寺田亜記子",
       "role": null,
-      "faction": "市民のこえ",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "藤のまち未来",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 4,
-      "name": "塩﨑克彦",
+      "name": "川島美希子",
       "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": null,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 5,
-      "name": "杉山康弘",
+      "name": "池田博",
       "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": null,
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 6,
-      "name": "小田つとむ",
+      "name": "秋田隆久",
       "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "藤新会",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 7,
-      "name": "山田正彦",
+      "name": "木野浩満",
       "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "藤新会",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 8,
-      "name": "堀内宏樹",
+      "name": "大石心平",
       "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "藤新会",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 9,
-      "name": "鷲山記世",
+      "name": "さとうまりこ",
       "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "日本共産党",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 10,
-      "name": "安田彰",
+      "name": "八木勝",
       "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "藤のまち未来",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 11,
-      "name": "石川紀子",
-      "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "name": "増田克彦",
+      "role": "副議長",
+      "faction": "藤のまち未来",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 12,
-      "name": "山田浩司",
+      "name": "遠藤久仁雄",
       "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "藤のまち未来",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 13,
-      "name": "髙橋篤仁",
+      "name": "薮崎正幸",
       "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "藤新会",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 14,
-      "name": "富田まゆみ",
+      "name": "山川智己",
       "role": null,
-      "faction": "共に創る掛川",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "藤新会",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 15,
-      "name": "勝川志保子",
+      "name": "深津寧子",
       "role": null,
-      "faction": "日本共産党議員団",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "藤新会",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 16,
-      "name": "鈴木久裕",
-      "role": null,
-      "faction": "共に創る掛川",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "name": "神戸好伸",
+      "role": "議長",
+      "faction": "藤新会",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 17,
-      "name": "藤澤恭子",
+      "name": "石井通春",
       "role": null,
-      "faction": "市民のこえ",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "日本共産党",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 18,
-      "name": "松本均",
+      "name": "山本信行",
       "role": null,
-      "faction": "創世会",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "公明党",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 19,
-      "name": "窪野愛子",
+      "name": "大石保幸",
       "role": null,
-      "faction": "市民のこえ",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "公明党",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 20,
-      "name": "山本行男",
+      "name": "多田晃",
       "role": null,
-      "faction": "公明党かけがわ",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "faction": "藤新会",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     },
     {
       "seat_number": 21,
-      "name": "嶺岡慎悟",
-      "role": "副議長",
-      "faction": "市民のこえ",
-      "source_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/3/7/2/8/9/_/__________R8.7.1_________.pdf"
+      "name": "油井和行",
+      "role": null,
+      "faction": "藤新会",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
+    },
+    {
+      "seat_number": 22,
+      "name": "植田裕明",
+      "role": null,
+      "faction": "藤新会",
+      "source_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/68/240-1.pdf"
     }
   ]
 }
