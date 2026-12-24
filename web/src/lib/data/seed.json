@@ -1,2233 +1,2202 @@
 {
- "sessions": [
-  {
-   "id": "r8-june",
-   "name": "令和8年6月定例会",
-   "kind": "定例会",
-   "starts_on": "2026-06-08",
-   "ends_on": "2026-06-29",
-   "status": "held",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "sort_order": 1,
-   "summary": "2026年6月8日から6月29日まで22日間の会期で開かれました。議案等31件（議案10件、報告8件、請願1件、同意11件、選挙1件）を収録しています。質疑・一般質問は12人が行いました。議案第27号と第31号は賛成12・反対1で可決し、請願第1号は賛成1・反対12で不採択となりました。その他は全会一致でした（議長は採決に加わりません）。答弁要旨はあたみ市議会だより第67号（2026年8月10日発行）に掲載済みですが、本文転記はまだのため目視転記待ちです。当時は議席11番が欠員で在職14人でした。"
-  },
-  {
-   "id": "r8-september",
-   "name": "令和8年9月定例会",
-   "kind": "定例会",
-   "starts_on": "2026-09-29",
-   "ends_on": "2026-10-23",
-   "status": "held",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "sort_order": 2,
-   "summary": "2026年9月29日から10月23日まで25日間の会期で開かれました。議案等33件（議案11件、認定8件、報告7件、同意1件、諮問3件、発議案1件、選任2件）を収録しています。質疑・一般質問は13人が行いました。議案第37〜40号・第44号・第45号・第47号と認定第1〜6号・第8号は賛成13・反対1で可決・認定されました（議会だより第68号の賛否表から集計）。否決・不認定・不採択はありませんでした。答弁要旨はあたみ市議会だより第68号（2026年12月10日発行）に掲載済みですが、本文転記はまだのため目視転記待ちです。"
-  },
-  {
-   "id": "r8-november",
-   "name": "令和8年11月定例会",
-   "kind": "定例会",
-   "starts_on": "2026-11-24",
-   "ends_on": "2026-12-15",
-   "status": "held",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "sort_order": 3,
-   "summary": "2026年11月24日に開会し、12月15日に最終議決が行われました。議案等19件（議案14件、報告4件、同意1件）を収録しています。質疑・一般質問は13人が行いました。全件が原案可決・原案承認・原案同意または報告で、否決・不採択はありませんでした。本会議の賛成・反対数は公式審議結果表に掲載されておらず、議会だより次号での公表が見込まれます。答弁要旨は議会だより未公表のため、質問は通告段階として収録しています。独立した12月定例会はありません。"
-  },
-  {
-   "id": "r9-february",
-   "name": "令和9年2月定例会",
-   "kind": "定例会",
-   "starts_on": "2027-02-16",
-   "ends_on": "2027-03-12",
-   "status": "scheduled",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/teireikai/1012888.html",
-   "sort_order": 4,
-   "summary": "2027年2月16日から3月12日まで25日間の会期で開催予定です（日程案、変更になる場合があります）。議案・質問者は未公表です。"
-  }
- ],
- "bills": [
-  {
-   "id": "atami-r8-june-01",
-   "session_id": "r8-june",
-   "number_label": "議案第27号",
-   "kind": "議案",
-   "title": "令和8年度熱海市一般会計補正予算（第2号）",
-   "result": "可決（賛成12・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 1
-  },
-  {
-   "id": "atami-r8-june-02",
-   "session_id": "r8-june",
-   "number_label": "議案第28号",
-   "kind": "議案",
-   "title": "熱海市行政手続条例の一部を改正する条例",
-   "result": "可決（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 2
-  },
-  {
-   "id": "atami-r8-june-03",
-   "session_id": "r8-june",
-   "number_label": "議案第29号",
-   "kind": "議案",
-   "title": "熱海市後期高齢者医療に関する条例の一部を改正する条例",
-   "result": "可決（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 3
-  },
-  {
-   "id": "atami-r8-june-04",
-   "session_id": "r8-june",
-   "number_label": "議案第30号",
-   "kind": "議案",
-   "title": "熱海市介護保険条例の一部を改正する条例",
-   "result": "可決（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 4
-  },
-  {
-   "id": "atami-r8-june-05",
-   "session_id": "r8-june",
-   "number_label": "議案第31号",
-   "kind": "議案",
-   "title": "熱海市まちづくり条例の一部を改正する条例",
-   "result": "可決（賛成12・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 5
-  },
-  {
-   "id": "atami-r8-june-06",
-   "session_id": "r8-june",
-   "number_label": "議案第32号",
-   "kind": "議案",
-   "title": "熱海市公営企業の設置等に関する条例の一部を改正する条例",
-   "result": "可決（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 6
-  },
-  {
-   "id": "atami-r8-june-07",
-   "session_id": "r8-june",
-   "number_label": "議案第33号",
-   "kind": "議案",
-   "title": "熱海市消防団員等公務災害補償条例の一部を改正する条例",
-   "result": "可決（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 7
-  },
-  {
-   "id": "atami-r8-june-08",
-   "session_id": "r8-june",
-   "number_label": "議案第34号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について（エコ・プラント姫の沢廃棄物処理施設修繕工事）",
-   "result": "可決（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 8
-  },
-  {
-   "id": "atami-r8-june-09",
-   "session_id": "r8-june",
-   "number_label": "議案第35号",
-   "kind": "議案",
-   "title": "財産の取得について（第10分団消防ポンプ自動車）",
-   "result": "可決（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 9
-  },
-  {
-   "id": "atami-r8-june-10",
-   "session_id": "r8-june",
-   "number_label": "議案第36号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について（（仮称）南あたみこども園建設等工事）",
-   "result": "可決（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 10
-  },
-  {
-   "id": "atami-r8-june-11",
-   "session_id": "r8-june",
-   "number_label": "報告第6号",
-   "kind": "報告",
-   "title": "専決処分の承認について（熱海市税賦課徴収条例等の一部を改正する条例）",
-   "result": "承認（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 11
-  },
-  {
-   "id": "atami-r8-june-12",
-   "session_id": "r8-june",
-   "number_label": "報告第7号",
-   "kind": "報告",
-   "title": "専決処分の承認について（令和8年度熱海市一般会計補正予算（第1号））",
-   "result": "承認（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 12
-  },
-  {
-   "id": "atami-r8-june-13",
-   "session_id": "r8-june",
-   "number_label": "報告第8号",
-   "kind": "報告",
-   "title": "繰越明許費繰越計算書について（一般会計）",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 13
-  },
-  {
-   "id": "atami-r8-june-14",
-   "session_id": "r8-june",
-   "number_label": "報告第9号",
-   "kind": "報告",
-   "title": "事故繰越し繰越計算書について（一般会計）",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 14
-  },
-  {
-   "id": "atami-r8-june-15",
-   "session_id": "r8-june",
-   "number_label": "報告第10号",
-   "kind": "報告",
-   "title": "繰越計算書について（水道事業会計）",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 15
-  },
-  {
-   "id": "atami-r8-june-16",
-   "session_id": "r8-june",
-   "number_label": "報告第11号",
-   "kind": "報告",
-   "title": "繰越計算書について（下水道事業会計）",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 16
-  },
-  {
-   "id": "atami-r8-june-17",
-   "session_id": "r8-june",
-   "number_label": "報告第12号",
-   "kind": "報告",
-   "title": "繰越計算書について（温泉事業会計）",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 17
-  },
-  {
-   "id": "atami-r8-june-18",
-   "session_id": "r8-june",
-   "number_label": "報告第13号",
-   "kind": "報告",
-   "title": "繰越計算書について（初島漁業集落排水事業会計）",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 18
-  },
-  {
-   "id": "atami-r8-june-19",
-   "session_id": "r8-june",
-   "number_label": "選挙第1号",
-   "kind": "選挙",
-   "title": "静岡県後期高齢者医療広域連合議会議員選挙について",
-   "result": "選挙",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 19
-  },
-  {
-   "id": "atami-r8-june-20",
-   "session_id": "r8-june",
-   "number_label": "請願第1号",
-   "kind": "請願",
-   "title": "固定資産（家屋）に係る法令等の適正な手続き及び課税に関する請願",
-   "result": "不採択（賛成1・反対12）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 20
-  },
-  {
-   "id": "atami-r8-june-21",
-   "session_id": "r8-june",
-   "number_label": "同意第2号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 21
-  },
-  {
-   "id": "atami-r8-june-22",
-   "session_id": "r8-june",
-   "number_label": "同意第3号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 22
-  },
-  {
-   "id": "atami-r8-june-23",
-   "session_id": "r8-june",
-   "number_label": "同意第4号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 23
-  },
-  {
-   "id": "atami-r8-june-24",
-   "session_id": "r8-june",
-   "number_label": "同意第5号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 24
-  },
-  {
-   "id": "atami-r8-june-25",
-   "session_id": "r8-june",
-   "number_label": "同意第6号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 25
-  },
-  {
-   "id": "atami-r8-june-26",
-   "session_id": "r8-june",
-   "number_label": "同意第7号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 26
-  },
-  {
-   "id": "atami-r8-june-27",
-   "session_id": "r8-june",
-   "number_label": "同意第8号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 27
-  },
-  {
-   "id": "atami-r8-june-28",
-   "session_id": "r8-june",
-   "number_label": "同意第9号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 28
-  },
-  {
-   "id": "atami-r8-june-29",
-   "session_id": "r8-june",
-   "number_label": "同意第10号",
-   "kind": "同意",
-   "title": "農業委員会委員の任命について",
-   "result": "同意（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 29
-  },
-  {
-   "id": "atami-r8-june-30",
-   "session_id": "r8-june",
-   "number_label": "同意第11号",
-   "kind": "同意",
-   "title": "教育委員会委員の任命について",
-   "result": "同意（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 30
-  },
-  {
-   "id": "atami-r8-june-31",
-   "session_id": "r8-june",
-   "number_label": "同意第12号",
-   "kind": "同意",
-   "title": "教育委員会委員の任命について",
-   "result": "同意（賛成13・反対0）",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf",
-   "source_is_pdf": true,
-   "sort_order": 31
-  },
-  {
-   "id": "atami-r8-september-01",
-   "session_id": "r8-september",
-   "number_label": "議案第37号",
-   "kind": "議案",
-   "title": "令和8年度熱海市一般会計補正予算（第3号）",
-   "result": "原案可決（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "atami-r8-september-02",
-   "session_id": "r8-september",
-   "number_label": "議案第38号",
-   "kind": "議案",
-   "title": "令和8年度熱海市国民健康保険事業特別会計補正予算（第1号）",
-   "result": "原案可決（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "atami-r8-september-03",
-   "session_id": "r8-september",
-   "number_label": "議案第39号",
-   "kind": "議案",
-   "title": "令和8年度熱海市介護保険事業特別会計補正予算（第1号）",
-   "result": "原案可決（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "atami-r8-september-04",
-   "session_id": "r8-september",
-   "number_label": "議案第40号",
-   "kind": "議案",
-   "title": "令和8年度熱海市後期高齢者医療事業特別会計補正予算（第1号）",
-   "result": "原案可決（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "atami-r8-september-05",
-   "session_id": "r8-september",
-   "number_label": "議案第41号",
-   "kind": "議案",
-   "title": "熱海市印鑑条例及び熱海市手数料徴収条例の一部を改正する条例",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "atami-r8-september-06",
-   "session_id": "r8-september",
-   "number_label": "議案第42号",
-   "kind": "議案",
-   "title": "工事請負契約の締結について（高機能消防指令システム更新工事）",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "atami-r8-september-07",
-   "session_id": "r8-september",
-   "number_label": "議案第43号",
-   "kind": "議案",
-   "title": "市道路線の変更について",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "atami-r8-september-08",
-   "session_id": "r8-september",
-   "number_label": "議案第44号",
-   "kind": "議案",
-   "title": "未処分利益剰余金の処分について（令和7年度熱海市水道事業会計）",
-   "result": "原案可決（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 8
-  },
-  {
-   "id": "atami-r8-september-09",
-   "session_id": "r8-september",
-   "number_label": "議案第45号",
-   "kind": "議案",
-   "title": "未処分利益剰余金の処分について（令和7年度熱海市下水道事業会計）",
-   "result": "原案可決（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "atami-r8-september-10",
-   "session_id": "r8-september",
-   "number_label": "議案第46号",
-   "kind": "議案",
-   "title": "未処分利益剰余金の処分について（令和7年度熱海市温泉事業会計）",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "atami-r8-september-11",
-   "session_id": "r8-september",
-   "number_label": "議案第47号",
-   "kind": "議案",
-   "title": "未処分利益剰余金の処分について（令和7年度熱海市初島漁業集落排水事業会計）",
-   "result": "原案可決（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "atami-r8-september-12",
-   "session_id": "r8-september",
-   "number_label": "認定第1号",
-   "kind": "認定",
-   "title": "決算認定について（令和7年度熱海市一般会計決算）",
-   "result": "原案認定（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "atami-r8-september-13",
-   "session_id": "r8-september",
-   "number_label": "認定第2号",
-   "kind": "認定",
-   "title": "決算認定について（令和7年度熱海市国民健康保険事業特別会計決算）",
-   "result": "原案認定（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "atami-r8-september-14",
-   "session_id": "r8-september",
-   "number_label": "認定第3号",
-   "kind": "認定",
-   "title": "決算認定について（令和7年度熱海市介護保険事業特別会計決算）",
-   "result": "原案認定（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 14
-  },
-  {
-   "id": "atami-r8-september-15",
-   "session_id": "r8-september",
-   "number_label": "認定第4号",
-   "kind": "認定",
-   "title": "決算認定について（令和7年度熱海市後期高齢者医療事業特別会計決算）",
-   "result": "原案認定（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "atami-r8-september-16",
-   "session_id": "r8-september",
-   "number_label": "認定第5号",
-   "kind": "認定",
-   "title": "決算認定について（令和7年度熱海市水道事業会計決算）",
-   "result": "原案認定（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 16
-  },
-  {
-   "id": "atami-r8-september-17",
-   "session_id": "r8-september",
-   "number_label": "認定第6号",
-   "kind": "認定",
-   "title": "決算認定について（令和7年度熱海市下水道事業会計決算）",
-   "result": "原案認定（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 17
-  },
-  {
-   "id": "atami-r8-september-18",
-   "session_id": "r8-september",
-   "number_label": "認定第7号",
-   "kind": "認定",
-   "title": "決算認定について（令和7年度熱海市温泉事業会計決算）",
-   "result": "原案認定（全員賛成）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 18
-  },
-  {
-   "id": "atami-r8-september-19",
-   "session_id": "r8-september",
-   "number_label": "認定第8号",
-   "kind": "認定",
-   "title": "決算認定について（令和7年度熱海市初島漁業集落排水事業会計決算）",
-   "result": "原案認定（賛成13・反対1）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 19
-  },
-  {
-   "id": "atami-r8-september-20",
-   "session_id": "r8-september",
-   "number_label": "報告第14号",
-   "kind": "報告",
-   "title": "専決処分の報告について（交通事故に係る損害賠償の額の決定及び和解について）",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 20
-  },
-  {
-   "id": "atami-r8-september-21",
-   "session_id": "r8-september",
-   "number_label": "報告第15号",
-   "kind": "報告",
-   "title": "専決処分の報告について（交通事故に係る損害賠償の額の決定及び和解について）",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 21
-  },
-  {
-   "id": "atami-r8-september-22",
-   "session_id": "r8-september",
-   "number_label": "報告第16号",
-   "kind": "報告",
-   "title": "専決処分の報告について（工事請負契約の一部を変更する契約の締結について）",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 22
-  },
-  {
-   "id": "atami-r8-september-23",
-   "session_id": "r8-september",
-   "number_label": "報告第17号",
-   "kind": "報告",
-   "title": "専決処分の報告について（市有地内樹木のかしによる事故に係る損害賠償の額の決定及び和解について）",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 23
-  },
-  {
-   "id": "atami-r8-september-24",
-   "session_id": "r8-september",
-   "number_label": "報告第18号",
-   "kind": "報告",
-   "title": "専決処分の報告について（市有地内樹木のかしによる事故に係る損害賠償の額の決定及び和解について）",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 24
-  },
-  {
-   "id": "atami-r8-september-25",
-   "session_id": "r8-september",
-   "number_label": "報告第19号",
-   "kind": "報告",
-   "title": "専決処分の報告について（市有地内における車両事故に係る損害賠償の額の決定について）",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 25
-  },
-  {
-   "id": "atami-r8-september-26",
-   "session_id": "r8-september",
-   "number_label": "報告第20号",
-   "kind": "報告",
-   "title": "令和7年度健全化判断比率及び資金不足比率の報告について",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 26
-  },
-  {
-   "id": "atami-r8-september-27",
-   "session_id": "r8-september",
-   "number_label": "同意第13号",
-   "kind": "同意",
-   "title": "固定資産評価審査委員会委員の選任について",
-   "result": "原案同意（全員賛成）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 27
-  },
-  {
-   "id": "atami-r8-september-28",
-   "session_id": "r8-september",
-   "number_label": "諮問第1号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦について",
-   "result": "異議なし",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 28
-  },
-  {
-   "id": "atami-r8-september-29",
-   "session_id": "r8-september",
-   "number_label": "諮問第2号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦について",
-   "result": "異議なし",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 29
-  },
-  {
-   "id": "atami-r8-september-30",
-   "session_id": "r8-september",
-   "number_label": "諮問第3号",
-   "kind": "諮問",
-   "title": "人権擁護委員候補者の推薦について",
-   "result": "異議なし",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 30
-  },
-  {
-   "id": "atami-r8-september-31",
-   "session_id": "r8-september",
-   "number_label": "発議案1号",
-   "kind": "発議案",
-   "title": "特別委員会の設置について",
-   "result": "原案可決（全員賛成）",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 31
-  },
-  {
-   "id": "atami-r8-september-32",
-   "session_id": "r8-september",
-   "number_label": "選任第1号",
-   "kind": "選任",
-   "title": "常任委員の補欠選任について",
-   "result": "選任",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 32
-  },
-  {
-   "id": "atami-r8-september-33",
-   "session_id": "r8-september",
-   "number_label": "選任第2号",
-   "kind": "選任",
-   "title": "議会運営委員の補欠選任について",
-   "result": "選任",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html",
-   "source_is_pdf": false,
-   "sort_order": 33
-  },
-  {
-   "id": "atami-r8-november-01",
-   "session_id": "r8-november",
-   "number_label": "議案第48号",
-   "kind": "議案",
-   "title": "令和8年度熱海市一般会計補正予算（第4号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 1
-  },
-  {
-   "id": "atami-r8-november-02",
-   "session_id": "r8-november",
-   "number_label": "議案第49号",
-   "kind": "議案",
-   "title": "令和8年度熱海市下水道事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 2
-  },
-  {
-   "id": "atami-r8-november-03",
-   "session_id": "r8-november",
-   "number_label": "議案第50号",
-   "kind": "議案",
-   "title": "令和8年度熱海市温泉事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 3
-  },
-  {
-   "id": "atami-r8-november-04",
-   "session_id": "r8-november",
-   "number_label": "議案第51号",
-   "kind": "議案",
-   "title": "令和8年度熱海市初島漁業集落排水事業会計補正予算（第1号）",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 4
-  },
-  {
-   "id": "atami-r8-november-05",
-   "session_id": "r8-november",
-   "number_label": "議案第52号",
-   "kind": "議案",
-   "title": "熱海市特別職の職員の給与に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 5
-  },
-  {
-   "id": "atami-r8-november-06",
-   "session_id": "r8-november",
-   "number_label": "議案第53号",
-   "kind": "議案",
-   "title": "熱海市職員の給与に関する条例等の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 6
-  },
-  {
-   "id": "atami-r8-november-07",
-   "session_id": "r8-november",
-   "number_label": "議案第54号",
-   "kind": "議案",
-   "title": "督促手数料の廃止に伴う関係条例の整備に関する条例",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 7
-  },
-  {
-   "id": "atami-r8-november-08",
-   "session_id": "r8-november",
-   "number_label": "議案第55号",
-   "kind": "議案",
-   "title": "熱海市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 8
-  },
-  {
-   "id": "atami-r8-november-09",
-   "session_id": "r8-november",
-   "number_label": "議案第56号",
-   "kind": "議案",
-   "title": "熱海市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 9
-  },
-  {
-   "id": "atami-r8-november-10",
-   "session_id": "r8-november",
-   "number_label": "議案第57号",
-   "kind": "議案",
-   "title": "熱海市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 10
-  },
-  {
-   "id": "atami-r8-november-11",
-   "session_id": "r8-november",
-   "number_label": "議案第58号",
-   "kind": "議案",
-   "title": "熱海市廃棄物の減量及び適正処理に関する条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 11
-  },
-  {
-   "id": "atami-r8-november-12",
-   "session_id": "r8-november",
-   "number_label": "議案第59号",
-   "kind": "議案",
-   "title": "熱海市介護保険条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 12
-  },
-  {
-   "id": "atami-r8-november-13",
-   "session_id": "r8-november",
-   "number_label": "議案第60号",
-   "kind": "議案",
-   "title": "熱海市立学校設置条例の一部を改正する条例",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 13
-  },
-  {
-   "id": "atami-r8-november-14",
-   "session_id": "r8-november",
-   "number_label": "議案第61号",
-   "kind": "議案",
-   "title": "静岡地方税滞納整理機構規約の変更について",
-   "result": "原案可決",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 14
-  },
-  {
-   "id": "atami-r8-november-15",
-   "session_id": "r8-november",
-   "number_label": "報告第21号",
-   "kind": "報告",
-   "title": "専決処分の承認について（市道路施設のかしによる事故に係る損害賠償の額の決定及び和解について）",
-   "result": "原案承認",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 15
-  },
-  {
-   "id": "atami-r8-november-16",
-   "session_id": "r8-november",
-   "number_label": "報告第22号",
-   "kind": "報告",
-   "title": "専決処分の承認について（市温泉管からの漏湯による事故に係る損害賠償の額の決定及び和解について）",
-   "result": "原案承認",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 16
-  },
-  {
-   "id": "atami-r8-november-17",
-   "session_id": "r8-november",
-   "number_label": "報告第23号",
-   "kind": "報告",
-   "title": "専決処分の承認について（市温泉管からの漏湯による事故に係る損害賠償の額の決定及び和解について）",
-   "result": "原案承認",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 17
-  },
-  {
-   "id": "atami-r8-november-18",
-   "session_id": "r8-november",
-   "number_label": "報告第24号",
-   "kind": "報告",
-   "title": "専決処分の報告について（交通事故に係る損害賠償の額の決定及び和解について）",
-   "result": "報告",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 18
-  },
-  {
-   "id": "atami-r8-november-19",
-   "session_id": "r8-november",
-   "number_label": "同意第14号",
-   "kind": "同意",
-   "title": "公平委員会委員の選任について",
-   "result": "原案同意",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html",
-   "source_is_pdf": false,
-   "sort_order": 19
-  }
- ],
- "bill_contents": [
-  {
-   "bill_id": "atami-r8-june-01",
-   "level": "normal",
-   "summary": "「令和8年度熱海市一般会計補正予算（第2号）」は、令和8年6月定例会の公式審議結果等に議案第27号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度熱海市一般会計補正予算（第2号）」は、令和8年6月定例会の公式審議結果等に議案第27号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-02",
-   "level": "normal",
-   "summary": "「熱海市行政手続条例の一部を改正する条例」は、令和8年6月定例会の公式審議結果等に議案第28号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市行政手続条例の一部を改正する条例」は、令和8年6月定例会の公式審議結果等に議案第28号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-03",
-   "level": "normal",
-   "summary": "「熱海市後期高齢者医療に関する条例の一部を改正する条例」は、令和8年6月定例会の公式審議結果等に議案第29号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市後期高齢者医療に関する条例の一部を改正する条例」は、令和8年6月定例会の公式審議結果等に議案第29号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-04",
-   "level": "normal",
-   "summary": "「熱海市介護保険条例の一部を改正する条例」は、令和8年6月定例会の公式審議結果等に議案第30号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市介護保険条例の一部を改正する条例」は、令和8年6月定例会の公式審議結果等に議案第30号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-05",
-   "level": "normal",
-   "summary": "「熱海市まちづくり条例の一部を改正する条例」は、令和8年6月定例会の公式審議結果等に議案第31号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市まちづくり条例の一部を改正する条例」は、令和8年6月定例会の公式審議結果等に議案第31号として掲載されています。結果は「可決（賛成12・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-06",
-   "level": "normal",
-   "summary": "「熱海市公営企業の設置等に関する条例の一部を改正する条例」は、令和8年6月定例会の公式審議結果等に議案第32号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市公営企業の設置等に関する条例の一部を改正する条例」は、令和8年6月定例会の公式審議結果等に議案第32号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-07",
-   "level": "normal",
-   "summary": "「熱海市消防団員等公務災害補償条例の一部を改正する条例」は、令和8年6月定例会の公式審議結果等に議案第33号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市消防団員等公務災害補償条例の一部を改正する条例」は、令和8年6月定例会の公式審議結果等に議案第33号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-08",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（エコ・プラント姫の沢廃棄物処理施設修繕工事）」は、令和8年6月定例会の公式審議結果等に議案第34号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「工事請負契約の締結について（エコ・プラント姫の沢廃棄物処理施設修繕工事）」は、令和8年6月定例会の公式審議結果等に議案第34号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-09",
-   "level": "normal",
-   "summary": "「財産の取得について（第10分団消防ポンプ自動車）」は、令和8年6月定例会の公式審議結果等に議案第35号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「財産の取得について（第10分団消防ポンプ自動車）」は、令和8年6月定例会の公式審議結果等に議案第35号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-10",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（（仮称）南あたみこども園建設等工事）」は、令和8年6月定例会の公式審議結果等に議案第36号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「工事請負契約の締結について（（仮称）南あたみこども園建設等工事）」は、令和8年6月定例会の公式審議結果等に議案第36号として掲載されています。結果は「可決（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-11",
-   "level": "normal",
-   "summary": "「専決処分の承認について（熱海市税賦課徴収条例等の一部を改正する条例）」は、令和8年6月定例会の公式審議結果等に報告第6号として掲載されています。結果は「承認（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認について（熱海市税賦課徴収条例等の一部を改正する条例）」は、令和8年6月定例会の公式審議結果等に報告第6号として掲載されています。結果は「承認（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-12",
-   "level": "normal",
-   "summary": "「専決処分の承認について（令和8年度熱海市一般会計補正予算（第1号））」は、令和8年6月定例会の公式審議結果等に報告第7号として掲載されています。結果は「承認（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認について（令和8年度熱海市一般会計補正予算（第1号））」は、令和8年6月定例会の公式審議結果等に報告第7号として掲載されています。結果は「承認（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-13",
-   "level": "normal",
-   "summary": "「繰越明許費繰越計算書について（一般会計）」は、令和8年6月定例会の公式審議結果等に報告第8号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「繰越明許費繰越計算書について（一般会計）」は、令和8年6月定例会の公式審議結果等に報告第8号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-14",
-   "level": "normal",
-   "summary": "「事故繰越し繰越計算書について（一般会計）」は、令和8年6月定例会の公式審議結果等に報告第9号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「事故繰越し繰越計算書について（一般会計）」は、令和8年6月定例会の公式審議結果等に報告第9号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-15",
-   "level": "normal",
-   "summary": "「繰越計算書について（水道事業会計）」は、令和8年6月定例会の公式審議結果等に報告第10号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「繰越計算書について（水道事業会計）」は、令和8年6月定例会の公式審議結果等に報告第10号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-16",
-   "level": "normal",
-   "summary": "「繰越計算書について（下水道事業会計）」は、令和8年6月定例会の公式審議結果等に報告第11号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「繰越計算書について（下水道事業会計）」は、令和8年6月定例会の公式審議結果等に報告第11号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-17",
-   "level": "normal",
-   "summary": "「繰越計算書について（温泉事業会計）」は、令和8年6月定例会の公式審議結果等に報告第12号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「繰越計算書について（温泉事業会計）」は、令和8年6月定例会の公式審議結果等に報告第12号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-18",
-   "level": "normal",
-   "summary": "「繰越計算書について（初島漁業集落排水事業会計）」は、令和8年6月定例会の公式審議結果等に報告第13号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「繰越計算書について（初島漁業集落排水事業会計）」は、令和8年6月定例会の公式審議結果等に報告第13号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-19",
-   "level": "normal",
-   "summary": "「静岡県後期高齢者医療広域連合議会議員選挙について」は、令和8年6月定例会の公式審議結果等に選挙第1号として掲載されています。結果は「選挙」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「静岡県後期高齢者医療広域連合議会議員選挙について」は、令和8年6月定例会の公式審議結果等に選挙第1号として掲載されています。結果は「選挙」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-20",
-   "level": "normal",
-   "summary": "「固定資産（家屋）に係る法令等の適正な手続き及び課税に関する請願」は、令和8年6月定例会の公式審議結果等に請願第1号として掲載されています。結果は「不採択（賛成1・反対12）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「固定資産（家屋）に係る法令等の適正な手続き及び課税に関する請願」は、令和8年6月定例会の公式審議結果等に請願第1号として掲載されています。結果は「不採択（賛成1・反対12）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-21",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第2号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第2号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-22",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第3号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第3号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-23",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第4号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第4号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-24",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第5号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第5号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-25",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第6号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第6号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-26",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第7号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第7号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-27",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第8号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第8号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-28",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第9号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第9号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-29",
-   "level": "normal",
-   "summary": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第10号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「農業委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第10号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-30",
-   "level": "normal",
-   "summary": "「教育委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第11号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「教育委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第11号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-june-31",
-   "level": "normal",
-   "summary": "「教育委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第12号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「教育委員会委員の任命について」は、令和8年6月定例会の公式審議結果等に同意第12号として掲載されています。結果は「同意（賛成13・反対0）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/885/R8.6kekka.pdf"
-  },
-  {
-   "bill_id": "atami-r8-september-01",
-   "level": "normal",
-   "summary": "「令和8年度熱海市一般会計補正予算（第3号）」は、令和8年9月定例会の公式審議結果等に議案第37号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度熱海市一般会計補正予算（第3号）」は、令和8年9月定例会の公式審議結果等に議案第37号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-02",
-   "level": "normal",
-   "summary": "「令和8年度熱海市国民健康保険事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果等に議案第38号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度熱海市国民健康保険事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果等に議案第38号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-03",
-   "level": "normal",
-   "summary": "「令和8年度熱海市介護保険事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果等に議案第39号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度熱海市介護保険事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果等に議案第39号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-04",
-   "level": "normal",
-   "summary": "「令和8年度熱海市後期高齢者医療事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果等に議案第40号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度熱海市後期高齢者医療事業特別会計補正予算（第1号）」は、令和8年9月定例会の公式審議結果等に議案第40号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-05",
-   "level": "normal",
-   "summary": "「熱海市印鑑条例及び熱海市手数料徴収条例の一部を改正する条例」は、令和8年9月定例会の公式審議結果等に議案第41号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市印鑑条例及び熱海市手数料徴収条例の一部を改正する条例」は、令和8年9月定例会の公式審議結果等に議案第41号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-06",
-   "level": "normal",
-   "summary": "「工事請負契約の締結について（高機能消防指令システム更新工事）」は、令和8年9月定例会の公式審議結果等に議案第42号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「工事請負契約の締結について（高機能消防指令システム更新工事）」は、令和8年9月定例会の公式審議結果等に議案第42号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-07",
-   "level": "normal",
-   "summary": "「市道路線の変更について」は、令和8年9月定例会の公式審議結果等に議案第43号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「市道路線の変更について」は、令和8年9月定例会の公式審議結果等に議案第43号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-08",
-   "level": "normal",
-   "summary": "「未処分利益剰余金の処分について（令和7年度熱海市水道事業会計）」は、令和8年9月定例会の公式審議結果等に議案第44号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「未処分利益剰余金の処分について（令和7年度熱海市水道事業会計）」は、令和8年9月定例会の公式審議結果等に議案第44号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-09",
-   "level": "normal",
-   "summary": "「未処分利益剰余金の処分について（令和7年度熱海市下水道事業会計）」は、令和8年9月定例会の公式審議結果等に議案第45号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「未処分利益剰余金の処分について（令和7年度熱海市下水道事業会計）」は、令和8年9月定例会の公式審議結果等に議案第45号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-10",
-   "level": "normal",
-   "summary": "「未処分利益剰余金の処分について（令和7年度熱海市温泉事業会計）」は、令和8年9月定例会の公式審議結果等に議案第46号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「未処分利益剰余金の処分について（令和7年度熱海市温泉事業会計）」は、令和8年9月定例会の公式審議結果等に議案第46号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-11",
-   "level": "normal",
-   "summary": "「未処分利益剰余金の処分について（令和7年度熱海市初島漁業集落排水事業会計）」は、令和8年9月定例会の公式審議結果等に議案第47号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「未処分利益剰余金の処分について（令和7年度熱海市初島漁業集落排水事業会計）」は、令和8年9月定例会の公式審議結果等に議案第47号として掲載されています。結果は「原案可決（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-12",
-   "level": "normal",
-   "summary": "「決算認定について（令和7年度熱海市一般会計決算）」は、令和8年9月定例会の公式審議結果等に認定第1号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「決算認定について（令和7年度熱海市一般会計決算）」は、令和8年9月定例会の公式審議結果等に認定第1号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-13",
-   "level": "normal",
-   "summary": "「決算認定について（令和7年度熱海市国民健康保険事業特別会計決算）」は、令和8年9月定例会の公式審議結果等に認定第2号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「決算認定について（令和7年度熱海市国民健康保険事業特別会計決算）」は、令和8年9月定例会の公式審議結果等に認定第2号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-14",
-   "level": "normal",
-   "summary": "「決算認定について（令和7年度熱海市介護保険事業特別会計決算）」は、令和8年9月定例会の公式審議結果等に認定第3号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「決算認定について（令和7年度熱海市介護保険事業特別会計決算）」は、令和8年9月定例会の公式審議結果等に認定第3号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-15",
-   "level": "normal",
-   "summary": "「決算認定について（令和7年度熱海市後期高齢者医療事業特別会計決算）」は、令和8年9月定例会の公式審議結果等に認定第4号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「決算認定について（令和7年度熱海市後期高齢者医療事業特別会計決算）」は、令和8年9月定例会の公式審議結果等に認定第4号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-16",
-   "level": "normal",
-   "summary": "「決算認定について（令和7年度熱海市水道事業会計決算）」は、令和8年9月定例会の公式審議結果等に認定第5号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「決算認定について（令和7年度熱海市水道事業会計決算）」は、令和8年9月定例会の公式審議結果等に認定第5号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-17",
-   "level": "normal",
-   "summary": "「決算認定について（令和7年度熱海市下水道事業会計決算）」は、令和8年9月定例会の公式審議結果等に認定第6号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「決算認定について（令和7年度熱海市下水道事業会計決算）」は、令和8年9月定例会の公式審議結果等に認定第6号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-18",
-   "level": "normal",
-   "summary": "「決算認定について（令和7年度熱海市温泉事業会計決算）」は、令和8年9月定例会の公式審議結果等に認定第7号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「決算認定について（令和7年度熱海市温泉事業会計決算）」は、令和8年9月定例会の公式審議結果等に認定第7号として掲載されています。結果は「原案認定（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-19",
-   "level": "normal",
-   "summary": "「決算認定について（令和7年度熱海市初島漁業集落排水事業会計決算）」は、令和8年9月定例会の公式審議結果等に認定第8号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「決算認定について（令和7年度熱海市初島漁業集落排水事業会計決算）」は、令和8年9月定例会の公式審議結果等に認定第8号として掲載されています。結果は「原案認定（賛成13・反対1）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-20",
-   "level": "normal",
-   "summary": "「専決処分の報告について（交通事故に係る損害賠償の額の決定及び和解について）」は、令和8年9月定例会の公式審議結果等に報告第14号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（交通事故に係る損害賠償の額の決定及び和解について）」は、令和8年9月定例会の公式審議結果等に報告第14号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-21",
-   "level": "normal",
-   "summary": "「専決処分の報告について（交通事故に係る損害賠償の額の決定及び和解について）」は、令和8年9月定例会の公式審議結果等に報告第15号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（交通事故に係る損害賠償の額の決定及び和解について）」は、令和8年9月定例会の公式審議結果等に報告第15号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-22",
-   "level": "normal",
-   "summary": "「専決処分の報告について（工事請負契約の一部を変更する契約の締結について）」は、令和8年9月定例会の公式審議結果等に報告第16号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（工事請負契約の一部を変更する契約の締結について）」は、令和8年9月定例会の公式審議結果等に報告第16号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-23",
-   "level": "normal",
-   "summary": "「専決処分の報告について（市有地内樹木のかしによる事故に係る損害賠償の額の決定及び和解について）」は、令和8年9月定例会の公式審議結果等に報告第17号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（市有地内樹木のかしによる事故に係る損害賠償の額の決定及び和解について）」は、令和8年9月定例会の公式審議結果等に報告第17号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-24",
-   "level": "normal",
-   "summary": "「専決処分の報告について（市有地内樹木のかしによる事故に係る損害賠償の額の決定及び和解について）」は、令和8年9月定例会の公式審議結果等に報告第18号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（市有地内樹木のかしによる事故に係る損害賠償の額の決定及び和解について）」は、令和8年9月定例会の公式審議結果等に報告第18号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-25",
-   "level": "normal",
-   "summary": "「専決処分の報告について（市有地内における車両事故に係る損害賠償の額の決定について）」は、令和8年9月定例会の公式審議結果等に報告第19号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（市有地内における車両事故に係る損害賠償の額の決定について）」は、令和8年9月定例会の公式審議結果等に報告第19号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-26",
-   "level": "normal",
-   "summary": "「令和7年度健全化判断比率及び資金不足比率の報告について」は、令和8年9月定例会の公式審議結果等に報告第20号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和7年度健全化判断比率及び資金不足比率の報告について」は、令和8年9月定例会の公式審議結果等に報告第20号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-27",
-   "level": "normal",
-   "summary": "「固定資産評価審査委員会委員の選任について」は、令和8年9月定例会の公式審議結果等に同意第13号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「固定資産評価審査委員会委員の選任について」は、令和8年9月定例会の公式審議結果等に同意第13号として掲載されています。結果は「原案同意（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-28",
-   "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦について」は、令和8年9月定例会の公式審議結果等に諮問第1号として掲載されています。結果は「異議なし」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦について」は、令和8年9月定例会の公式審議結果等に諮問第1号として掲載されています。結果は「異議なし」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-29",
-   "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦について」は、令和8年9月定例会の公式審議結果等に諮問第2号として掲載されています。結果は「異議なし」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦について」は、令和8年9月定例会の公式審議結果等に諮問第2号として掲載されています。結果は「異議なし」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-30",
-   "level": "normal",
-   "summary": "「人権擁護委員候補者の推薦について」は、令和8年9月定例会の公式審議結果等に諮問第3号として掲載されています。結果は「異議なし」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「人権擁護委員候補者の推薦について」は、令和8年9月定例会の公式審議結果等に諮問第3号として掲載されています。結果は「異議なし」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-31",
-   "level": "normal",
-   "summary": "「特別委員会の設置について」は、令和8年9月定例会の公式審議結果等に発議案1号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「特別委員会の設置について」は、令和8年9月定例会の公式審議結果等に発議案1号として掲載されています。結果は「原案可決（全員賛成）」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-32",
-   "level": "normal",
-   "summary": "「常任委員の補欠選任について」は、令和8年9月定例会の公式審議結果等に選任第1号として掲載されています。結果は「選任」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「常任委員の補欠選任について」は、令和8年9月定例会の公式審議結果等に選任第1号として掲載されています。結果は「選任」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-september-33",
-   "level": "normal",
-   "summary": "「議会運営委員の補欠選任について」は、令和8年9月定例会の公式審議結果等に選任第2号として掲載されています。結果は「選任」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「議会運営委員の補欠選任について」は、令和8年9月定例会の公式審議結果等に選任第2号として掲載されています。結果は「選任」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019119.html"
-  },
-  {
-   "bill_id": "atami-r8-november-01",
-   "level": "normal",
-   "summary": "「令和8年度熱海市一般会計補正予算（第4号）」は、令和8年11月定例会の公式審議結果等に議案第48号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度熱海市一般会計補正予算（第4号）」は、令和8年11月定例会の公式審議結果等に議案第48号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-02",
-   "level": "normal",
-   "summary": "「令和8年度熱海市下水道事業会計補正予算（第1号）」は、令和8年11月定例会の公式審議結果等に議案第49号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度熱海市下水道事業会計補正予算（第1号）」は、令和8年11月定例会の公式審議結果等に議案第49号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-03",
-   "level": "normal",
-   "summary": "「令和8年度熱海市温泉事業会計補正予算（第1号）」は、令和8年11月定例会の公式審議結果等に議案第50号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度熱海市温泉事業会計補正予算（第1号）」は、令和8年11月定例会の公式審議結果等に議案第50号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-04",
-   "level": "normal",
-   "summary": "「令和8年度熱海市初島漁業集落排水事業会計補正予算（第1号）」は、令和8年11月定例会の公式審議結果等に議案第51号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「令和8年度熱海市初島漁業集落排水事業会計補正予算（第1号）」は、令和8年11月定例会の公式審議結果等に議案第51号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-05",
-   "level": "normal",
-   "summary": "「熱海市特別職の職員の給与に関する条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第52号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市特別職の職員の給与に関する条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第52号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-06",
-   "level": "normal",
-   "summary": "「熱海市職員の給与に関する条例等の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第53号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市職員の給与に関する条例等の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第53号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-07",
-   "level": "normal",
-   "summary": "「督促手数料の廃止に伴う関係条例の整備に関する条例」は、令和8年11月定例会の公式審議結果等に議案第54号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「督促手数料の廃止に伴う関係条例の整備に関する条例」は、令和8年11月定例会の公式審議結果等に議案第54号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-08",
-   "level": "normal",
-   "summary": "「熱海市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第55号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第55号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-09",
-   "level": "normal",
-   "summary": "「熱海市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第56号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第56号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-10",
-   "level": "normal",
-   "summary": "「熱海市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第57号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第57号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-11",
-   "level": "normal",
-   "summary": "「熱海市廃棄物の減量及び適正処理に関する条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第58号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市廃棄物の減量及び適正処理に関する条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第58号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-12",
-   "level": "normal",
-   "summary": "「熱海市介護保険条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第59号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市介護保険条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第59号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-13",
-   "level": "normal",
-   "summary": "「熱海市立学校設置条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第60号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「熱海市立学校設置条例の一部を改正する条例」は、令和8年11月定例会の公式審議結果等に議案第60号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-14",
-   "level": "normal",
-   "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式審議結果等に議案第61号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式審議結果等に議案第61号として掲載されています。結果は「原案可決」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-15",
-   "level": "normal",
-   "summary": "「専決処分の承認について（市道路施設のかしによる事故に係る損害賠償の額の決定及び和解について）」は、令和8年11月定例会の公式審議結果等に報告第21号として掲載されています。結果は「原案承認」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認について（市道路施設のかしによる事故に係る損害賠償の額の決定及び和解について）」は、令和8年11月定例会の公式審議結果等に報告第21号として掲載されています。結果は「原案承認」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-16",
-   "level": "normal",
-   "summary": "「専決処分の承認について（市温泉管からの漏湯による事故に係る損害賠償の額の決定及び和解について）」は、令和8年11月定例会の公式審議結果等に報告第22号として掲載されています。結果は「原案承認」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認について（市温泉管からの漏湯による事故に係る損害賠償の額の決定及び和解について）」は、令和8年11月定例会の公式審議結果等に報告第22号として掲載されています。結果は「原案承認」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-17",
-   "level": "normal",
-   "summary": "「専決処分の承認について（市温泉管からの漏湯による事故に係る損害賠償の額の決定及び和解について）」は、令和8年11月定例会の公式審議結果等に報告第23号として掲載されています。結果は「原案承認」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の承認について（市温泉管からの漏湯による事故に係る損害賠償の額の決定及び和解について）」は、令和8年11月定例会の公式審議結果等に報告第23号として掲載されています。結果は「原案承認」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-18",
-   "level": "normal",
-   "summary": "「専決処分の報告について（交通事故に係る損害賠償の額の決定及び和解について）」は、令和8年11月定例会の公式審議結果等に報告第24号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「専決処分の報告について（交通事故に係る損害賠償の額の決定及び和解について）」は、令和8年11月定例会の公式審議結果等に報告第24号として掲載されています。結果は「報告」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  },
-  {
-   "bill_id": "atami-r8-november-19",
-   "level": "normal",
-   "summary": "「公平委員会委員の選任について」は、令和8年11月定例会の公式審議結果等に同意第14号として掲載されています。結果は「原案同意」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "body": "「公平委員会委員の選任について」は、令和8年11月定例会の公式審議結果等に同意第14号として掲載されています。結果は「原案同意」です。公式資料（熱海市公式ウェブサイト議会ページ）に基づきます。",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1019357.html"
-  }
- ],
- "general_questions": [
-  {
-   "session_id": "r8-june",
-   "member_name": "竹部隆",
-   "faction": "熱海成風会",
-   "topics": [
-    "市道西山林ヶ久保線の崖崩れ防止対策について",
-    "統合に向けて協議が進められている小中学校の経過説明について",
-    "議案第27号 令和8年度熱海市一般会計補正予算（第2号）のうち、学校教育課に係る債務負担行為について",
-    "庁舎の再編について",
-    "高齢者外出支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/r8.6youshi.pdf",
-   "sort_order": 1
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "越村修",
-   "faction": "熱海成風会",
-   "topics": [
-    "議案第27号 令和8年度熱海市一般会計補正予算（第2号）4款1項2目予防費「インフルエンザ予防接種について」",
-    "議案第27号 令和8年度熱海市一般会計補正予算（第2号）のうち、学校教育課に係る「スクールバス運行業務委託について」",
-    "市内障がい者受入施設について",
-    "熱海中央エリア観光賑わい創出基本構想（案）について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/r8.6youshi.pdf",
-   "sort_order": 2
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "川口健",
-   "faction": "熱海成風会",
-   "topics": [
-    "議案第27号 令和8年度熱海市一般会計補正予算（第2号）のうち8款1項1目常備消防費について",
-    "議案第27号 令和8年度熱海市一般会計補正予算（第2号）熱海ぐるっとオーナーパスNFT事業について",
-    "宿泊事業者の経営環境と産業支援のあり方について",
-    "観光統計の整備と宿泊税の持続可能性について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/r8.6youshi.pdf",
-   "sort_order": 3
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "室伏友三",
-   "faction": "熱海成風会",
-   "topics": [
-    "姫の沢公園の指定管理制度と成果検証について",
-    "姫の沢公園の散策路・階段・遊具等の安全管理について",
-    "電柵設備と野生動物対策について",
-    "市内公園全体の管理・活用のあり方について",
-    "山側アクティビティと十国峠～日金山～泉地区・伊豆山地区の散策路整備について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/r8.6youshi.pdf",
-   "sort_order": 4
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "稲村千尋",
-   "faction": "熱海成風会",
-   "topics": [
-    "齊藤市長は2月定例会において9月の市長選に6期目の出馬意思を表明された。市長の施策について",
-    "水道料金と下水道使用料の値上げについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/r8.6youshi.pdf",
-   "sort_order": 5
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "金森和道",
-   "faction": "明日の熱海",
-   "topics": [
-    "防災気象情報について",
-    "空家等について",
-    "渚地区の開発について",
-    "市営住宅の現状と今後について",
-    "世界レジャー会議招致の進捗状況について",
-    "本市における新交通システムについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/r8.6youshi.pdf",
-   "sort_order": 6
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "新野陽平",
-   "faction": "明日の熱海",
-   "topics": [
-    "子ども子育て施策について",
-    "各機関連携した相談支援の体制について",
-    "議案第27号 令和8年度熱海市一般会計補正予算（第2号）「熱海ぐるっとオーナーパスNFT事業」について",
-    "新たな防災気象情報について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/r8.6youshi.pdf",
-   "sort_order": 7
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "橋本一実",
-   "faction": "熱海市民クラブ",
-   "topics": [
-    "議案第27号 令和8年度熱海市一般会計補正予算（第2号）について",
-    "部活動の地域展開に伴う子どもたちのスポーツ環境について",
-    "旧網代小学校利活用事業「AJIRO MUSUBI」について",
-    "熱海の実質居住人口について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/r8.6youshi.pdf",
-   "sort_order": 8
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "泉明寺みずほ",
-   "faction": "女性の会",
-   "topics": [
-    "議案第31号 熱海市まちづくり条例の一部を改正する条例について",
-    "「いきいきポイント事業」について",
-    "本市における公教育について",
-    "地域における将来にわたり持続可能な生活エリアの充実について",
-    "DX化の更なる推進について",
-    "こども政策について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/r8.6youshi.pdf",
-   "sort_order": 9
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "後藤雄一",
-   "faction": "公明熱海",
-   "topics": [
-    "議案第27号 令和8年度熱海市一般会計補正予算（第2号）熱海ぐるっとオーナーパスNFT事業について",
-    "ミックスペーパー回収事業とごみの分別について",
-    "放課後児童クラブについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/r8.6youshi.pdf",
-   "sort_order": 10
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "高井一幸",
-   "faction": "日本共産党",
-   "topics": [
-    "公共トイレ並びに休憩用ベンチについて",
-    "難聴・補聴器と認知症について",
-    "路線バス利用困難地域住民の足の確保について",
-    "JR来宮駅舎へのエレベーター設置要求について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/r8.6youshi.pdf",
-   "sort_order": 11
-  },
-  {
-   "session_id": "r8-june",
-   "member_name": "山田景照",
-   "faction": "新政熱海",
-   "topics": [
-    "交通施策について",
-    "消防・防災施策について",
-    "DX推進の取組について",
-    "公営企業のマネジメントについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/r8.6youshi.pdf",
-   "sort_order": 12
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "越村修",
-   "faction": "熱海成風会",
-   "topics": [
-    "議案第37号 令和8年度熱海市一般会計補正予算（第3号）来の宮駐車場立体化事業検討基礎調査業務委託料について",
-    "議案第37号 令和8年度熱海市一般会計補正予算（第3号）被災者生活再建支援経費委託料について",
-    "高齢者活動支援「いきいきポイント事業」について",
-    "ごみ処理施設の広域化の進捗と今後について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.9youshi.pdf",
-   "sort_order": 13
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "川口健",
-   "faction": "熱海成風会",
-   "topics": [
-    "熱海市における高齢者福祉の状況と今後について",
-    "行財政審議会に諮問した水道料金改定（案）等について",
-    "ごみ処理施設の広域化について",
-    "南熱海グランドデザインの策定について",
-    "今夏の市内経済の状況、今後の宿泊需要について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.9youshi.pdf",
-   "sort_order": 14
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "室伏友三",
-   "faction": "熱海成風会",
-   "topics": [
-    "本市の外国語教育と生活指導について",
-    "十国峠を中心とした泉中沢・JR湯河原駅方面及び七尾峠・伊豆山神社コースの環境整備の具体化について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.9youshi.pdf",
-   "sort_order": 15
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "稲村千尋",
-   "faction": "熱海成風会",
-   "topics": [
-    "齊藤市長は6期目という集大成の4年間に、熱海のため市民のために、何を成し遂げる覚悟か",
-    "熱海市における介護保険事業について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.9youshi.pdf",
-   "sort_order": 16
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "竹部隆",
-   "faction": "熱海成風会",
-   "topics": [
-    "イノシシやクマなどの野生動物に対し行政が行う対策について",
-    "10月から実施の高齢者外出支援の取組について",
-    "議案第37号 令和8年度熱海市一般会計補正予算（第3号）の内、来宮駅前立体駐車場整備計画の基礎調査業務委託費計上の内容について",
-    "水道料金が19％値上げされようとしているが、市民の生活を考えているのか疑問、値上げの前にすべきことはないのか",
-    "西山町の来宮神社への参拝者増加による交通渋滞解消について",
-    "台風25号などの大雨の影響による土砂崩れの発生などへの対応について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.9youshi.pdf",
-   "sort_order": 17
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "山田景照",
-   "faction": "熱海成風会",
-   "topics": [
-    "議案第37号 令和8年度熱海市一般会計補正予算（第3号）来の宮駐車場立体化事業検討基礎調査業務委託費について",
-    "宿泊税について",
-    "外国人対応・多文化共生について",
-    "令和8年度全国学力・学習状況調査について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.9youshi.pdf",
-   "sort_order": 18
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "新野陽平",
-   "faction": "明日の熱海",
-   "topics": [
-    "街路樹対策について",
-    "ごみのポイ捨て対策について",
-    "防災気象情報の活用について",
-    "投票率改善に向けた取り組みについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.9youshi.pdf",
-   "sort_order": 19
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "金森和道",
-   "faction": "明日の熱海",
-   "topics": [
-    "水道料金値上げに関して",
-    "本市の部活動の現状と課題について",
-    "大学生をはじめとする若者の地元就職について",
-    "市長の所信表明演説について",
-    "先に行われた市長選挙・市議会補欠選挙について",
-    "伊豆湘南道路について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.9youshi.pdf",
-   "sort_order": 20
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "泉明寺みずほ",
-   "faction": "女性の会",
-   "topics": [
-    "水道料金改定（案）について",
-    "頻発する自然災害に備えた熱海市の防災力について",
-    "多文化共生事業について",
-    "若者施策について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.9youshi.pdf",
-   "sort_order": 21
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "後藤雄一",
-   "faction": "公明熱海",
-   "topics": [
-    "議案第37号 令和8年度熱海市一般会計補正予算（第3号）来の宮駐車場立体化事業検討基礎調査業務委託について",
-    "家庭における災害への備えについて",
-    "就学前に実施する各種健康診査について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.9youshi.pdf",
-   "sort_order": 22
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "高井一幸",
-   "faction": "日本共産党",
-   "topics": [
-    "国民健康保険税について",
-    "医療・介護の危機打開について",
-    "防災について",
-    "公共・公衆トイレについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.9youshi.pdf",
-   "sort_order": 23
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "橋本一実",
-   "faction": "熱海市民クラブ",
-   "topics": [
-    "観光都市・熱海の美観と生活環境を守るための取組について",
-    "議案第37号 令和8年度熱海市一般会計補正予算（第3号）に係る来宮駅前再整備と新たなバスターミナル構想について",
-    "宿泊税の使途と静岡県における新たな観光振興財源の検討について",
-    "「熱海型関係人口」の創出について",
-    "特殊詐欺から市民の大切な財産を守るための対策について",
-    "議案第42号 工事請負契約の締結（高機能消防指令システムの更新工事）について"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.9youshi.pdf",
-   "sort_order": 24
-  },
-  {
-   "session_id": "r8-september",
-   "member_name": "説田有佳",
-   "faction": "グレイター熱海を結ぶ会",
-   "topics": [
-    "観光と地域産業をつなぐ、熱海全体の地域経済循環について",
-    "多文化共生と教育をつなぐ、熱海らしい学びについて"
-   ],
-   "answer_summary": null,
-   "notice_only": false,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.9youshi.pdf",
-   "sort_order": 25
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "川口健",
-   "faction": "熱海成風会",
-   "topics": [
-    "宿泊税導入後の間接的効果について",
-    "令和8年度熱海市温泉事業会計補正予算における、燃料費増加の要因である民間事業者から購入している温泉の温度低下の原因や市の対応について",
-    "南熱海マリンホールの改修事業と今後の活用について",
-    "ミックスペーパー回収事業について",
-    "若者の定住促進に向けた新幹線通学支援制度の創設について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.11youshi.pdf",
-   "sort_order": 26
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "室伏友三",
-   "faction": "熱海成風会",
-   "topics": [
-    "DMO（観光地域づくり法人）のガバナンスとネイチャーガイド養成講座の進捗",
-    "泉の越境サルの今後の管理の在り方",
-    "ゆずり葉団地線の公共交通に関する質問"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.11youshi.pdf",
-   "sort_order": 27
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "稲村千尋",
-   "faction": "熱海成風会",
-   "topics": [
-    "小中学校の再編成と学校施設の再利用について",
-    "高齢者活動支援事業について",
-    "水道料金の値上げについて",
-    "市長6期目の4年間に取り組みたい公共施設整備について",
-    "熱海芸術祭と今後の文化芸術政策について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.11youshi.pdf",
-   "sort_order": 28
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "竹部隆",
-   "faction": "熱海成風会",
-   "topics": [
-    "高齢者外出支援事業開始後に判明した諸課題について",
-    "熱海市公営住宅長寿命化計画について",
-    "熱海市公園施設長寿命化計画について",
-    "窓口事務手続き簡素化に向けての新たな課題について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.11youshi.pdf",
-   "sort_order": 29
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "山田景照",
-   "faction": "熱海成風会",
-   "topics": [
-    "議案第48号 令和8年度熱海市一般会計補正予算（第4号）のうち道路維持費について",
-    "防災庁から自治体へ発せられた要請への対応状況について",
-    "市内宿泊施設数の推移について",
-    "サイバーセキュリティについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.11youshi.pdf",
-   "sort_order": 30
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "越村修",
-   "faction": "熱海成風会",
-   "topics": [
-    "齊藤市政20年間の観光振興の成果と今後の市政運営の方向性について",
-    "認可保育施設の待機児童の状況と対策について",
-    "伊豆山地区の創造的復興まちづくり等について",
-    "伊豆山小学校の閉校にかかるスクールタクシー運行業務委託について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.11youshi.pdf",
-   "sort_order": 31
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "新野陽平",
-   "faction": "明日の熱海",
-   "topics": [
-    "旅館やホテル従業員向け寮の支援や補助について",
-    "電線地中化について",
-    "議案第49号 令和8年度熱海市下水道事業会計補正予算（第1号）および第51号 令和8年度熱海市初島漁業集落排水事業会計補正予算（第1号）に係る「ウォーターPPP事業」について",
-    "市役所職員の採用や育成について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.11youshi.pdf",
-   "sort_order": 32
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "金森和道",
-   "faction": "明日の熱海",
-   "topics": [
-    "伊豆山小学校の閉校に伴う跡地利用について",
-    "第二小学校のプール利用について",
-    "小山臨海公園指定管理について",
-    "来宮駅及びその周辺の整備について",
-    "文化施設の入館者数などについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.11youshi.pdf",
-   "sort_order": 33
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "後藤雄一",
-   "faction": "公明熱海",
-   "topics": [
-    "来の宮駐車場立体化事業検討基礎調査について",
-    "熱海市におけるRSウイルス感染症の予防に向けた取組について",
-    "家庭における災害への備えについて"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.11youshi.pdf",
-   "sort_order": 34
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "高井一幸",
-   "faction": "日本共産党",
-   "topics": [
-    "議案第48号 令和8年度熱海市一般会計補正予算（第4号）について",
-    "まちづくりについて",
-    "市長の所信表明について",
-    "来宮駅前再開発について",
-    "改定介護保険法について",
-    "介護保険事業の継続について",
-    "改定介護保険法で言う「特定地域」について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.11youshi.pdf",
-   "sort_order": 35
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "橋本一実",
-   "faction": "熱海市民クラブ",
-   "topics": [
-    "下水道ウォーターPPPの導入について",
-    "水道料金改定と市民負担の軽減について",
-    "カスタマーハラスメント防止対策について",
-    "市道の維持管理と公共工事の平準化について",
-    "中小企業・小規模事業者への支援について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.11youshi.pdf",
-   "sort_order": 36
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "説田有佳",
-   "faction": "グレイター熱海を結ぶ会",
-   "topics": [
-    "若い世代が熱海に住み続け、暮らしていくための環境づくりについて",
-    "農地の適切な管理と、農業の担い手確保・移住定住の促進について",
-    "森林の適切な管理と、分野横断的な担い手育成・地域連携について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.11youshi.pdf",
-   "sort_order": 37
-  },
-  {
-   "session_id": "r8-november",
-   "member_name": "泉明寺みずほ",
-   "faction": "女性の会",
-   "topics": [
-    "DXについて",
-    "民生委員の確保について",
-    "防災庁の発足と熱海市の防災対策について",
-    "自主防災組織の防災資機材購入に対する補助金の交付方法について",
-    "子育て世帯の声を生かした、子ども・子育て支援の充実について"
-   ],
-   "answer_summary": null,
-   "notice_only": true,
-   "source_url": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/002/461/R8.11youshi.pdf",
-   "sort_order": 38
-  }
- ],
- "councilors": [
-  {
-   "seat_number": 1,
-   "name": "稲村千尋",
-   "role": null,
-   "faction": "熱海成風会",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 2,
-   "name": "川口健",
-   "role": null,
-   "faction": "熱海成風会",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 3,
-   "name": "竹部隆",
-   "role": null,
-   "faction": "熱海成風会",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 4,
-   "name": "越村修",
-   "role": null,
-   "faction": "熱海成風会",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 5,
-   "name": "赤尾光一",
-   "role": "議長",
-   "faction": "熱海成風会",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 6,
-   "name": "杉山恭平",
-   "role": "副議長",
-   "faction": "熱海成風会",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 7,
-   "name": "室伏友三",
-   "role": null,
-   "faction": "熱海成風会",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 8,
-   "name": "山田景照",
-   "role": null,
-   "faction": "熱海成風会",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 9,
-   "name": "新野陽平",
-   "role": null,
-   "faction": "明日の熱海",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 10,
-   "name": "金森和道",
-   "role": null,
-   "faction": "明日の熱海",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 11,
-   "name": "説田有佳",
-   "role": null,
-   "faction": "グレイター熱海を結ぶ会",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 12,
-   "name": "泉明寺みずほ",
-   "role": null,
-   "faction": "女性の会",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 13,
-   "name": "橋本一実",
-   "role": null,
-   "faction": "熱海市民クラブ",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 14,
-   "name": "後藤雄一",
-   "role": null,
-   "faction": "公明熱海",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  },
-  {
-   "seat_number": 15,
-   "name": "高井一幸",
-   "role": null,
-   "faction": "日本共産党",
-   "source_url": "https://www.city.atami.lg.jp/shigikai/giin/1006652/index.html"
-  }
- ]
+  "sessions": [
+    {
+      "id": "r8-may",
+      "name": "令和8年5月臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-05-15",
+      "ends_on": "2026-05-15",
+      "status": "held",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/31964.html",
+      "sort_order": 1,
+      "summary": "2026年5月15日に開かれました。議案等10件を収録しています。陳情第1号は一部採択となりました。承第3号・承第4号・議第38号は全会一致、承第5号は賛成多数・反対2で承認されました（みしま市議会だより令和8年8月1日号の賛否表）。議長に岡田美喜子議員、副議長に村田耕一議員が当選しました。一般質問はありませんでした。"
+    },
+    {
+      "id": "r8-june",
+      "name": "令和8年6月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-06-09",
+      "ends_on": "2026-06-26",
+      "status": "held",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "sort_order": 2,
+      "summary": "2026年6月9日から6月26日まで開かれました。議案等16件を収録しています。全件が全会一致で可決・同意されました（みしま市議会だより令和8年8月1日号）。一般質問は16人が行いました。答弁要旨は同号に掲載済みですが本文転記はまだのため目視転記待ちです。"
+    },
+    {
+      "id": "r8-september",
+      "name": "令和8年9月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-09-04",
+      "ends_on": "2026-10-02",
+      "status": "held",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "sort_order": 3,
+      "summary": "2026年9月4日から10月2日まで29日間の会期で開かれました。議案等27件を収録しています。公式議会だよりでは市長提出議案29件（報告案件5件を含む）・議会提出議案1件とされており、報告案件のうち件名を確認できた2件を収録し、残りは未確認です。認第1〜4号・認第8号・議第54号・議第62号・議第63号は賛成多数・反対3で認定・可決され、認第1号では退席1がありました。その他は全会一致でした。一般質問は15人が行いました。答弁要旨はみしま市議会だより令和8年11月1日号に掲載済みですが本文転記はまだのため目視転記待ちです。"
+    },
+    {
+      "id": "r8-november",
+      "name": "令和8年11月定例会",
+      "kind": "定例会",
+      "starts_on": "2026-11-17",
+      "ends_on": "2026-12-04",
+      "status": "held",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "sort_order": 4,
+      "summary": "2026年11月17日から12月4日まで開かれました。議案等22件を収録しています。審議結果は2026年12月24日時点で公式公表済みで、全件可決・同意・承認されました。議員別賛否は議会だより次号での公表が見込まれます。一般質問は18人が行いました。答弁要旨は議会だより未公表（最新号は令和8年11月1日号で9月定例会分）のため、質問は通告段階として収録しています。独立した12月定例会はありません。"
+    },
+    {
+      "id": "r9-february",
+      "name": "令和9年2月定例会",
+      "kind": "定例会",
+      "starts_on": "2027-02-12",
+      "ends_on": "2027-03-18",
+      "status": "scheduled",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/22599.html",
+      "sort_order": 5,
+      "summary": "2027年2月12日から3月18日まで開催予定です。議案・質問者は未公表です。"
+    }
+  ],
+  "bills": [
+    {
+      "id": "mishima-r8-may-01",
+      "session_id": "r8-may",
+      "number_label": "陳情第1号",
+      "kind": "陳情",
+      "title": "徳倉小学校に特別支援学級の設置を求める陳情",
+      "result": "一部採択（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/31964.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "mishima-r8-may-02",
+      "session_id": "r8-may",
+      "number_label": "承第3号",
+      "kind": "承",
+      "title": "専決処分の報告及び承認について（三島市税賦課徴収条例の一部を改正する条例）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/31964.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "mishima-r8-may-03",
+      "session_id": "r8-may",
+      "number_label": "承第4号",
+      "kind": "承",
+      "title": "専決処分の報告及び承認について（三島市都市計画税条例の一部を改正する条例）",
+      "result": "承認（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/31964.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "mishima-r8-may-04",
+      "session_id": "r8-may",
+      "number_label": "承第5号",
+      "kind": "承",
+      "title": "専決処分の報告及び承認について（三島市国民健康保険税条例の一部を改正する条例）",
+      "result": "承認（賛成多数・反対2）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/31964.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "mishima-r8-may-05",
+      "session_id": "r8-may",
+      "number_label": "議第38号",
+      "kind": "議案",
+      "title": "令和8年度三島市一般会計補正予算案（第2号)",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/31964.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "mishima-r8-may-06",
+      "session_id": "r8-may",
+      "number_label": "議案番号なし",
+      "kind": "議案",
+      "title": "議会運営委員会の閉会中の継続調査について",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/31964.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "mishima-r8-may-07",
+      "session_id": "r8-may",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "議長の選挙（岡田美喜子議員が当選）",
+      "result": "選挙",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/32244.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "mishima-r8-may-08",
+      "session_id": "r8-may",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "副議長の選挙（村田耕一議員が当選）",
+      "result": "選挙",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/32244.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "mishima-r8-may-09",
+      "session_id": "r8-may",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "三島市議会新庁舎整備等検討特別委員会委員の選任（鈴木文子議員）",
+      "result": "選任",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/32244.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "mishima-r8-may-10",
+      "session_id": "r8-may",
+      "number_label": "選任",
+      "kind": "選任",
+      "title": "議会運営委員会委員の選任",
+      "result": "選任",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/32244.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "mishima-r8-june-01",
+      "session_id": "r8-june",
+      "number_label": "議第39号",
+      "kind": "議案",
+      "title": "令和8年度三島市一般会計補正予算（第3号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "mishima-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議第40号",
+      "kind": "議案",
+      "title": "令和8年度三島市国民健康保険特別会計補正予算（第1号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "mishima-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議第41号",
+      "kind": "議案",
+      "title": "令和8年度三島市介護保険特別会計補正予算（第1号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "mishima-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議第42号",
+      "kind": "議案",
+      "title": "工事請負契約の変更について（(都)南町文教線ほか1路線電線共同溝整備工事）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "mishima-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議第43号",
+      "kind": "議案",
+      "title": "市道路線の廃止について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "mishima-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議第44号",
+      "kind": "議案",
+      "title": "三島市消防団員等公務災害補償条例の一部を改正する条例",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "mishima-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議第45号",
+      "kind": "議案",
+      "title": "三島市印鑑条例の一部を改正する条例",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "mishima-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議第46号",
+      "kind": "議案",
+      "title": "三島市手数料条例の一部を改正する条例",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "mishima-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議第47号",
+      "kind": "議案",
+      "title": "三島市介護保険条例の一部を改正する条例",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "mishima-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議第48号",
+      "kind": "議案",
+      "title": "三島市地方活力向上地域における市税の特例に関する条例の一部を改正する条例",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "mishima-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議第49号",
+      "kind": "議案",
+      "title": "三島市監査委員に関する条例の一部を改正する条例",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "mishima-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議第50号",
+      "kind": "議案",
+      "title": "農業委員会委員の任命",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "mishima-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議第51号",
+      "kind": "議案",
+      "title": "令和8年度三島市一般会計補正予算案（第4号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "mishima-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議第52号",
+      "kind": "議案",
+      "title": "物品購入契約の締結について（災害用トイレカー）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "mishima-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "静岡県後期高齢者医療広域連合議会議員の選挙",
+      "result": "選挙",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33673.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "mishima-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "議案番号なし",
+      "kind": "議案",
+      "title": "三島市議会議員の派遣について",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33673.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "mishima-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "認第1号",
+      "kind": "認定",
+      "title": "令和7年度三島市一般会計歳入歳出決算認定について",
+      "result": "認定（賛成多数・反対3・退席1）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "mishima-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "認第2号",
+      "kind": "認定",
+      "title": "令和7年度三島市国民健康保険特別会計歳入歳出決算認定について",
+      "result": "認定（賛成多数・反対3）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "mishima-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "認第3号",
+      "kind": "認定",
+      "title": "令和7年度三島市介護保険特別会計歳入歳出決算認定について",
+      "result": "認定（賛成多数・反対3）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "mishima-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "認第4号",
+      "kind": "認定",
+      "title": "令和7年度三島市後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "認定（賛成多数・反対3）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "mishima-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "認第5号",
+      "kind": "認定",
+      "title": "令和7年度三島市墓園事業特別会計歳入歳出決算認定について",
+      "result": "認定（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "mishima-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "認第6号",
+      "kind": "認定",
+      "title": "令和7年度三島市駐車場事業特別会計歳入歳出決算認定について",
+      "result": "認定（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "mishima-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "認第7号",
+      "kind": "認定",
+      "title": "令和7年度三島市水道事業会計決算認定について",
+      "result": "認定（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "mishima-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "認第8号",
+      "kind": "認定",
+      "title": "令和7年度三島市下水道事業会計決算認定について",
+      "result": "認定（賛成多数・反対3）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "mishima-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議第53号",
+      "kind": "議案",
+      "title": "令和7年度三島市水道事業会計未処分利益剰余金の処分について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "mishima-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議第54号",
+      "kind": "議案",
+      "title": "令和7年度三島市下水道事業会計未処分利益剰余金の処分について",
+      "result": "可決（賛成多数・反対3）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "mishima-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議第55号",
+      "kind": "議案",
+      "title": "令和8年度三島市一般会計補正予算（第5号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "mishima-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議第56号",
+      "kind": "議案",
+      "title": "令和8年度三島市国民健康保険特別会計補正予算（第2号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "mishima-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議第57号",
+      "kind": "議案",
+      "title": "令和8年度三島市介護保険特別会計補正予算（第2号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "mishima-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議第58号",
+      "kind": "議案",
+      "title": "令和8年度三島市後期高齢者医療特別会計補正予算（第1号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "mishima-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議第59号",
+      "kind": "議案",
+      "title": "令和8年度 三島市水道事業会計 補正予算（第1号）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "mishima-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議第60号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について（三島市公営住宅山田住宅C棟大規模改修に伴う建築工事）",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "mishima-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議第61号",
+      "kind": "議案",
+      "title": "施設管理事故に伴う和解及び損害賠償の額の決定について",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "mishima-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議第62号",
+      "kind": "議案",
+      "title": "三島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決（賛成多数・反対3）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "mishima-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議第63号",
+      "kind": "議案",
+      "title": "三島市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決（賛成多数・反対3）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "mishima-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議第64号",
+      "kind": "議案",
+      "title": "三島市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "mishima-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "議第65号",
+      "kind": "議案",
+      "title": "三島市水道事業及び公共下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "mishima-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "議第66号",
+      "kind": "議案",
+      "title": "三島市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    },
+    {
+      "id": "mishima-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "議第67号",
+      "kind": "議案",
+      "title": "三島市教育委員会委員の任命について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 23
+    },
+    {
+      "id": "mishima-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "諮第1号",
+      "kind": "諮問",
+      "title": "人権擁護委員の推薦について",
+      "result": "同意（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 24
+    },
+    {
+      "id": "mishima-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "発議第3号",
+      "kind": "発議",
+      "title": "知的障害者及び発達障害者の高等教育保障の制度化を求める意見書",
+      "result": "可決（全会一致）",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html",
+      "source_is_pdf": false,
+      "sort_order": 25
+    },
+    {
+      "id": "mishima-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和7年度健全化判断比率の報告",
+      "result": "報告",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/37204.html",
+      "source_is_pdf": false,
+      "sort_order": 26
+    },
+    {
+      "id": "mishima-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "令和7年度資金不足比率の報告",
+      "result": "報告",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/37204.html",
+      "source_is_pdf": false,
+      "sort_order": 27
+    },
+    {
+      "id": "mishima-r8-november-01",
+      "session_id": "r8-november",
+      "number_label": "議第68号",
+      "kind": "議案",
+      "title": "令和8年度三島市一般会計補正予算（第6号）",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 1
+    },
+    {
+      "id": "mishima-r8-november-02",
+      "session_id": "r8-november",
+      "number_label": "議第69号",
+      "kind": "議案",
+      "title": "令和8年度三島市国民健康保険特別会計補正予算（第3号）",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 2
+    },
+    {
+      "id": "mishima-r8-november-03",
+      "session_id": "r8-november",
+      "number_label": "議第70号",
+      "kind": "議案",
+      "title": "令和8年度三島市介護保険特別会計補正予算（第3号）",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 3
+    },
+    {
+      "id": "mishima-r8-november-04",
+      "session_id": "r8-november",
+      "number_label": "議第71号",
+      "kind": "議案",
+      "title": "令和8年度三島市水道事業会計補正予算（第2号）",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 4
+    },
+    {
+      "id": "mishima-r8-november-05",
+      "session_id": "r8-november",
+      "number_label": "議第72号",
+      "kind": "議案",
+      "title": "令和8年度三島市下水道事業会計補正予算（第1号）",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 5
+    },
+    {
+      "id": "mishima-r8-november-06",
+      "session_id": "r8-november",
+      "number_label": "議第73号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について(三島市立西小学校校舎長寿命化改修等に伴う電気設備工事)",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 6
+    },
+    {
+      "id": "mishima-r8-november-07",
+      "session_id": "r8-november",
+      "number_label": "議第74号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について(三島市立西小学校校舎長寿命化改修等に伴う内装及び外構整備工事)",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 7
+    },
+    {
+      "id": "mishima-r8-november-08",
+      "session_id": "r8-november",
+      "number_label": "議第75号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について(三島市立西小学校校舎長寿命化改修等に伴う外壁改修及び屋上防水工事)",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 8
+    },
+    {
+      "id": "mishima-r8-november-09",
+      "session_id": "r8-november",
+      "number_label": "議第76号",
+      "kind": "議案",
+      "title": "工事請負契約の変更について（（都）南町文教線ほか1路線電線共同溝整備工事）",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 9
+    },
+    {
+      "id": "mishima-r8-november-10",
+      "session_id": "r8-november",
+      "number_label": "議第77号",
+      "kind": "議案",
+      "title": "物品購入契約の締結について（三島市清掃センター公用産業車両（油圧ショベル））",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 10
+    },
+    {
+      "id": "mishima-r8-november-11",
+      "session_id": "r8-november",
+      "number_label": "議第78号",
+      "kind": "議案",
+      "title": "静岡地方税滞納整理機構規約の変更について",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 11
+    },
+    {
+      "id": "mishima-r8-november-12",
+      "session_id": "r8-november",
+      "number_label": "議第79号",
+      "kind": "議案",
+      "title": "三島市食育基本条例の一部を改正する条例",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 12
+    },
+    {
+      "id": "mishima-r8-november-13",
+      "session_id": "r8-november",
+      "number_label": "議第80号",
+      "kind": "議案",
+      "title": "三島市下水道施設の構造の技術上の基準及び終末処理場の維持管理に関する条例の一部を改正する条例",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 13
+    },
+    {
+      "id": "mishima-r8-november-14",
+      "session_id": "r8-november",
+      "number_label": "議第81号",
+      "kind": "議案",
+      "title": "三島市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 14
+    },
+    {
+      "id": "mishima-r8-november-15",
+      "session_id": "r8-november",
+      "number_label": "議第82号",
+      "kind": "議案",
+      "title": "三島市税賦課徴収条例の一部を改正する条例",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 15
+    },
+    {
+      "id": "mishima-r8-november-16",
+      "session_id": "r8-november",
+      "number_label": "議第83号",
+      "kind": "議案",
+      "title": "三島市財政事情公表に関する条例の一部を改正する条例",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 16
+    },
+    {
+      "id": "mishima-r8-november-17",
+      "session_id": "r8-november",
+      "number_label": "議第84号",
+      "kind": "議案",
+      "title": "三島市水道事業及び公共下水道事業の業務の状況を説明する書類の作成及び公表に関する条例の一部を改正する条例",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 17
+    },
+    {
+      "id": "mishima-r8-november-18",
+      "session_id": "r8-november",
+      "number_label": "議第85号",
+      "kind": "議案",
+      "title": "三島市外4組合公平委員会委員の選任について",
+      "result": "同意",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 18
+    },
+    {
+      "id": "mishima-r8-november-19",
+      "session_id": "r8-november",
+      "number_label": "議第86号",
+      "kind": "議案",
+      "title": "令和8年度三島市一般会計補正予算（第7号）",
+      "result": "可決",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html",
+      "source_is_pdf": false,
+      "sort_order": 19
+    },
+    {
+      "id": "mishima-r8-november-20",
+      "session_id": "r8-november",
+      "number_label": "報告",
+      "kind": "報告",
+      "title": "三島市議会新庁舎整備等検討特別委員会調査結果について（委員長報告）",
+      "result": "承認",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39043.html",
+      "source_is_pdf": false,
+      "sort_order": 20
+    },
+    {
+      "id": "mishima-r8-november-21",
+      "session_id": "r8-november",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "三島市外三ヶ市町箱根山林組合議会議員の補欠選挙",
+      "result": "選挙",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39043.html",
+      "source_is_pdf": false,
+      "sort_order": 21
+    },
+    {
+      "id": "mishima-r8-november-22",
+      "session_id": "r8-november",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "三島函南広域行政組合議会議員の補欠選挙",
+      "result": "選挙",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39043.html",
+      "source_is_pdf": false,
+      "sort_order": 22
+    }
+  ],
+  "bill_contents": [
+    {
+      "bill_id": "mishima-r8-may-01",
+      "level": "normal",
+      "summary": "「徳倉小学校に特別支援学級の設置を求める陳情」は、令和8年5月臨時会の公式資料に陳情第1号として掲載されています。結果は「一部採択（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「徳倉小学校に特別支援学級の設置を求める陳情」は、令和8年5月臨時会の公式資料に陳情第1号として掲載されています。結果は「一部採択（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/31964.html"
+    },
+    {
+      "bill_id": "mishima-r8-may-02",
+      "level": "normal",
+      "summary": "「専決処分の報告及び承認について（三島市税賦課徴収条例の一部を改正する条例）」は、令和8年5月臨時会の公式資料に承第3号として掲載されています。結果は「承認（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「専決処分の報告及び承認について（三島市税賦課徴収条例の一部を改正する条例）」は、令和8年5月臨時会の公式資料に承第3号として掲載されています。結果は「承認（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/31964.html"
+    },
+    {
+      "bill_id": "mishima-r8-may-03",
+      "level": "normal",
+      "summary": "「専決処分の報告及び承認について（三島市都市計画税条例の一部を改正する条例）」は、令和8年5月臨時会の公式資料に承第4号として掲載されています。結果は「承認（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「専決処分の報告及び承認について（三島市都市計画税条例の一部を改正する条例）」は、令和8年5月臨時会の公式資料に承第4号として掲載されています。結果は「承認（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/31964.html"
+    },
+    {
+      "bill_id": "mishima-r8-may-04",
+      "level": "normal",
+      "summary": "「専決処分の報告及び承認について（三島市国民健康保険税条例の一部を改正する条例）」は、令和8年5月臨時会の公式資料に承第5号として掲載されています。結果は「承認（賛成多数・反対2）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「専決処分の報告及び承認について（三島市国民健康保険税条例の一部を改正する条例）」は、令和8年5月臨時会の公式資料に承第5号として掲載されています。結果は「承認（賛成多数・反対2）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/31964.html"
+    },
+    {
+      "bill_id": "mishima-r8-may-05",
+      "level": "normal",
+      "summary": "「令和8年度三島市一般会計補正予算案（第2号)」は、令和8年5月臨時会の公式資料に議第38号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市一般会計補正予算案（第2号)」は、令和8年5月臨時会の公式資料に議第38号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/31964.html"
+    },
+    {
+      "bill_id": "mishima-r8-may-06",
+      "level": "normal",
+      "summary": "「議会運営委員会の閉会中の継続調査について」は、令和8年5月臨時会の公式資料に議案番号なしとして掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「議会運営委員会の閉会中の継続調査について」は、令和8年5月臨時会の公式資料に議案番号なしとして掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/31964.html"
+    },
+    {
+      "bill_id": "mishima-r8-may-07",
+      "level": "normal",
+      "summary": "「議長の選挙（岡田美喜子議員が当選）」は、令和8年5月臨時会の公式資料に選挙として掲載されています。結果は「選挙」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「議長の選挙（岡田美喜子議員が当選）」は、令和8年5月臨時会の公式資料に選挙として掲載されています。結果は「選挙」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/32244.html"
+    },
+    {
+      "bill_id": "mishima-r8-may-08",
+      "level": "normal",
+      "summary": "「副議長の選挙（村田耕一議員が当選）」は、令和8年5月臨時会の公式資料に選挙として掲載されています。結果は「選挙」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「副議長の選挙（村田耕一議員が当選）」は、令和8年5月臨時会の公式資料に選挙として掲載されています。結果は「選挙」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/32244.html"
+    },
+    {
+      "bill_id": "mishima-r8-may-09",
+      "level": "normal",
+      "summary": "「三島市議会新庁舎整備等検討特別委員会委員の選任（鈴木文子議員）」は、令和8年5月臨時会の公式資料に選任として掲載されています。結果は「選任」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市議会新庁舎整備等検討特別委員会委員の選任（鈴木文子議員）」は、令和8年5月臨時会の公式資料に選任として掲載されています。結果は「選任」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/32244.html"
+    },
+    {
+      "bill_id": "mishima-r8-may-10",
+      "level": "normal",
+      "summary": "「議会運営委員会委員の選任」は、令和8年5月臨時会の公式資料に選任として掲載されています。結果は「選任」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「議会運営委員会委員の選任」は、令和8年5月臨時会の公式資料に選任として掲載されています。結果は「選任」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/32244.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-01",
+      "level": "normal",
+      "summary": "「令和8年度三島市一般会計補正予算（第3号）」は、令和8年6月定例会の公式資料に議第39号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市一般会計補正予算（第3号）」は、令和8年6月定例会の公式資料に議第39号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-02",
+      "level": "normal",
+      "summary": "「令和8年度三島市国民健康保険特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議第40号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市国民健康保険特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議第40号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-03",
+      "level": "normal",
+      "summary": "「令和8年度三島市介護保険特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議第41号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市介護保険特別会計補正予算（第1号）」は、令和8年6月定例会の公式資料に議第41号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-04",
+      "level": "normal",
+      "summary": "「工事請負契約の変更について（(都)南町文教線ほか1路線電線共同溝整備工事）」は、令和8年6月定例会の公式資料に議第42号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「工事請負契約の変更について（(都)南町文教線ほか1路線電線共同溝整備工事）」は、令和8年6月定例会の公式資料に議第42号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-05",
+      "level": "normal",
+      "summary": "「市道路線の廃止について」は、令和8年6月定例会の公式資料に議第43号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「市道路線の廃止について」は、令和8年6月定例会の公式資料に議第43号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-06",
+      "level": "normal",
+      "summary": "「三島市消防団員等公務災害補償条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議第44号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市消防団員等公務災害補償条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議第44号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-07",
+      "level": "normal",
+      "summary": "「三島市印鑑条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議第45号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市印鑑条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議第45号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-08",
+      "level": "normal",
+      "summary": "「三島市手数料条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議第46号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市手数料条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議第46号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-09",
+      "level": "normal",
+      "summary": "「三島市介護保険条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議第47号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市介護保険条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議第47号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-10",
+      "level": "normal",
+      "summary": "「三島市地方活力向上地域における市税の特例に関する条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議第48号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市地方活力向上地域における市税の特例に関する条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議第48号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-11",
+      "level": "normal",
+      "summary": "「三島市監査委員に関する条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議第49号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市監査委員に関する条例の一部を改正する条例」は、令和8年6月定例会の公式資料に議第49号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-12",
+      "level": "normal",
+      "summary": "「農業委員会委員の任命」は、令和8年6月定例会の公式資料に議第50号として掲載されています。結果は「同意（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「農業委員会委員の任命」は、令和8年6月定例会の公式資料に議第50号として掲載されています。結果は「同意（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-13",
+      "level": "normal",
+      "summary": "「令和8年度三島市一般会計補正予算案（第4号）」は、令和8年6月定例会の公式資料に議第51号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市一般会計補正予算案（第4号）」は、令和8年6月定例会の公式資料に議第51号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-14",
+      "level": "normal",
+      "summary": "「物品購入契約の締結について（災害用トイレカー）」は、令和8年6月定例会の公式資料に議第52号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「物品購入契約の締結について（災害用トイレカー）」は、令和8年6月定例会の公式資料に議第52号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33120.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-15",
+      "level": "normal",
+      "summary": "「静岡県後期高齢者医療広域連合議会議員の選挙」は、令和8年6月定例会の公式資料に選挙として掲載されています。結果は「選挙」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「静岡県後期高齢者医療広域連合議会議員の選挙」は、令和8年6月定例会の公式資料に選挙として掲載されています。結果は「選挙」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33673.html"
+    },
+    {
+      "bill_id": "mishima-r8-june-16",
+      "level": "normal",
+      "summary": "「三島市議会議員の派遣について」は、令和8年6月定例会の公式資料に議案番号なしとして掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市議会議員の派遣について」は、令和8年6月定例会の公式資料に議案番号なしとして掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33673.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-01",
+      "level": "normal",
+      "summary": "「令和7年度三島市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第1号として掲載されています。結果は「認定（賛成多数・反対3・退席1）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度三島市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第1号として掲載されています。結果は「認定（賛成多数・反対3・退席1）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-02",
+      "level": "normal",
+      "summary": "「令和7年度三島市国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第2号として掲載されています。結果は「認定（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度三島市国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第2号として掲載されています。結果は「認定（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-03",
+      "level": "normal",
+      "summary": "「令和7年度三島市介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第3号として掲載されています。結果は「認定（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度三島市介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第3号として掲載されています。結果は「認定（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-04",
+      "level": "normal",
+      "summary": "「令和7年度三島市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第4号として掲載されています。結果は「認定（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度三島市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第4号として掲載されています。結果は「認定（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-05",
+      "level": "normal",
+      "summary": "「令和7年度三島市墓園事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第5号として掲載されています。結果は「認定（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度三島市墓園事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第5号として掲載されています。結果は「認定（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-06",
+      "level": "normal",
+      "summary": "「令和7年度三島市駐車場事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第6号として掲載されています。結果は「認定（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度三島市駐車場事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認第6号として掲載されています。結果は「認定（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-07",
+      "level": "normal",
+      "summary": "「令和7年度三島市水道事業会計決算認定について」は、令和8年9月定例会の公式資料に認第7号として掲載されています。結果は「認定（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度三島市水道事業会計決算認定について」は、令和8年9月定例会の公式資料に認第7号として掲載されています。結果は「認定（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-08",
+      "level": "normal",
+      "summary": "「令和7年度三島市下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に認第8号として掲載されています。結果は「認定（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度三島市下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に認第8号として掲載されています。結果は「認定（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-09",
+      "level": "normal",
+      "summary": "「令和7年度三島市水道事業会計未処分利益剰余金の処分について」は、令和8年9月定例会の公式資料に議第53号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度三島市水道事業会計未処分利益剰余金の処分について」は、令和8年9月定例会の公式資料に議第53号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-10",
+      "level": "normal",
+      "summary": "「令和7年度三島市下水道事業会計未処分利益剰余金の処分について」は、令和8年9月定例会の公式資料に議第54号として掲載されています。結果は「可決（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度三島市下水道事業会計未処分利益剰余金の処分について」は、令和8年9月定例会の公式資料に議第54号として掲載されています。結果は「可決（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-11",
+      "level": "normal",
+      "summary": "「令和8年度三島市一般会計補正予算（第5号）」は、令和8年9月定例会の公式資料に議第55号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市一般会計補正予算（第5号）」は、令和8年9月定例会の公式資料に議第55号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-12",
+      "level": "normal",
+      "summary": "「令和8年度三島市国民健康保険特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に議第56号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市国民健康保険特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に議第56号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-13",
+      "level": "normal",
+      "summary": "「令和8年度三島市介護保険特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に議第57号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市介護保険特別会計補正予算（第2号）」は、令和8年9月定例会の公式資料に議第57号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-14",
+      "level": "normal",
+      "summary": "「令和8年度三島市後期高齢者医療特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第58号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市後期高齢者医療特別会計補正予算（第1号）」は、令和8年9月定例会の公式資料に議第58号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-15",
+      "level": "normal",
+      "summary": "「令和8年度 三島市水道事業会計 補正予算（第1号）」は、令和8年9月定例会の公式資料に議第59号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度 三島市水道事業会計 補正予算（第1号）」は、令和8年9月定例会の公式資料に議第59号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-16",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について（三島市公営住宅山田住宅C棟大規模改修に伴う建築工事）」は、令和8年9月定例会の公式資料に議第60号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について（三島市公営住宅山田住宅C棟大規模改修に伴う建築工事）」は、令和8年9月定例会の公式資料に議第60号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-17",
+      "level": "normal",
+      "summary": "「施設管理事故に伴う和解及び損害賠償の額の決定について」は、令和8年9月定例会の公式資料に議第61号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「施設管理事故に伴う和解及び損害賠償の額の決定について」は、令和8年9月定例会の公式資料に議第61号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-18",
+      "level": "normal",
+      "summary": "「三島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、令和8年9月定例会の公式資料に議第62号として掲載されています。結果は「可決（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例」は、令和8年9月定例会の公式資料に議第62号として掲載されています。結果は「可決（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-19",
+      "level": "normal",
+      "summary": "「三島市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年9月定例会の公式資料に議第63号として掲載されています。結果は「可決（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年9月定例会の公式資料に議第63号として掲載されています。結果は「可決（賛成多数・反対3）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-20",
+      "level": "normal",
+      "summary": "「三島市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年9月定例会の公式資料に議第64号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例」は、令和8年9月定例会の公式資料に議第64号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-21",
+      "level": "normal",
+      "summary": "「三島市水道事業及び公共下水道事業の設置等に関する条例の一部を改正する条例」は、令和8年9月定例会の公式資料に議第65号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市水道事業及び公共下水道事業の設置等に関する条例の一部を改正する条例」は、令和8年9月定例会の公式資料に議第65号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-22",
+      "level": "normal",
+      "summary": "「三島市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例」は、令和8年9月定例会の公式資料に議第66号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例」は、令和8年9月定例会の公式資料に議第66号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-23",
+      "level": "normal",
+      "summary": "「三島市教育委員会委員の任命について」は、令和8年9月定例会の公式資料に議第67号として掲載されています。結果は「同意（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市教育委員会委員の任命について」は、令和8年9月定例会の公式資料に議第67号として掲載されています。結果は「同意（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-24",
+      "level": "normal",
+      "summary": "「人権擁護委員の推薦について」は、令和8年9月定例会の公式資料に諮第1号として掲載されています。結果は「同意（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「人権擁護委員の推薦について」は、令和8年9月定例会の公式資料に諮第1号として掲載されています。結果は「同意（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-25",
+      "level": "normal",
+      "summary": "「知的障害者及び発達障害者の高等教育保障の制度化を求める意見書」は、令和8年9月定例会の公式資料に発議第3号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「知的障害者及び発達障害者の高等教育保障の制度化を求める意見書」は、令和8年9月定例会の公式資料に発議第3号として掲載されています。結果は「可決（全会一致）」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36415.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-26",
+      "level": "normal",
+      "summary": "「令和7年度健全化判断比率の報告」は、令和8年9月定例会の公式資料に報告として掲載されています。結果は「報告」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度健全化判断比率の報告」は、令和8年9月定例会の公式資料に報告として掲載されています。結果は「報告」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/37204.html"
+    },
+    {
+      "bill_id": "mishima-r8-september-27",
+      "level": "normal",
+      "summary": "「令和7年度資金不足比率の報告」は、令和8年9月定例会の公式資料に報告として掲載されています。結果は「報告」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和7年度資金不足比率の報告」は、令和8年9月定例会の公式資料に報告として掲載されています。結果は「報告」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/37204.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-01",
+      "level": "normal",
+      "summary": "「令和8年度三島市一般会計補正予算（第6号）」は、令和8年11月定例会の公式資料に議第68号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市一般会計補正予算（第6号）」は、令和8年11月定例会の公式資料に議第68号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-02",
+      "level": "normal",
+      "summary": "「令和8年度三島市国民健康保険特別会計補正予算（第3号）」は、令和8年11月定例会の公式資料に議第69号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市国民健康保険特別会計補正予算（第3号）」は、令和8年11月定例会の公式資料に議第69号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-03",
+      "level": "normal",
+      "summary": "「令和8年度三島市介護保険特別会計補正予算（第3号）」は、令和8年11月定例会の公式資料に議第70号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市介護保険特別会計補正予算（第3号）」は、令和8年11月定例会の公式資料に議第70号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-04",
+      "level": "normal",
+      "summary": "「令和8年度三島市水道事業会計補正予算（第2号）」は、令和8年11月定例会の公式資料に議第71号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市水道事業会計補正予算（第2号）」は、令和8年11月定例会の公式資料に議第71号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-05",
+      "level": "normal",
+      "summary": "「令和8年度三島市下水道事業会計補正予算（第1号）」は、令和8年11月定例会の公式資料に議第72号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市下水道事業会計補正予算（第1号）」は、令和8年11月定例会の公式資料に議第72号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-06",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について(三島市立西小学校校舎長寿命化改修等に伴う電気設備工事)」は、令和8年11月定例会の公式資料に議第73号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について(三島市立西小学校校舎長寿命化改修等に伴う電気設備工事)」は、令和8年11月定例会の公式資料に議第73号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-07",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について(三島市立西小学校校舎長寿命化改修等に伴う内装及び外構整備工事)」は、令和8年11月定例会の公式資料に議第74号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について(三島市立西小学校校舎長寿命化改修等に伴う内装及び外構整備工事)」は、令和8年11月定例会の公式資料に議第74号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-08",
+      "level": "normal",
+      "summary": "「工事請負契約の締結について(三島市立西小学校校舎長寿命化改修等に伴う外壁改修及び屋上防水工事)」は、令和8年11月定例会の公式資料に議第75号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について(三島市立西小学校校舎長寿命化改修等に伴う外壁改修及び屋上防水工事)」は、令和8年11月定例会の公式資料に議第75号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-09",
+      "level": "normal",
+      "summary": "「工事請負契約の変更について（（都）南町文教線ほか1路線電線共同溝整備工事）」は、令和8年11月定例会の公式資料に議第76号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「工事請負契約の変更について（（都）南町文教線ほか1路線電線共同溝整備工事）」は、令和8年11月定例会の公式資料に議第76号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-10",
+      "level": "normal",
+      "summary": "「物品購入契約の締結について（三島市清掃センター公用産業車両（油圧ショベル））」は、令和8年11月定例会の公式資料に議第77号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「物品購入契約の締結について（三島市清掃センター公用産業車両（油圧ショベル））」は、令和8年11月定例会の公式資料に議第77号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-11",
+      "level": "normal",
+      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式資料に議第78号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式資料に議第78号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-12",
+      "level": "normal",
+      "summary": "「三島市食育基本条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議第79号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市食育基本条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議第79号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-13",
+      "level": "normal",
+      "summary": "「三島市下水道施設の構造の技術上の基準及び終末処理場の維持管理に関する条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議第80号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市下水道施設の構造の技術上の基準及び終末処理場の維持管理に関する条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議第80号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-14",
+      "level": "normal",
+      "summary": "「三島市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議第81号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議第81号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-15",
+      "level": "normal",
+      "summary": "「三島市税賦課徴収条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議第82号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市税賦課徴収条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議第82号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-16",
+      "level": "normal",
+      "summary": "「三島市財政事情公表に関する条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議第83号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市財政事情公表に関する条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議第83号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-17",
+      "level": "normal",
+      "summary": "「三島市水道事業及び公共下水道事業の業務の状況を説明する書類の作成及び公表に関する条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議第84号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市水道事業及び公共下水道事業の業務の状況を説明する書類の作成及び公表に関する条例の一部を改正する条例」は、令和8年11月定例会の公式資料に議第84号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-18",
+      "level": "normal",
+      "summary": "「三島市外4組合公平委員会委員の選任について」は、令和8年11月定例会の公式資料に議第85号として掲載されています。結果は「同意」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市外4組合公平委員会委員の選任について」は、令和8年11月定例会の公式資料に議第85号として掲載されています。結果は「同意」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-19",
+      "level": "normal",
+      "summary": "「令和8年度三島市一般会計補正予算（第7号）」は、令和8年11月定例会の公式資料に議第86号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「令和8年度三島市一般会計補正予算（第7号）」は、令和8年11月定例会の公式資料に議第86号として掲載されています。結果は「可決」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/38814.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-20",
+      "level": "normal",
+      "summary": "「三島市議会新庁舎整備等検討特別委員会調査結果について（委員長報告）」は、令和8年11月定例会の公式資料に報告として掲載されています。結果は「承認」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市議会新庁舎整備等検討特別委員会調査結果について（委員長報告）」は、令和8年11月定例会の公式資料に報告として掲載されています。結果は「承認」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39043.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-21",
+      "level": "normal",
+      "summary": "「三島市外三ヶ市町箱根山林組合議会議員の補欠選挙」は、令和8年11月定例会の公式資料に選挙として掲載されています。結果は「選挙」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島市外三ヶ市町箱根山林組合議会議員の補欠選挙」は、令和8年11月定例会の公式資料に選挙として掲載されています。結果は「選挙」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39043.html"
+    },
+    {
+      "bill_id": "mishima-r8-november-22",
+      "level": "normal",
+      "summary": "「三島函南広域行政組合議会議員の補欠選挙」は、令和8年11月定例会の公式資料に選挙として掲載されています。結果は「選挙」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "body": "「三島函南広域行政組合議会議員の補欠選挙」は、令和8年11月定例会の公式資料に選挙として掲載されています。結果は「選挙」です。公式資料（三島市公式ホームページ議会ページ）に基づきます。",
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39043.html"
+    }
+  ],
+  "general_questions": [
+    {
+      "session_id": "r8-june",
+      "member_name": "秋山恭亮",
+      "faction": "改革みしま",
+      "topics": [
+        "三島市の財政分析と政策立案型予算編成について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "本間雄次郎",
+      "faction": "覚悟の会",
+      "topics": [
+        "過去最大予算を声高に謳い続ける三島市とは",
+        "三島駅南口東街区再開発事業の本当の目的",
+        "新庁舎整備事業の危険性"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "野村諒子",
+      "faction": "新風会",
+      "topics": [
+        "観光で稼ぐ三島ビジョンの策定と具体策について",
+        "子どもの成長と発達を大切にする子育て支援ができないか"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "服部正平",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "3市2町におけるごみ処理広域化の現段階の進捗状況について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "弓場重明",
+      "faction": "覚悟の会",
+      "topics": [
+        "『市長。本当に市庁舎を南二日町に建設されるのですか』第5弾",
+        "世界的な政情不安。市の財政への影響について",
+        "『見方、見られ方』で垣間見える三島の状況とその将来性について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "高田康子",
+      "faction": "新風会",
+      "topics": [
+        "所得制限による支援の分断と障がい児福祉の負担の在り方について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "石井真人",
+      "faction": null,
+      "topics": [
+        "若者流出・出生数激減・事業所減少という三島市の危機に対する対策について",
+        "ふるさと納税の戦略的推進について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "土屋利絵",
+      "faction": null,
+      "topics": [
+        "「障がいを持つこと」が当たり前の社会に向けて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "横山雅人",
+      "faction": "新風会",
+      "topics": [
+        "長伏公園の施設について",
+        "ゴミの回収について",
+        "西間門新谷線について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "宮下知朗",
+      "faction": "新未来21",
+      "topics": [
+        "本市の目指す「学校部活動の地域連携」の姿とは",
+        "持続可能な地域公共交通の確立に向けて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "堀江和雄",
+      "faction": "公明",
+      "topics": [
+        "まちなかリノベーション推進計画の取り組みについて",
+        "就労継続支援・放課後等デイサービスの支援環境の向上について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "河野月江",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "投票のアクセシビリティの向上で、いっそうの権利保障と投票率向上へ",
+        "「こどもまんなか」施策について",
+        "市内小中学校における政治教育、平和教育について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "古長谷稔",
+      "faction": "改革みしま",
+      "topics": [
+        "地域持久力を高める自主防災と地域づくりについて",
+        "広域ごみ処理の公平性と説明責任について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "鈴木文子",
+      "faction": "公明",
+      "topics": [
+        "子育て支援について",
+        "「高齢者虐待防止法」に基づく取り組みについて",
+        "防災・減災対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "甲斐幸博",
+      "faction": null,
+      "topics": [
+        "少子高齢化による人口減少対策について",
+        "朝の子どもの安全確保と働き方改革について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-june",
+      "member_name": "永田裕二",
+      "faction": "新風会",
+      "topics": [
+        "株式会社エフエムみしま・かんなみの持続可能な運営と今後の市の関与について",
+        "観光資産としてのしゃぎり山車等の活用",
+        "豊岡市長4期16年の市政運営の総括と今後の三島市について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/33369.html",
+      "sort_order": 16
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "石井真人",
+      "faction": null,
+      "topics": [
+        "楽寿園の戦略的活用で通過型観光を打開し観光を三島の「稼ぐエンジン」へ",
+        "稼ぐ街を支える地域公共交通の充実と観光連動について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "弓場重明",
+      "faction": "覚悟の会",
+      "topics": [
+        "『市長。本当に市庁舎を南二日町に建設されるのですか』第6弾",
+        "集中豪雨(線状降水帯等)に伴う車両の水没、その対策について",
+        "分譲マンション(共同住宅)と住民登録について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "土屋利絵",
+      "faction": null,
+      "topics": [
+        "こどもまんなか社会を目指した大型事業の考え方について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "甲斐幸博",
+      "faction": null,
+      "topics": [
+        "樹木の安全管理について",
+        "農業者支援について",
+        "三島市の財政について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "野村諒子",
+      "faction": "新風会",
+      "topics": [
+        "3市2町による広域一般廃棄物処理施設建設への参加について",
+        "外国籍の人が住みやすく、働きやすい共生社会の実現への取組み"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "河野月江",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "小中学校における特別支援学級設置、障がい者への市内施設における合理的配慮",
+        "補助金の適正な執行と実績確認について",
+        "義務教育における学校給食費の負担軽減を―中学校給食の無償化について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "沈久美",
+      "faction": "改革みしま",
+      "topics": [
+        "三島の祭りの今を伝え残すアーカイブの構築を",
+        "別居・離婚後の子どもの最善の利益を実現するための自治体の役割とは"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "本間雄次郎",
+      "faction": "覚悟の会",
+      "topics": [
+        "新 市庁舎大問題"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "佐野淳祥",
+      "faction": null,
+      "topics": [
+        "心配される三島市民文化会館の運営",
+        "三島市立錦田中学校相撲場の更新について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "宮下知朗",
+      "faction": "新未来21",
+      "topics": [
+        "「本気で挑戦できる」民間提案制度の更なる充実に向けて",
+        "健やかで幸せな「健幸都市みしま」の実現に向けて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "横山雅人",
+      "faction": "新風会",
+      "topics": [
+        "本市のNIE活用について",
+        "FixMyStreet Japan（まちもん）について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "古長谷稔",
+      "faction": "改革みしま",
+      "topics": [
+        "80年間、市民に使い続けられる新庁舎の実現に向けて",
+        "持続可能なごみ処理体制の選択に向けて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "高田康子",
+      "faction": "新風会",
+      "topics": [
+        "ICT教育と子どもの健やかな成長の両立について",
+        "学校付近の交通安全について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "服部正平",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "三島市における市民の命・健康を守る暑さ対策",
+        "市が管理するトイレ環境の充実を",
+        "ごみ処理最終埋立処分場と今後の広域ごみ処理の対応について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "秋山恭亮",
+      "faction": "改革みしま",
+      "topics": [
+        "ロケ誘致を地域経済と観光資産につなげる官民共創の推進について",
+        "「親なきあと」に備える地域生活支援体制の実効性について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/36772.html",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "藤江康儀",
+      "faction": "改革みしま",
+      "topics": [
+        "三島市が抱える多角的危機管理について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "甲斐幸博",
+      "faction": null,
+      "topics": [
+        "公共ライドシェアの取り組みについて",
+        "高齢ドライバー免許返納について",
+        "佐野見晴台児童の通学課題について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "高田康子",
+      "faction": "新風会",
+      "topics": [
+        "居住支援協議会設立に伴う支援体制と現場課題の取り組みについて",
+        "災害用トイレ、トイレカーの導入と運用体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "本間雄次郎",
+      "faction": "覚悟の会",
+      "topics": [
+        "「人口減少に備えよ」 再開発の今後の負担を減らすために",
+        "「人口減少に備えよ」 空いた家と公共施設を最大限に活かすために",
+        "「人口減少に備えよ」 税金に対する姿勢を糾すために"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "横山雅人",
+      "faction": "新風会",
+      "topics": [
+        "老老介護の実態と支援について",
+        "災害時の生活用水の確保について",
+        "日本スポーツマスターズ2027について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "服部正平",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "三島市ごみ最終処分場第1埋め立て地の経緯に関わって",
+        "防災備蓄品の充実を求め",
+        "職員の働き方改革"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "堀江和雄",
+      "faction": "公明",
+      "topics": [
+        "本市の選挙事務DXと電子投票の導入に向けた取り組み",
+        "市民の皆様から寄せられた課題"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "石井真人",
+      "faction": null,
+      "topics": [
+        "財政の持続可能性と今後の展望について",
+        "重点政策の実績及び今後の展望について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "河野月江",
+      "faction": "日本共産党議員団",
+      "topics": [
+        "「保険あって介護なし」の保険制度のもとで―すべての人に必要な介護を",
+        "令和9年度新規事業「三島市送迎保育ステーション事業」について",
+        "ハクビシンによる農作物被害への対策について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "弓場重明",
+      "faction": "覚悟の会",
+      "topics": [
+        "『市長。本当に市庁舎を南二日町に建設されるのですか』第7弾",
+        "三島駅前再開発内の分譲マンションについて",
+        "公共交通機関（バス等）について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "古長谷稔",
+      "faction": "改革みしま",
+      "topics": [
+        "防災庁発足を踏まえた三島市の防災体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "佐野淳祥",
+      "faction": null,
+      "topics": [
+        "三島市民文化会館の市民サービス向上と課題",
+        "指定管理者制度におけるプロポーザル方式の在り方"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "沈久美",
+      "faction": "改革みしま",
+      "topics": [
+        "「はじめの100か月の育ちビジョン」をアクションへ。就学前からの不登校対策",
+        "アナログ規制の見直しを踏まえた安全で温かな行政DXと新庁舎整備のゆくえ"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 13
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "土屋利絵",
+      "faction": null,
+      "topics": [
+        "今後50年にわたる三島市のごみ処理施設の方向性について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 14
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "鈴木文子",
+      "faction": "公明",
+      "topics": [
+        "防災・減災対策について",
+        "カスタマーハラスメント対策について",
+        "頭蓋形状矯正ヘルメット購入費補助の取り組みについて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 15
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "宮下知朗",
+      "faction": "新未来21",
+      "topics": [
+        "「住むなら三島」住宅取得支援の更なる充実に向けて",
+        "子どもの発達特性への早期の気づきと切れ目のない支援体制の充実に向けて"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 16
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "野村諒子",
+      "faction": "新風会",
+      "topics": [
+        "消費税減税及び新たな給付制度による三島市への影響と取組み",
+        "近隣市町との災害に向けた協力体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 17
+    },
+    {
+      "session_id": "r8-november",
+      "member_name": "秋山恭亮",
+      "faction": "改革みしま",
+      "topics": [
+        "国・県の成長戦略を踏まえた本市の企業立地政策について",
+        "将来を見据えた学校の適正規模・適正配置について"
+      ],
+      "answer_summary": null,
+      "notice_only": true,
+      "source_url": "https://www.city.mishima.shizuoka.jp/site/gikai/39007.html",
+      "sort_order": 18
+    }
+  ],
+  "councilors": [
+    {
+      "seat_number": 1,
+      "name": "秋山恭亮",
+      "role": null,
+      "faction": "改革みしま",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 2,
+      "name": "沈久美",
+      "role": null,
+      "faction": "改革みしま",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 3,
+      "name": "村田耕一",
+      "role": "副議長",
+      "faction": "公明",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 4,
+      "name": "堀江和雄",
+      "role": null,
+      "faction": "公明",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 5,
+      "name": "鈴木文子",
+      "role": null,
+      "faction": "公明",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 8,
+      "name": "弓場重明",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 9,
+      "name": "服部正平",
+      "role": null,
+      "faction": "日本共産党議員団",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 10,
+      "name": "河野月江",
+      "role": null,
+      "faction": "日本共産党議員団",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 11,
+      "name": "甲斐幸博",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 12,
+      "name": "佐野淳祥",
+      "role": null,
+      "faction": null,
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 13,
+      "name": "藤江康儀",
+      "role": null,
+      "faction": "改革みしま",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 14,
+      "name": "古長谷稔",
+      "role": null,
+      "faction": "改革みしま",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 15,
+      "name": "髙田康子",
+      "role": null,
+      "faction": "新風会",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 16,
+      "name": "永田裕二",
+      "role": null,
+      "faction": "新風会",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 17,
+      "name": "土屋利絵",
+      "role": null,
+      "faction": "新風会",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 18,
+      "name": "横山雅人",
+      "role": null,
+      "faction": "新風会",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 19,
+      "name": "野村諒子",
+      "role": null,
+      "faction": "新風会",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 20,
+      "name": "川原章寛",
+      "role": null,
+      "faction": "新未来21",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 21,
+      "name": "宮下知朗",
+      "role": null,
+      "faction": "新未来21",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    },
+    {
+      "seat_number": 22,
+      "name": "岡田美喜子",
+      "role": "議長",
+      "faction": "新未来21",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/18226.pdf"
+    }
+  ]
 }

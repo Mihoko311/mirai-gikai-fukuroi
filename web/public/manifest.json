@@ -1,10 +1,10 @@
 {
-  "name": "みらい議会＠熱海市",
-  "short_name": "みらい議会＠熱海市",
+  "name": "みらい議会＠三島市",
+  "short_name": "みらい議会＠三島市",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#7a4a3a",
+  "theme_color": "#3a6e5a",
   "icons": [
     {
       "src": "/favicon.svg",
