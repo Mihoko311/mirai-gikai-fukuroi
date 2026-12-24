@@ -1,1941 +1,2394 @@
 {
   "sessions": [
     {
+      "id": "r8-may-extra",
+      "name": "令和8年5月臨時会",
+      "kind": "臨時会",
+      "starts_on": "2026-05-15",
+      "ends_on": "2026-05-15",
+      "status": "held",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
+      "sort_order": 1,
+      "summary": "5月15日に開催。議案5件・報告6件・番号なし2件の計13件で、採決した全件が賛成19・反対0でした（議長は採決不参加）。"
+    },
+    {
       "id": "r8-june",
       "name": "令和8年6月定例会",
       "kind": "定例会",
-      "starts_on": "2026-06-04",
-      "ends_on": "2026-06-15",
+      "starts_on": "2026-06-08",
+      "ends_on": "2026-07-08",
       "status": "held",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
-      "sort_order": 1,
-      "summary": "6月4日から6月15日まで開催。承認5件・議案9件・報告5件の計19件で、市議会だよりNo.130では全件「全会一致で可決等」とされています。一般質問は13人で、答弁要旨は市議会だよりNo.130に掲載済みですが目視転記待ちです。"
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "sort_order": 2,
+      "summary": "6月8日から7月8日までの31日間。議案30件・報告3件と末尾の選挙／議員派遣1件（公式PDF抽出では1行に結合し、2件かどうか目視確認待ち）の計34件として収録。採決した全件が賛成19・反対0でした。一般質問12人の答弁要旨は議会だよりNo.102に掲載済みですが目視転記待ちです。"
     },
     {
-      "id": "r8-sep",
+      "id": "r8-september",
       "name": "令和8年9月定例会",
       "kind": "定例会",
-      "starts_on": "2026-09-07",
-      "ends_on": "2026-10-08",
+      "starts_on": "2026-08-24",
+      "ends_on": "2026-09-30",
       "status": "held",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
-      "sort_order": 2,
-      "summary": "9月7日から10月8日まで開催。認定11件・議案11件・同意1件・議員提出議案1件・報告4件の計28件。決算認定2件・補正予算・郵便局指定・意見書の5件は賛否が分かれましたが、否決・不認定・不採択はありません。一般質問は12人で、答弁要旨は市議会だよりNo.131に掲載済みですが目視転記待ちです。"
-    },
-    {
-      "id": "r8-dec",
-      "name": "令和8年12月定例会",
-      "kind": "定例会",
-      "starts_on": "2026-11-26",
-      "ends_on": "2026-12-15",
-      "status": "held",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/gikai-shiryo/6492.html",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "sort_order": 3,
-      "summary": "11月26日から12月15日まで開催（公式表記は12月定例会）。議案19件・同意1件・議員提出議案3件・報告1件の計24件。審議結果は2026年12月24日時点で公式サイト未公表のため、各件「結果は公式サイトで未公表」としています。一般質問は13人で通告段階です。"
+      "summary": "8月24日から9月30日までの38日間。市長提出20件・報告6件・発議2件・議員派遣1件の計29件。決算認定5件（議第74・75・76・77・81号）は賛成18・反対1で認定、その他は反対0でした。一般質問13人の答弁要旨は議会だよりNo.103に掲載済みですが目視転記待ちです。"
     },
     {
-      "id": "r9-mar",
-      "name": "令和9年3月定例会",
+      "id": "r8-november",
+      "name": "令和8年11月定例会",
       "kind": "定例会",
-      "starts_on": null,
-      "ends_on": null,
-      "status": "scheduled",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/gikai_info",
+      "starts_on": "2026-11-16",
+      "ends_on": "2026-12-18",
+      "status": "held",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
       "sort_order": 4,
-      "summary": "開催予定です。日程は2026年12月24日時点で公式サイト未公表のため、議案・質問は掲載していません。"
+      "summary": "11月16日から12月18日までの33日間。提出議案18件・報告2件の計20件の議案件目一覧と代表質問3人・一般質問6人の通告は公式公表済みですが、議決結果は2026-12-24時点で公式サイト未公表のため結果は未公表と明記しています。答弁要旨も議会だより未掲載のため通告段階です。"
+    },
+    {
+      "id": "r9-february",
+      "name": "令和9年2月定例会",
+      "kind": "定例会",
+      "starts_on": "2027-02-15",
+      "ends_on": "2027-03-23",
+      "status": "scheduled",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/2/teireikairinjikainittei.html",
+      "sort_order": 5,
+      "summary": "2027年2月15日から3月23日まで開催予定です。議案・質問は未公表です。"
     }
   ],
   "bills": [
     {
-      "id": "gotemba-r8-june-01",
-      "session_id": "r8-june",
-      "number_label": "承認第2号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（令和7年度御殿場市一般会計補正予算（第9号）について）",
-      "result": "全会一致で承認",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
+      "id": "fukuroi-r8-may-extra-01",
+      "session_id": "r8-may-extra",
+      "number_label": "議第35号",
+      "kind": "議案",
+      "title": "袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "gotemba-r8-june-02",
-      "session_id": "r8-june",
-      "number_label": "承認第3号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（御殿場市税賦課徴収条例の一部を改正する条例制定について）",
-      "result": "全会一致で承認",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
+      "id": "fukuroi-r8-may-extra-02",
+      "session_id": "r8-may-extra",
+      "number_label": "議第36号",
+      "kind": "議案",
+      "title": "袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "gotemba-r8-june-03",
-      "session_id": "r8-june",
-      "number_label": "承認第4号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（御殿場市都市計画税条例の一部を改正する条例制定について）",
-      "result": "全会一致で承認",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
+      "id": "fukuroi-r8-may-extra-03",
+      "session_id": "r8-may-extra",
+      "number_label": "議第37号",
+      "kind": "議案",
+      "title": "袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "gotemba-r8-june-04",
-      "session_id": "r8-june",
-      "number_label": "承認第5号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（御殿場市国民健康保険税条例の一部を改正する条例制定について）",
-      "result": "全会一致で承認",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
+      "id": "fukuroi-r8-may-extra-04",
+      "session_id": "r8-may-extra",
+      "number_label": "議第38号",
+      "kind": "議案",
+      "title": "袋井市教育委員会教育長の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "gotemba-r8-june-05",
-      "session_id": "r8-june",
-      "number_label": "承認第6号",
-      "kind": "承認",
-      "title": "専決処分の承認を求めることについて（令和8年度御殿場市一般会計補正予算（第1号）について）",
-      "result": "全会一致で承認",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
+      "id": "fukuroi-r8-may-extra-05",
+      "session_id": "r8-may-extra",
+      "number_label": "議第39号",
+      "kind": "議案",
+      "title": "袋井市教育委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "gotemba-r8-june-06",
-      "session_id": "r8-june",
-      "number_label": "議案第27号",
-      "kind": "議案",
-      "title": "令和8年度御殿場市一般会計補正予算（第2号）について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
+      "id": "fukuroi-r8-may-extra-06",
+      "session_id": "r8-may-extra",
+      "number_label": "報第3号",
+      "kind": "報告",
+      "title": "専決処分の承認を求めることについて（袋井市税条例の一部改正について）",
+      "result": "承認（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "gotemba-r8-june-07",
-      "session_id": "r8-june",
-      "number_label": "議案第28号",
-      "kind": "議案",
-      "title": "御殿場市新たな観光振興財源検討委員会設置条例制定について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
+      "id": "fukuroi-r8-may-extra-07",
+      "session_id": "r8-may-extra",
+      "number_label": "報第4号",
+      "kind": "報告",
+      "title": "専決処分の承認を求めることについて（袋井市都市計画税条例の一部改正について）",
+      "result": "承認（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "gotemba-r8-june-08",
-      "session_id": "r8-june",
-      "number_label": "議案第29号",
-      "kind": "議案",
-      "title": "御殿場小山広域都市計画富士見原地区計画の区域内における建築物等の制限に関する条例制定について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
+      "id": "fukuroi-r8-may-extra-08",
+      "session_id": "r8-may-extra",
+      "number_label": "報第5号",
+      "kind": "報告",
+      "title": "専決処分の承認を求めることについて（袋井市国民健康保険税条例の一部改正について）",
+      "result": "承認（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "gotemba-r8-june-09",
-      "session_id": "r8-june",
-      "number_label": "議案第30号",
-      "kind": "議案",
-      "title": "御殿場市富士見原住宅団地汚水処理施設分担金徴収条例制定について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
+      "id": "fukuroi-r8-may-extra-09",
+      "session_id": "r8-may-extra",
+      "number_label": "報第6号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "gotemba-r8-june-10",
-      "session_id": "r8-june",
-      "number_label": "議案第31号",
-      "kind": "議案",
-      "title": "御殿場市消防団員等公務災害補償条例の一部を改正する条例制定について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
+      "id": "fukuroi-r8-may-extra-10",
+      "session_id": "r8-may-extra",
+      "number_label": "報第7号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "gotemba-r8-june-11",
-      "session_id": "r8-june",
-      "number_label": "議案第32号",
-      "kind": "議案",
-      "title": "字の区域の変更について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
+      "id": "fukuroi-r8-may-extra-11",
+      "session_id": "r8-may-extra",
+      "number_label": "報第8号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "gotemba-r8-june-12",
-      "session_id": "r8-june",
-      "number_label": "議案第33号",
-      "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
+      "id": "fukuroi-r8-may-extra-12",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議員派遣について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "gotemba-r8-june-13",
-      "session_id": "r8-june",
-      "number_label": "議案第34号",
-      "kind": "議案",
-      "title": "御殿場市印鑑条例の一部を改正する条例制定について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
+      "id": "fukuroi-r8-may-extra-13",
+      "session_id": "r8-may-extra",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "閉会中継続調査の申出書（民生文教委員会、建設経済委員会）",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "gotemba-r8-june-14",
+      "id": "fukuroi-r8-june-01",
       "session_id": "r8-june",
-      "number_label": "議案第35号",
+      "number_label": "議第40号",
       "kind": "議案",
-      "title": "御殿場市消防団小型動力ポンプ付積載車の取得について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
-      "source_is_pdf": true,
-      "sort_order": 14
-    },
-    {
-      "id": "gotemba-r8-june-15",
-      "session_id": "r8-june",
-      "number_label": "報告第3号",
-      "kind": "報告",
-      "title": "繰越明許費繰越計算書について（令和7年度御殿場市一般会計予算）",
-      "result": "報告",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
-      "source_is_pdf": true,
-      "sort_order": 15
-    },
-    {
-      "id": "gotemba-r8-june-16",
-      "session_id": "r8-june",
-      "number_label": "報告第4号",
-      "kind": "報告",
-      "title": "事故繰越し繰越計算書について（令和7年度御殿場市一般会計予算）",
-      "result": "報告",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
-      "source_is_pdf": true,
-      "sort_order": 16
-    },
-    {
-      "id": "gotemba-r8-june-17",
-      "session_id": "r8-june",
-      "number_label": "報告第5号",
-      "kind": "報告",
-      "title": "予算繰越し繰越計算書について（令和7年度御殿場市公共下水道事業会計予算）",
-      "result": "報告",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
-      "source_is_pdf": true,
-      "sort_order": 17
-    },
-    {
-      "id": "gotemba-r8-june-18",
-      "session_id": "r8-june",
-      "number_label": "報告第6号",
-      "kind": "報告",
-      "title": "御殿場市土地開発公社の経営状況について",
-      "result": "報告",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
-      "source_is_pdf": true,
-      "sort_order": 18
-    },
-    {
-      "id": "gotemba-r8-june-19",
-      "session_id": "r8-june",
-      "number_label": "報告第7号",
-      "kind": "報告",
-      "title": "専決処分の報告について（和解について）",
-      "result": "報告",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf",
-      "source_is_pdf": true,
-      "sort_order": 19
-    },
-    {
-      "id": "gotemba-r8-sep-01",
-      "session_id": "r8-sep",
-      "number_label": "認定第1号",
-      "kind": "認定",
-      "title": "令和7年度御殿場市一般会計歳入歳出決算認定について",
-      "result": "認定（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "title": "令和８年度袋井市一般会計補正予算（第１号）について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "gotemba-r8-sep-02",
-      "session_id": "r8-sep",
-      "number_label": "認定第2号",
-      "kind": "認定",
-      "title": "令和7年度御殿場市国民健康保険特別会計歳入歳出決算認定について",
-      "result": "全会一致で認定",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-02",
+      "session_id": "r8-june",
+      "number_label": "議第41号",
+      "kind": "議案",
+      "title": "袋井市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "gotemba-r8-sep-03",
-      "session_id": "r8-sep",
-      "number_label": "認定第3号",
-      "kind": "認定",
-      "title": "令和7年度御殿場市救急医療センター特別会計歳入歳出決算認定について",
-      "result": "全会一致で認定",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-03",
+      "session_id": "r8-june",
+      "number_label": "議第42号",
+      "kind": "議案",
+      "title": "袋井市公告式条例の一部改正について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "gotemba-r8-sep-04",
-      "session_id": "r8-sep",
-      "number_label": "認定第4号",
-      "kind": "認定",
-      "title": "令和7年度御殿場市介護保険特別会計歳入歳出決算認定について",
-      "result": "全会一致で認定",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-04",
+      "session_id": "r8-june",
+      "number_label": "議第43号",
+      "kind": "議案",
+      "title": "袋井市行政手続条例の一部改正について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "gotemba-r8-sep-05",
-      "session_id": "r8-sep",
-      "number_label": "認定第5号",
-      "kind": "認定",
-      "title": "令和7年度御殿場市後期高齢者医療特別会計歳入歳出決算認定について",
-      "result": "全会一致で認定",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-05",
+      "session_id": "r8-june",
+      "number_label": "議第44号",
+      "kind": "議案",
+      "title": "袋井市消防団員等公務災害補償条例の一部改正について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "gotemba-r8-sep-06",
-      "session_id": "r8-sep",
-      "number_label": "認定第6号",
-      "kind": "認定",
-      "title": "令和7年度御殿場市上水道事業会計剰余金の処分及び決算認定について",
-      "result": "全会一致で認定",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-06",
+      "session_id": "r8-june",
+      "number_label": "議第45号",
+      "kind": "議案",
+      "title": "袋井市病院事業の設置等に関する条例の一部改正について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "gotemba-r8-sep-07",
-      "session_id": "r8-sep",
-      "number_label": "認定第7号",
-      "kind": "認定",
-      "title": "令和7年度御殿場市工業用水道事業会計剰余金の処分及び決算認定について",
-      "result": "全会一致で認定",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-07",
+      "session_id": "r8-june",
+      "number_label": "議第46号",
+      "kind": "議案",
+      "title": "袋井市水道事業及び公共下水道事業の設置等に関する条例の一部改正について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "gotemba-r8-sep-08",
-      "session_id": "r8-sep",
-      "number_label": "認定第8号",
-      "kind": "認定",
-      "title": "令和7年度御殿場市簡易水道事業会計決算認定について",
-      "result": "全会一致で認定",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-08",
+      "session_id": "r8-june",
+      "number_label": "議第47号",
+      "kind": "議案",
+      "title": "袋井市水道事業給水条例の一部改正について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "gotemba-r8-sep-09",
-      "session_id": "r8-sep",
-      "number_label": "認定第9号",
-      "kind": "認定",
-      "title": "令和7年度御殿場市公共下水道事業会計決算認定について",
-      "result": "認定（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-09",
+      "session_id": "r8-june",
+      "number_label": "議第48号",
+      "kind": "議案",
+      "title": "袋井市監査委員に関する条例の一部改正について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "gotemba-r8-sep-10",
-      "session_id": "r8-sep",
-      "number_label": "認定第10号",
-      "kind": "認定",
-      "title": "令和7年度御殿場市農業集落排水事業会計剰余金の処分及び決算認定について",
-      "result": "全会一致で認定",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-10",
+      "session_id": "r8-june",
+      "number_label": "議第49号",
+      "kind": "議案",
+      "title": "袋井市消防団消防ポンプ自動車売買契約の締結について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "gotemba-r8-sep-11",
-      "session_id": "r8-sep",
-      "number_label": "認定第11号",
-      "kind": "認定",
-      "title": "令和7年度御殿場市公設浄化槽事業会計決算認定について",
-      "result": "全会一致で認定",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-11",
+      "session_id": "r8-june",
+      "number_label": "議第50号",
+      "kind": "議案",
+      "title": "工事請負契約の締結について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "gotemba-r8-sep-12",
-      "session_id": "r8-sep",
-      "number_label": "議案第36号",
+      "id": "fukuroi-r8-june-12",
+      "session_id": "r8-june",
+      "number_label": "議第51号",
       "kind": "議案",
-      "title": "令和8年度御殿場市一般会計補正予算（第3号）について",
-      "result": "可決（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "title": "建設工事委託に関する協定の締結について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "gotemba-r8-sep-13",
-      "session_id": "r8-sep",
-      "number_label": "議案第37号",
+      "id": "fukuroi-r8-june-13",
+      "session_id": "r8-june",
+      "number_label": "議第52号",
       "kind": "議案",
-      "title": "令和8年度御殿場市国民健康保険特別会計補正予算（第1号）について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "title": "市道の路線認定について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "gotemba-r8-sep-14",
-      "session_id": "r8-sep",
-      "number_label": "議案第38号",
+      "id": "fukuroi-r8-june-14",
+      "session_id": "r8-june",
+      "number_label": "議第53号",
       "kind": "議案",
-      "title": "令和8年度御殿場市上水道事業会計補正予算（第1号）について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "title": "市道の路線廃止について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "gotemba-r8-sep-15",
-      "session_id": "r8-sep",
-      "number_label": "議案第39号",
+      "id": "fukuroi-r8-june-15",
+      "session_id": "r8-june",
+      "number_label": "議第54号",
       "kind": "議案",
-      "title": "御殿場市火入れに関する条例の一部を改正する条例制定について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "gotemba-r8-sep-16",
-      "session_id": "r8-sep",
-      "number_label": "議案第40号",
+      "id": "fukuroi-r8-june-16",
+      "session_id": "r8-june",
+      "number_label": "議第55号",
       "kind": "議案",
-      "title": "玉穂地区屋内プール機械設備改修工事請負契約の締結について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "gotemba-r8-sep-17",
-      "session_id": "r8-sep",
-      "number_label": "議案第41号",
+      "id": "fukuroi-r8-june-17",
+      "session_id": "r8-june",
+      "number_label": "議第56号",
       "kind": "議案",
-      "title": "防災行政無線施設（戸別受信機）の取得について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "gotemba-r8-sep-18",
-      "session_id": "r8-sep",
-      "number_label": "議案第42号",
+      "id": "fukuroi-r8-june-18",
+      "session_id": "r8-june",
+      "number_label": "議第57号",
       "kind": "議案",
-      "title": "御殿場市の特定の事務を取り扱う郵便局の指定について",
-      "result": "可決（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "gotemba-r8-sep-19",
-      "session_id": "r8-sep",
-      "number_label": "議案第43号",
+      "id": "fukuroi-r8-june-19",
+      "session_id": "r8-june",
+      "number_label": "議第58号",
       "kind": "議案",
-      "title": "市道路線の廃止について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "gotemba-r8-sep-20",
-      "session_id": "r8-sep",
-      "number_label": "議案第44号",
+      "id": "fukuroi-r8-june-20",
+      "session_id": "r8-june",
+      "number_label": "議第59号",
       "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "gotemba-r8-sep-21",
-      "session_id": "r8-sep",
-      "number_label": "議案第45号",
+      "id": "fukuroi-r8-june-21",
+      "session_id": "r8-june",
+      "number_label": "議第60号",
       "kind": "議案",
-      "title": "玉穂地区屋内プール電気設備改修工事請負契約の締結について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "gotemba-r8-sep-22",
-      "session_id": "r8-sep",
-      "number_label": "議案第46号",
+      "id": "fukuroi-r8-june-22",
+      "session_id": "r8-june",
+      "number_label": "議第61号",
       "kind": "議案",
-      "title": "（仮称）富士山の恵み産業パーク整備事業地内の用地取得について",
-      "result": "全会一致で可決",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "gotemba-r8-sep-23",
-      "session_id": "r8-sep",
-      "number_label": "同意第5号",
-      "kind": "同意",
-      "title": "御殿場市教育委員会委員の任命について",
-      "result": "全会一致で同意",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-23",
+      "session_id": "r8-june",
+      "number_label": "議第62号",
+      "kind": "議案",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "gotemba-r8-sep-24",
-      "session_id": "r8-sep",
-      "number_label": "議員提出議案第3号",
-      "kind": "議員提出議案",
-      "title": "労働時間法制に関する意見書の提出について",
-      "result": "可決（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-24",
+      "session_id": "r8-june",
+      "number_label": "議第63号",
+      "kind": "議案",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 24
     },
     {
-      "id": "gotemba-r8-sep-25",
-      "session_id": "r8-sep",
-      "number_label": "報告第8号",
-      "kind": "報告",
-      "title": "令和7年度御殿場市一般会計等健全化判断比率及び公営企業会計資金不足比率について",
-      "result": "報告",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-25",
+      "session_id": "r8-june",
+      "number_label": "議第64号",
+      "kind": "議案",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 25
     },
     {
-      "id": "gotemba-r8-sep-26",
-      "session_id": "r8-sep",
-      "number_label": "報告第9号",
-      "kind": "報告",
-      "title": "御殿場総合サービス株式会社の経営状況について",
-      "result": "報告",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-26",
+      "session_id": "r8-june",
+      "number_label": "議第65号",
+      "kind": "議案",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 26
     },
     {
-      "id": "gotemba-r8-sep-27",
-      "session_id": "r8-sep",
-      "number_label": "報告第10号",
-      "kind": "報告",
-      "title": "債権放棄の報告について",
-      "result": "報告",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-27",
+      "session_id": "r8-june",
+      "number_label": "議第66号",
+      "kind": "議案",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 27
     },
     {
-      "id": "gotemba-r8-sep-28",
-      "session_id": "r8-sep",
-      "number_label": "報告第11号",
-      "kind": "報告",
-      "title": "専決処分の報告について（御殿場市営住宅に係る建物明渡等の請求に関する訴えの提起について）",
-      "result": "報告",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf",
+      "id": "fukuroi-r8-june-28",
+      "session_id": "r8-june",
+      "number_label": "議第67号",
+      "kind": "議案",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 28
     },
     {
-      "id": "gotemba-r8-dec-01",
-      "session_id": "r8-dec",
-      "number_label": "議案第47号",
+      "id": "fukuroi-r8-june-29",
+      "session_id": "r8-june",
+      "number_label": "議第68号",
       "kind": "議案",
-      "title": "令和8年度御殿場市一般会計補正予算（第4号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "fukuroi-r8-june-30",
+      "session_id": "r8-june",
+      "number_label": "議第69号",
+      "kind": "議案",
+      "title": "袋井市農業委員会委員の任命につき同意を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "source_is_pdf": true,
+      "sort_order": 30
+    },
+    {
+      "id": "fukuroi-r8-june-31",
+      "session_id": "r8-june",
+      "number_label": "報第9号",
+      "kind": "報告",
+      "title": "令和７年度袋井市一般会計繰越明許費繰越計算書について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "source_is_pdf": true,
+      "sort_order": 31
+    },
+    {
+      "id": "fukuroi-r8-june-32",
+      "session_id": "r8-june",
+      "number_label": "報第10号",
+      "kind": "報告",
+      "title": "令和７年度袋井市水道事業会計予算繰越計算書について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "source_is_pdf": true,
+      "sort_order": 32
+    },
+    {
+      "id": "fukuroi-r8-june-33",
+      "session_id": "r8-june",
+      "number_label": "報第11号",
+      "kind": "報告",
+      "title": "令和７年度袋井市下水道事業会計予算繰越計算書について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "source_is_pdf": true,
+      "sort_order": 33
+    },
+    {
+      "id": "fukuroi-r8-june-34",
+      "session_id": "r8-june",
+      "number_label": "選挙",
+      "kind": "選挙",
+      "title": "静岡県後期高齢者広域医療連合議会議員選挙／議員派遣について（公式PDF抽出では1行に結合し、選挙と議員派遣の2件かどうか目視確認待ち）",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "source_is_pdf": true,
+      "sort_order": 34
+    },
+    {
+      "id": "fukuroi-r8-september-01",
+      "session_id": "r8-september",
+      "number_label": "議第70号",
+      "kind": "議案",
+      "title": "令和８年度袋井市一般会計補正予算（第２号）について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
     {
-      "id": "gotemba-r8-dec-02",
-      "session_id": "r8-dec",
-      "number_label": "議案第48号",
+      "id": "fukuroi-r8-september-02",
+      "session_id": "r8-september",
+      "number_label": "議第71号",
       "kind": "議案",
-      "title": "令和8年度御殿場市国民健康保険特別会計補正予算（第2号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "title": "令和８年度袋井市国民健康保険特別会計補正予算（第１号）について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
     {
-      "id": "gotemba-r8-dec-03",
-      "session_id": "r8-dec",
-      "number_label": "議案第49号",
+      "id": "fukuroi-r8-september-03",
+      "session_id": "r8-september",
+      "number_label": "議第72号",
       "kind": "議案",
-      "title": "令和8年度御殿場市救急医療センター特別会計補正予算（第1号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "title": "令和８年度袋井市介護保険特別会計補正予算（第１号）について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
     {
-      "id": "gotemba-r8-dec-04",
-      "session_id": "r8-dec",
-      "number_label": "議案第50号",
+      "id": "fukuroi-r8-september-04",
+      "session_id": "r8-september",
+      "number_label": "議第73号",
       "kind": "議案",
-      "title": "令和8年度御殿場市介護保険特別会計補正予算（第1号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "title": "令和８年度袋井市水道事業会計補正予算（第１号）について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
     {
-      "id": "gotemba-r8-dec-05",
-      "session_id": "r8-dec",
-      "number_label": "議案第51号",
+      "id": "fukuroi-r8-september-05",
+      "session_id": "r8-september",
+      "number_label": "議第74号",
       "kind": "議案",
-      "title": "御殿場市部等設置条例の一部を改正する条例制定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "title": "令和７年度袋井市一般会計歳入歳出決算認定について",
+      "result": "認定（賛成18・反対1）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
     {
-      "id": "gotemba-r8-dec-06",
-      "session_id": "r8-dec",
-      "number_label": "議案第52号",
+      "id": "fukuroi-r8-september-06",
+      "session_id": "r8-september",
+      "number_label": "議第75号",
       "kind": "議案",
-      "title": "御殿場市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "title": "令和７年度袋井市国民健康保険特別会計歳入歳出決算認定について",
+      "result": "認定（賛成18・反対1）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
     {
-      "id": "gotemba-r8-dec-07",
-      "session_id": "r8-dec",
-      "number_label": "議案第53号",
+      "id": "fukuroi-r8-september-07",
+      "session_id": "r8-september",
+      "number_label": "議第76号",
       "kind": "議案",
-      "title": "御殿場市国民健康保険税条例の一部を改正する条例制定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "title": "令和７年度袋井市後期高齢者医療特別会計歳入歳出決算認定について",
+      "result": "認定（賛成18・反対1）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
     {
-      "id": "gotemba-r8-dec-08",
-      "session_id": "r8-dec",
-      "number_label": "議案第54号",
+      "id": "fukuroi-r8-september-08",
+      "session_id": "r8-september",
+      "number_label": "議第77号",
       "kind": "議案",
-      "title": "御殿場市民会館大ホール音響・照明設備等改修工事請負契約の締結について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "title": "令和７年度袋井市介護保険特別会計歳入歳出決算認定について",
+      "result": "認定（賛成18・反対1）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
     {
-      "id": "gotemba-r8-dec-09",
-      "session_id": "r8-dec",
-      "number_label": "議案第55号",
+      "id": "fukuroi-r8-september-09",
+      "session_id": "r8-september",
+      "number_label": "議第78号",
       "kind": "議案",
-      "title": "御殿場市森林公園の指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "title": "令和７年度袋井市駐車場事業特別会計歳入歳出決算認定について",
+      "result": "認定（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
     {
-      "id": "gotemba-r8-dec-10",
-      "session_id": "r8-dec",
-      "number_label": "議案第56号",
+      "id": "fukuroi-r8-september-10",
+      "session_id": "r8-september",
+      "number_label": "議第79号",
       "kind": "議案",
-      "title": "御殿場市民会館の指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "title": "令和７年度袋井市墓地事業特別会計歳入歳出決算認定について",
+      "result": "認定（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
     {
-      "id": "gotemba-r8-dec-11",
-      "session_id": "r8-dec",
-      "number_label": "議案第57号",
+      "id": "fukuroi-r8-september-11",
+      "session_id": "r8-september",
+      "number_label": "議第80号",
       "kind": "議案",
-      "title": "御殿場市東山青少年広場の指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "title": "令和７年度袋井市水道事業剰余金処分計算書について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
     {
-      "id": "gotemba-r8-dec-12",
-      "session_id": "r8-dec",
-      "number_label": "議案第58号",
+      "id": "fukuroi-r8-september-12",
+      "session_id": "r8-september",
+      "number_label": "議第81号",
       "kind": "議案",
-      "title": "静岡地方税滞納整理機構規約の変更について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "title": "令和７年度袋井市水道事業会計決算認定について",
+      "result": "認定（賛成18・反対1）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
     {
-      "id": "gotemba-r8-dec-13",
-      "session_id": "r8-dec",
-      "number_label": "議案第59号",
+      "id": "fukuroi-r8-september-13",
+      "session_id": "r8-september",
+      "number_label": "議第82号",
       "kind": "議案",
-      "title": "市道路線の認定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "title": "令和７年度袋井市下水道事業会計決算認定について",
+      "result": "認定（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
     {
-      "id": "gotemba-r8-dec-14",
-      "session_id": "r8-dec",
-      "number_label": "同意第6号",
-      "kind": "同意",
-      "title": "御殿場市固定資産評価審査委員会委員の選任について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf",
+      "id": "fukuroi-r8-september-14",
+      "session_id": "r8-september",
+      "number_label": "議第83号",
+      "kind": "議案",
+      "title": "令和７年度袋井市病院事業会計決算認定について",
+      "result": "認定（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
     {
-      "id": "gotemba-r8-dec-15",
-      "session_id": "r8-dec",
-      "number_label": "議案第60号",
+      "id": "fukuroi-r8-september-15",
+      "session_id": "r8-september",
+      "number_label": "議第84号",
       "kind": "議案",
-      "title": "御殿場市職員の給与に関する条例の一部を改正する条例制定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-7-giansho2.pdf",
+      "title": "袋井市消防団員の定員、任免、報酬、費用弁償及び服務等に関する条例の一部改正について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
     {
-      "id": "gotemba-r8-dec-16",
-      "session_id": "r8-dec",
-      "number_label": "議案第61号",
+      "id": "fukuroi-r8-september-16",
+      "session_id": "r8-september",
+      "number_label": "議第85号",
       "kind": "議案",
-      "title": "御殿場市会計年度任用職員の給与等に関する条例の一部を改正する条例制定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-7-giansho2.pdf",
+      "title": "袋井市印鑑条例の一部改正について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
     {
-      "id": "gotemba-r8-dec-17",
-      "session_id": "r8-dec",
-      "number_label": "議案第62号",
+      "id": "fukuroi-r8-september-17",
+      "session_id": "r8-september",
+      "number_label": "議第86号",
       "kind": "議案",
-      "title": "御殿場市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-7-giansho2.pdf",
+      "title": "袋井市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
     {
-      "id": "gotemba-r8-dec-18",
-      "session_id": "r8-dec",
-      "number_label": "議案第63号",
+      "id": "fukuroi-r8-september-18",
+      "session_id": "r8-september",
+      "number_label": "議第87号",
       "kind": "議案",
-      "title": "御殿場市特別職の職員で常勤のものの給料等に関する条例の一部を改正する条例制定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-7-giansho2.pdf",
+      "title": "袋井市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
     {
-      "id": "gotemba-r8-dec-19",
-      "session_id": "r8-dec",
-      "number_label": "議案第64号",
+      "id": "fukuroi-r8-september-19",
+      "session_id": "r8-september",
+      "number_label": "議第88号",
       "kind": "議案",
-      "title": "御殿場市議会の議員に対する議員報酬及び期末手当の支給並びに費用弁償条例の一部を改正する条例制定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-7-giansho2.pdf",
+      "title": "市道の路線認定について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
     {
-      "id": "gotemba-r8-dec-20",
-      "session_id": "r8-dec",
-      "number_label": "議案第65号",
+      "id": "fukuroi-r8-september-20",
+      "session_id": "r8-september",
+      "number_label": "議第89号",
       "kind": "議案",
-      "title": "（仮称）二子パーク整備工事請負契約の締結について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-7-giansho2.pdf",
+      "title": "市道の路線廃止について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 20
     },
     {
-      "id": "gotemba-r8-dec-21",
-      "session_id": "r8-dec",
-      "number_label": "議員提出議案第4号",
-      "kind": "議員提出議案",
-      "title": "将来を見据えた医療提供体制の構築に向けた意見書の提出について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-6-giansho-158k.pdf",
+      "id": "fukuroi-r8-september-21",
+      "session_id": "r8-september",
+      "number_label": "報第12号",
+      "kind": "報告",
+      "title": "令和７年度決算における健全化判断比率等について",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 21
     },
     {
-      "id": "gotemba-r8-dec-22",
-      "session_id": "r8-dec",
-      "number_label": "議員提出議案第5号",
-      "kind": "議員提出議案",
-      "title": "御殿場市議会個人情報保護条例の一部を改正する条例制定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-10-giingiansho2-69k.pdf",
+      "id": "fukuroi-r8-september-22",
+      "session_id": "r8-september",
+      "number_label": "報第13号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 22
     },
     {
-      "id": "gotemba-r8-dec-23",
-      "session_id": "r8-dec",
-      "number_label": "議員提出議案第6号",
-      "kind": "議員提出議案",
-      "title": "御殿場市議会会議規則の一部を改正する規則制定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-10-giingiansho2-69k.pdf",
+      "id": "fukuroi-r8-september-23",
+      "session_id": "r8-september",
+      "number_label": "報第14号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 23
     },
     {
-      "id": "gotemba-r8-dec-24",
-      "session_id": "r8-dec",
-      "number_label": "報告第12号",
+      "id": "fukuroi-r8-september-24",
+      "session_id": "r8-september",
+      "number_label": "報第15号",
       "kind": "報告",
-      "title": "専決処分の報告について（損害賠償の額の決定について）",
-      "result": "報告",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-2-houkoku-70k.pdf",
+      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "source_is_pdf": true,
       "sort_order": 24
+    },
+    {
+      "id": "fukuroi-r8-september-25",
+      "session_id": "r8-september",
+      "number_label": "報第16号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "fukuroi-r8-september-26",
+      "session_id": "r8-september",
+      "number_label": "報第17号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
+    },
+    {
+      "id": "fukuroi-r8-september-27",
+      "session_id": "r8-september",
+      "number_label": "発議第3号",
+      "kind": "発議",
+      "title": "多文化共生社会実現のための予算措置と法整備を求める意見書の提出について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 27
+    },
+    {
+      "id": "fukuroi-r8-september-28",
+      "session_id": "r8-september",
+      "number_label": "発議第4号",
+      "kind": "発議",
+      "title": "自動車運転中の「ながらスマホ」根絶に向けた実効的対策強化を求める意見書の提出について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 28
+    },
+    {
+      "id": "fukuroi-r8-september-29",
+      "session_id": "r8-september",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議員派遣について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
+      "source_is_pdf": true,
+      "sort_order": 29
+    },
+    {
+      "id": "fukuroi-r8-november-01",
+      "session_id": "r8-november",
+      "number_label": "議第90号",
+      "kind": "議案",
+      "title": "令和８年度袋井市一般会計補正予算（第３号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 1
+    },
+    {
+      "id": "fukuroi-r8-november-02",
+      "session_id": "r8-november",
+      "number_label": "議第91号",
+      "kind": "議案",
+      "title": "令和８年度袋井市国民健康保険特別会計補正予算（第２号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 2
+    },
+    {
+      "id": "fukuroi-r8-november-03",
+      "session_id": "r8-november",
+      "number_label": "議第92号",
+      "kind": "議案",
+      "title": "令和８年度袋井市介護保険特別会計補正予算（第２号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 3
+    },
+    {
+      "id": "fukuroi-r8-november-04",
+      "session_id": "r8-november",
+      "number_label": "議第93号",
+      "kind": "議案",
+      "title": "令和８年度袋井市水道事業会計補正予算（第２号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 4
+    },
+    {
+      "id": "fukuroi-r8-november-05",
+      "session_id": "r8-november",
+      "number_label": "議第94号",
+      "kind": "議案",
+      "title": "令和８年度袋井市下水道事業会計補正予算（第１号）について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 5
+    },
+    {
+      "id": "fukuroi-r8-november-06",
+      "session_id": "r8-november",
+      "number_label": "議第95号",
+      "kind": "議案",
+      "title": "袋井市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 6
+    },
+    {
+      "id": "fukuroi-r8-november-07",
+      "session_id": "r8-november",
+      "number_label": "議第96号",
+      "kind": "議案",
+      "title": "袋井市特別職の職員で常勤のものの給料等に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 7
+    },
+    {
+      "id": "fukuroi-r8-november-08",
+      "session_id": "r8-november",
+      "number_label": "議第97号",
+      "kind": "議案",
+      "title": "袋井市職員の給与に関する条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 8
+    },
+    {
+      "id": "fukuroi-r8-november-09",
+      "session_id": "r8-november",
+      "number_label": "議第98号",
+      "kind": "議案",
+      "title": "袋井市認可地縁団体印鑑条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 9
+    },
+    {
+      "id": "fukuroi-r8-november-10",
+      "session_id": "r8-november",
+      "number_label": "議第99号",
+      "kind": "議案",
+      "title": "袋井市税条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 10
+    },
+    {
+      "id": "fukuroi-r8-november-11",
+      "session_id": "r8-november",
+      "number_label": "議第100号",
+      "kind": "議案",
+      "title": "袋井市都市計画税条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 11
+    },
+    {
+      "id": "fukuroi-r8-november-12",
+      "session_id": "r8-november",
+      "number_label": "議第101号",
+      "kind": "議案",
+      "title": "袋井市運動施設条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 12
+    },
+    {
+      "id": "fukuroi-r8-november-13",
+      "session_id": "r8-november",
+      "number_label": "議第102号",
+      "kind": "議案",
+      "title": "袋井市水道事業給水条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 13
+    },
+    {
+      "id": "fukuroi-r8-november-14",
+      "session_id": "r8-november",
+      "number_label": "議第103号",
+      "kind": "議案",
+      "title": "袋井市立学校設置条例の一部改正について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 14
+    },
+    {
+      "id": "fukuroi-r8-november-15",
+      "session_id": "r8-november",
+      "number_label": "議第104号",
+      "kind": "議案",
+      "title": "財産の譲与について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 15
+    },
+    {
+      "id": "fukuroi-r8-november-16",
+      "session_id": "r8-november",
+      "number_label": "議第105号",
+      "kind": "議案",
+      "title": "緊急防災工事計画の変更について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 16
+    },
+    {
+      "id": "fukuroi-r8-november-17",
+      "session_id": "r8-november",
+      "number_label": "議第106号",
+      "kind": "議案",
+      "title": "袋井市改良住宅及び再開発住宅の指定管理者の指定について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 17
+    },
+    {
+      "id": "fukuroi-r8-november-18",
+      "session_id": "r8-november",
+      "number_label": "議第107号",
+      "kind": "議案",
+      "title": "静岡地方税滞納整理機構規約の変更について",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 18
+    },
+    {
+      "id": "fukuroi-r8-november-19",
+      "session_id": "r8-november",
+      "number_label": "報第18号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 19
+    },
+    {
+      "id": "fukuroi-r8-november-20",
+      "session_id": "r8-november",
+      "number_label": "報第19号",
+      "kind": "報告",
+      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
+      "result": "結果は公式サイトで未公表",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_is_pdf": true,
+      "sort_order": 20
     }
   ],
   "bill_contents": [
     {
-      "bill_id": "gotemba-r8-june-01",
+      "bill_id": "fukuroi-r8-may-extra-01",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（令和7年度御殿場市一般会計補正予算（第9号）について）」は、令和8年6月定例会の公式資料に承認第2号として掲載されています。結果は「全会一致で承認」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（令和7年度御殿場市一般会計補正予算（第9号）について）」は、令和8年6月定例会の公式資料に承認第2号として掲載されています。結果は「全会一致で承認」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第35号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第35号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-02",
+      "bill_id": "fukuroi-r8-may-extra-02",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（御殿場市税賦課徴収条例の一部を改正する条例制定について）」は、令和8年6月定例会の公式資料に承認第3号として掲載されています。結果は「全会一致で承認」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（御殿場市税賦課徴収条例の一部を改正する条例制定について）」は、令和8年6月定例会の公式資料に承認第3号として掲載されています。結果は「全会一致で承認」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第36号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第36号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-03",
+      "bill_id": "fukuroi-r8-may-extra-03",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（御殿場市都市計画税条例の一部を改正する条例制定について）」は、令和8年6月定例会の公式資料に承認第4号として掲載されています。結果は「全会一致で承認」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（御殿場市都市計画税条例の一部を改正する条例制定について）」は、令和8年6月定例会の公式資料に承認第4号として掲載されています。結果は「全会一致で承認」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第37号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市固定資産評価審査委員会委員の選任につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第37号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-04",
+      "bill_id": "fukuroi-r8-may-extra-04",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（御殿場市国民健康保険税条例の一部を改正する条例制定について）」は、令和8年6月定例会の公式資料に承認第5号として掲載されています。結果は「全会一致で承認」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（御殿場市国民健康保険税条例の一部を改正する条例制定について）」は、令和8年6月定例会の公式資料に承認第5号として掲載されています。結果は「全会一致で承認」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「袋井市教育委員会教育長の任命につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第38号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市教育委員会教育長の任命につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第38号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-05",
+      "bill_id": "fukuroi-r8-may-extra-05",
       "level": "normal",
-      "summary": "「専決処分の承認を求めることについて（令和8年度御殿場市一般会計補正予算（第1号）について）」は、令和8年6月定例会の公式資料に承認第6号として掲載されています。結果は「全会一致で承認」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の承認を求めることについて（令和8年度御殿場市一般会計補正予算（第1号）について）」は、令和8年6月定例会の公式資料に承認第6号として掲載されています。結果は「全会一致で承認」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「袋井市教育委員会委員の任命につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第39号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市教育委員会委員の任命につき同意を求めることについて」は、令和8年5月臨時会の公式資料に議第39号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-06",
+      "bill_id": "fukuroi-r8-may-extra-06",
       "level": "normal",
-      "summary": "「令和8年度御殿場市一般会計補正予算（第2号）について」は、令和8年6月定例会の公式資料に議案第27号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御殿場市一般会計補正予算（第2号）について」は、令和8年6月定例会の公式資料に議案第27号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「専決処分の承認を求めることについて（袋井市税条例の一部改正について）」は、令和8年5月臨時会の公式資料に報第3号として掲載されています。結果は「承認（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（袋井市税条例の一部改正について）」は、令和8年5月臨時会の公式資料に報第3号として掲載されています。結果は「承認（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-07",
+      "bill_id": "fukuroi-r8-may-extra-07",
       "level": "normal",
-      "summary": "「御殿場市新たな観光振興財源検討委員会設置条例制定について」は、令和8年6月定例会の公式資料に議案第28号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市新たな観光振興財源検討委員会設置条例制定について」は、令和8年6月定例会の公式資料に議案第28号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「専決処分の承認を求めることについて（袋井市都市計画税条例の一部改正について）」は、令和8年5月臨時会の公式資料に報第4号として掲載されています。結果は「承認（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（袋井市都市計画税条例の一部改正について）」は、令和8年5月臨時会の公式資料に報第4号として掲載されています。結果は「承認（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-08",
+      "bill_id": "fukuroi-r8-may-extra-08",
       "level": "normal",
-      "summary": "「御殿場小山広域都市計画富士見原地区計画の区域内における建築物等の制限に関する条例制定について」は、令和8年6月定例会の公式資料に議案第29号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場小山広域都市計画富士見原地区計画の区域内における建築物等の制限に関する条例制定について」は、令和8年6月定例会の公式資料に議案第29号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「専決処分の承認を求めることについて（袋井市国民健康保険税条例の一部改正について）」は、令和8年5月臨時会の公式資料に報第5号として掲載されています。結果は「承認（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の承認を求めることについて（袋井市国民健康保険税条例の一部改正について）」は、令和8年5月臨時会の公式資料に報第5号として掲載されています。結果は「承認（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-09",
+      "bill_id": "fukuroi-r8-may-extra-09",
       "level": "normal",
-      "summary": "「御殿場市富士見原住宅団地汚水処理施設分担金徴収条例制定について」は、令和8年6月定例会の公式資料に議案第30号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市富士見原住宅団地汚水処理施設分担金徴収条例制定について」は、令和8年6月定例会の公式資料に議案第30号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年5月臨時会の公式資料に報第6号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年5月臨時会の公式資料に報第6号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-10",
+      "bill_id": "fukuroi-r8-may-extra-10",
       "level": "normal",
-      "summary": "「御殿場市消防団員等公務災害補償条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に議案第31号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市消防団員等公務災害補償条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に議案第31号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年5月臨時会の公式資料に報第7号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年5月臨時会の公式資料に報第7号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-11",
+      "bill_id": "fukuroi-r8-may-extra-11",
       "level": "normal",
-      "summary": "「字の区域の変更について」は、令和8年6月定例会の公式資料に議案第32号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「字の区域の変更について」は、令和8年6月定例会の公式資料に議案第32号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年5月臨時会の公式資料に報第8号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年5月臨時会の公式資料に報第8号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-12",
+      "bill_id": "fukuroi-r8-may-extra-12",
       "level": "normal",
-      "summary": "「市道路線の認定について」は、令和8年6月定例会の公式資料に議案第33号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の認定について」は、令和8年6月定例会の公式資料に議案第33号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「議員派遣について」は、令和8年5月臨時会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議員派遣について」は、令和8年5月臨時会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-13",
+      "bill_id": "fukuroi-r8-may-extra-13",
       "level": "normal",
-      "summary": "「御殿場市印鑑条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に議案第34号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市印鑑条例の一部を改正する条例制定について」は、令和8年6月定例会の公式資料に議案第34号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「閉会中継続調査の申出書（民生文教委員会、建設経済委員会）」は、令和8年5月臨時会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「閉会中継続調査の申出書（民生文教委員会、建設経済委員会）」は、令和8年5月臨時会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-14",
+      "bill_id": "fukuroi-r8-june-01",
       "level": "normal",
-      "summary": "「御殿場市消防団小型動力ポンプ付積載車の取得について」は、令和8年6月定例会の公式資料に議案第35号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市消防団小型動力ポンプ付積載車の取得について」は、令和8年6月定例会の公式資料に議案第35号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「令和８年度袋井市一般会計補正予算（第１号）について」は、令和8年6月定例会の公式資料に議第40号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市一般会計補正予算（第１号）について」は、令和8年6月定例会の公式資料に議第40号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-15",
+      "bill_id": "fukuroi-r8-june-02",
       "level": "normal",
-      "summary": "「繰越明許費繰越計算書について（令和7年度御殿場市一般会計予算）」は、令和8年6月定例会の公式資料に報告第3号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「繰越明許費繰越計算書について（令和7年度御殿場市一般会計予算）」は、令和8年6月定例会の公式資料に報告第3号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「袋井市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年6月定例会の公式資料に議第41号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」は、令和8年6月定例会の公式資料に議第41号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-16",
+      "bill_id": "fukuroi-r8-june-03",
       "level": "normal",
-      "summary": "「事故繰越し繰越計算書について（令和7年度御殿場市一般会計予算）」は、令和8年6月定例会の公式資料に報告第4号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「事故繰越し繰越計算書について（令和7年度御殿場市一般会計予算）」は、令和8年6月定例会の公式資料に報告第4号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「袋井市公告式条例の一部改正について」は、令和8年6月定例会の公式資料に議第42号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市公告式条例の一部改正について」は、令和8年6月定例会の公式資料に議第42号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-17",
+      "bill_id": "fukuroi-r8-june-04",
       "level": "normal",
-      "summary": "「予算繰越し繰越計算書について（令和7年度御殿場市公共下水道事業会計予算）」は、令和8年6月定例会の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「予算繰越し繰越計算書について（令和7年度御殿場市公共下水道事業会計予算）」は、令和8年6月定例会の公式資料に報告第5号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「袋井市行政手続条例の一部改正について」は、令和8年6月定例会の公式資料に議第43号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市行政手続条例の一部改正について」は、令和8年6月定例会の公式資料に議第43号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-18",
+      "bill_id": "fukuroi-r8-june-05",
       "level": "normal",
-      "summary": "「御殿場市土地開発公社の経営状況について」は、令和8年6月定例会の公式資料に報告第6号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市土地開発公社の経営状況について」は、令和8年6月定例会の公式資料に報告第6号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「袋井市消防団員等公務災害補償条例の一部改正について」は、令和8年6月定例会の公式資料に議第44号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市消防団員等公務災害補償条例の一部改正について」は、令和8年6月定例会の公式資料に議第44号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-june-19",
+      "bill_id": "fukuroi-r8-june-06",
       "level": "normal",
-      "summary": "「専決処分の報告について（和解について）」は、令和8年6月定例会の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（和解について）」は、令和8年6月定例会の公式資料に報告第7号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/07/080722.pdf"
+      "summary": "「袋井市病院事業の設置等に関する条例の一部改正について」は、令和8年6月定例会の公式資料に議第45号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市病院事業の設置等に関する条例の一部改正について」は、令和8年6月定例会の公式資料に議第45号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-01",
+      "bill_id": "fukuroi-r8-june-07",
       "level": "normal",
-      "summary": "「令和7年度御殿場市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認定第1号として掲載されています。結果は「認定（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御殿場市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認定第1号として掲載されています。結果は「認定（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市水道事業及び公共下水道事業の設置等に関する条例の一部改正について」は、令和8年6月定例会の公式資料に議第46号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市水道事業及び公共下水道事業の設置等に関する条例の一部改正について」は、令和8年6月定例会の公式資料に議第46号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-02",
+      "bill_id": "fukuroi-r8-june-08",
       "level": "normal",
-      "summary": "「令和7年度御殿場市国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認定第2号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御殿場市国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認定第2号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市水道事業給水条例の一部改正について」は、令和8年6月定例会の公式資料に議第47号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市水道事業給水条例の一部改正について」は、令和8年6月定例会の公式資料に議第47号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-03",
+      "bill_id": "fukuroi-r8-june-09",
       "level": "normal",
-      "summary": "「令和7年度御殿場市救急医療センター特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認定第3号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御殿場市救急医療センター特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認定第3号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市監査委員に関する条例の一部改正について」は、令和8年6月定例会の公式資料に議第48号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市監査委員に関する条例の一部改正について」は、令和8年6月定例会の公式資料に議第48号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-04",
+      "bill_id": "fukuroi-r8-june-10",
       "level": "normal",
-      "summary": "「令和7年度御殿場市介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認定第4号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御殿場市介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認定第4号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市消防団消防ポンプ自動車売買契約の締結について」は、令和8年6月定例会の公式資料に議第49号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市消防団消防ポンプ自動車売買契約の締結について」は、令和8年6月定例会の公式資料に議第49号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-05",
+      "bill_id": "fukuroi-r8-june-11",
       "level": "normal",
-      "summary": "「令和7年度御殿場市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認定第5号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御殿場市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に認定第5号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「工事請負契約の締結について」は、令和8年6月定例会の公式資料に議第50号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「工事請負契約の締結について」は、令和8年6月定例会の公式資料に議第50号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-06",
+      "bill_id": "fukuroi-r8-june-12",
       "level": "normal",
-      "summary": "「令和7年度御殿場市上水道事業会計剰余金の処分及び決算認定について」は、令和8年9月定例会の公式資料に認定第6号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御殿場市上水道事業会計剰余金の処分及び決算認定について」は、令和8年9月定例会の公式資料に認定第6号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「建設工事委託に関する協定の締結について」は、令和8年6月定例会の公式資料に議第51号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「建設工事委託に関する協定の締結について」は、令和8年6月定例会の公式資料に議第51号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-07",
+      "bill_id": "fukuroi-r8-june-13",
       "level": "normal",
-      "summary": "「令和7年度御殿場市工業用水道事業会計剰余金の処分及び決算認定について」は、令和8年9月定例会の公式資料に認定第7号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御殿場市工業用水道事業会計剰余金の処分及び決算認定について」は、令和8年9月定例会の公式資料に認定第7号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「市道の路線認定について」は、令和8年6月定例会の公式資料に議第52号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市道の路線認定について」は、令和8年6月定例会の公式資料に議第52号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-08",
+      "bill_id": "fukuroi-r8-june-14",
       "level": "normal",
-      "summary": "「令和7年度御殿場市簡易水道事業会計決算認定について」は、令和8年9月定例会の公式資料に認定第8号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御殿場市簡易水道事業会計決算認定について」は、令和8年9月定例会の公式資料に認定第8号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「市道の路線廃止について」は、令和8年6月定例会の公式資料に議第53号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市道の路線廃止について」は、令和8年6月定例会の公式資料に議第53号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-09",
+      "bill_id": "fukuroi-r8-june-15",
       "level": "normal",
-      "summary": "「令和7年度御殿場市公共下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に認定第9号として掲載されています。結果は「認定（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御殿場市公共下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に認定第9号として掲載されています。結果は「認定（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第54号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第54号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-10",
+      "bill_id": "fukuroi-r8-june-16",
       "level": "normal",
-      "summary": "「令和7年度御殿場市農業集落排水事業会計剰余金の処分及び決算認定について」は、令和8年9月定例会の公式資料に認定第10号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御殿場市農業集落排水事業会計剰余金の処分及び決算認定について」は、令和8年9月定例会の公式資料に認定第10号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第55号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第55号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-11",
+      "bill_id": "fukuroi-r8-june-17",
       "level": "normal",
-      "summary": "「令和7年度御殿場市公設浄化槽事業会計決算認定について」は、令和8年9月定例会の公式資料に認定第11号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御殿場市公設浄化槽事業会計決算認定について」は、令和8年9月定例会の公式資料に認定第11号として掲載されています。結果は「全会一致で認定」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第56号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第56号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-12",
+      "bill_id": "fukuroi-r8-june-18",
       "level": "normal",
-      "summary": "「令和8年度御殿場市一般会計補正予算（第3号）について」は、令和8年9月定例会の公式資料に議案第36号として掲載されています。結果は「可決（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御殿場市一般会計補正予算（第3号）について」は、令和8年9月定例会の公式資料に議案第36号として掲載されています。結果は「可決（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第57号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第57号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-13",
+      "bill_id": "fukuroi-r8-june-19",
       "level": "normal",
-      "summary": "「令和8年度御殿場市国民健康保険特別会計補正予算（第1号）について」は、令和8年9月定例会の公式資料に議案第37号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御殿場市国民健康保険特別会計補正予算（第1号）について」は、令和8年9月定例会の公式資料に議案第37号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第58号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第58号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-14",
+      "bill_id": "fukuroi-r8-june-20",
       "level": "normal",
-      "summary": "「令和8年度御殿場市上水道事業会計補正予算（第1号）について」は、令和8年9月定例会の公式資料に議案第38号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御殿場市上水道事業会計補正予算（第1号）について」は、令和8年9月定例会の公式資料に議案第38号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第59号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第59号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-15",
+      "bill_id": "fukuroi-r8-june-21",
       "level": "normal",
-      "summary": "「御殿場市火入れに関する条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に議案第39号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市火入れに関する条例の一部を改正する条例制定について」は、令和8年9月定例会の公式資料に議案第39号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第60号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第60号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-16",
+      "bill_id": "fukuroi-r8-june-22",
       "level": "normal",
-      "summary": "「玉穂地区屋内プール機械設備改修工事請負契約の締結について」は、令和8年9月定例会の公式資料に議案第40号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「玉穂地区屋内プール機械設備改修工事請負契約の締結について」は、令和8年9月定例会の公式資料に議案第40号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第61号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第61号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-17",
+      "bill_id": "fukuroi-r8-june-23",
       "level": "normal",
-      "summary": "「防災行政無線施設（戸別受信機）の取得について」は、令和8年9月定例会の公式資料に議案第41号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「防災行政無線施設（戸別受信機）の取得について」は、令和8年9月定例会の公式資料に議案第41号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第62号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第62号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-18",
+      "bill_id": "fukuroi-r8-june-24",
       "level": "normal",
-      "summary": "「御殿場市の特定の事務を取り扱う郵便局の指定について」は、令和8年9月定例会の公式資料に議案第42号として掲載されています。結果は「可決（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市の特定の事務を取り扱う郵便局の指定について」は、令和8年9月定例会の公式資料に議案第42号として掲載されています。結果は「可決（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第63号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第63号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-19",
+      "bill_id": "fukuroi-r8-june-25",
       "level": "normal",
-      "summary": "「市道路線の廃止について」は、令和8年9月定例会の公式資料に議案第43号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の廃止について」は、令和8年9月定例会の公式資料に議案第43号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第64号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第64号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-20",
+      "bill_id": "fukuroi-r8-june-26",
       "level": "normal",
-      "summary": "「市道路線の認定について」は、令和8年9月定例会の公式資料に議案第44号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の認定について」は、令和8年9月定例会の公式資料に議案第44号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第65号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第65号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-21",
+      "bill_id": "fukuroi-r8-june-27",
       "level": "normal",
-      "summary": "「玉穂地区屋内プール電気設備改修工事請負契約の締結について」は、令和8年9月定例会の公式資料に議案第45号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「玉穂地区屋内プール電気設備改修工事請負契約の締結について」は、令和8年9月定例会の公式資料に議案第45号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第66号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第66号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-22",
+      "bill_id": "fukuroi-r8-june-28",
       "level": "normal",
-      "summary": "「（仮称）富士山の恵み産業パーク整備事業地内の用地取得について」は、令和8年9月定例会の公式資料に議案第46号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「（仮称）富士山の恵み産業パーク整備事業地内の用地取得について」は、令和8年9月定例会の公式資料に議案第46号として掲載されています。結果は「全会一致で可決」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第67号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第67号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-23",
+      "bill_id": "fukuroi-r8-june-29",
       "level": "normal",
-      "summary": "「御殿場市教育委員会委員の任命について」は、令和8年9月定例会の公式資料に同意第5号として掲載されています。結果は「全会一致で同意」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市教育委員会委員の任命について」は、令和8年9月定例会の公式資料に同意第5号として掲載されています。結果は「全会一致で同意」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第68号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第68号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-24",
+      "bill_id": "fukuroi-r8-june-30",
       "level": "normal",
-      "summary": "「労働時間法制に関する意見書の提出について」は、令和8年9月定例会の公式資料に議員提出議案第3号として掲載されています。結果は「可決（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「労働時間法制に関する意見書の提出について」は、令和8年9月定例会の公式資料に議員提出議案第3号として掲載されています。結果は「可決（賛否が分かれた。賛成・反対数は市議会だよりNo.131賛否表の目視転記待ち）」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第69号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市農業委員会委員の任命につき同意を求めることについて」は、令和8年6月定例会の公式資料に議第69号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-25",
+      "bill_id": "fukuroi-r8-june-31",
       "level": "normal",
-      "summary": "「令和7年度御殿場市一般会計等健全化判断比率及び公営企業会計資金不足比率について」は、令和8年9月定例会の公式資料に報告第8号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和7年度御殿場市一般会計等健全化判断比率及び公営企業会計資金不足比率について」は、令和8年9月定例会の公式資料に報告第8号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「令和７年度袋井市一般会計繰越明許費繰越計算書について」は、令和8年6月定例会の公式資料に報第9号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度袋井市一般会計繰越明許費繰越計算書について」は、令和8年6月定例会の公式資料に報第9号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-26",
+      "bill_id": "fukuroi-r8-june-32",
       "level": "normal",
-      "summary": "「御殿場総合サービス株式会社の経営状況について」は、令和8年9月定例会の公式資料に報告第9号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場総合サービス株式会社の経営状況について」は、令和8年9月定例会の公式資料に報告第9号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「令和７年度袋井市水道事業会計予算繰越計算書について」は、令和8年6月定例会の公式資料に報第10号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度袋井市水道事業会計予算繰越計算書について」は、令和8年6月定例会の公式資料に報第10号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-27",
+      "bill_id": "fukuroi-r8-june-33",
       "level": "normal",
-      "summary": "「債権放棄の報告について」は、令和8年9月定例会の公式資料に報告第10号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「債権放棄の報告について」は、令和8年9月定例会の公式資料に報告第10号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「令和７年度袋井市下水道事業会計予算繰越計算書について」は、令和8年6月定例会の公式資料に報第11号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度袋井市下水道事業会計予算繰越計算書について」は、令和8年6月定例会の公式資料に報第11号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-sep-28",
+      "bill_id": "fukuroi-r8-june-34",
       "level": "normal",
-      "summary": "「専決処分の報告について（御殿場市営住宅に係る建物明渡等の請求に関する訴えの提起について）」は、令和8年9月定例会の公式資料に報告第11号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（御殿場市営住宅に係る建物明渡等の請求に関する訴えの提起について）」は、令和8年9月定例会の公式資料に報告第11号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/shigikaidayori131.pdf"
+      "summary": "「静岡県後期高齢者広域医療連合議会議員選挙／議員派遣について（公式PDF抽出では1行に結合し、選挙と議員派遣の2件かどうか目視確認待ち）」は、令和8年6月定例会の公式資料に選挙として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「静岡県後期高齢者広域医療連合議会議員選挙／議員派遣について（公式PDF抽出では1行に結合し、選挙と議員派遣の2件かどうか目視確認待ち）」は、令和8年6月定例会の公式資料に選挙として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-01",
+      "bill_id": "fukuroi-r8-september-01",
       "level": "normal",
-      "summary": "「令和8年度御殿場市一般会計補正予算（第4号）について」は、令和8年12月定例会の公式資料に議案第47号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御殿場市一般会計補正予算（第4号）について」は、令和8年12月定例会の公式資料に議案第47号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和８年度袋井市一般会計補正予算（第２号）について」は、令和8年9月定例会の公式資料に議第70号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市一般会計補正予算（第２号）について」は、令和8年9月定例会の公式資料に議第70号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-02",
+      "bill_id": "fukuroi-r8-september-02",
       "level": "normal",
-      "summary": "「令和8年度御殿場市国民健康保険特別会計補正予算（第2号）について」は、令和8年12月定例会の公式資料に議案第48号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御殿場市国民健康保険特別会計補正予算（第2号）について」は、令和8年12月定例会の公式資料に議案第48号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和８年度袋井市国民健康保険特別会計補正予算（第１号）について」は、令和8年9月定例会の公式資料に議第71号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市国民健康保険特別会計補正予算（第１号）について」は、令和8年9月定例会の公式資料に議第71号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-03",
+      "bill_id": "fukuroi-r8-september-03",
       "level": "normal",
-      "summary": "「令和8年度御殿場市救急医療センター特別会計補正予算（第1号）について」は、令和8年12月定例会の公式資料に議案第49号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御殿場市救急医療センター特別会計補正予算（第1号）について」は、令和8年12月定例会の公式資料に議案第49号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和８年度袋井市介護保険特別会計補正予算（第１号）について」は、令和8年9月定例会の公式資料に議第72号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市介護保険特別会計補正予算（第１号）について」は、令和8年9月定例会の公式資料に議第72号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-04",
+      "bill_id": "fukuroi-r8-september-04",
       "level": "normal",
-      "summary": "「令和8年度御殿場市介護保険特別会計補正予算（第1号）について」は、令和8年12月定例会の公式資料に議案第50号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和8年度御殿場市介護保険特別会計補正予算（第1号）について」は、令和8年12月定例会の公式資料に議案第50号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和８年度袋井市水道事業会計補正予算（第１号）について」は、令和8年9月定例会の公式資料に議第73号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市水道事業会計補正予算（第１号）について」は、令和8年9月定例会の公式資料に議第73号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-05",
+      "bill_id": "fukuroi-r8-september-05",
       "level": "normal",
-      "summary": "「御殿場市部等設置条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第51号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市部等設置条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第51号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和７年度袋井市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第74号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度袋井市一般会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第74号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-06",
+      "bill_id": "fukuroi-r8-september-06",
       "level": "normal",
-      "summary": "「御殿場市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第52号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第52号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和７年度袋井市国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第75号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度袋井市国民健康保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第75号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-07",
+      "bill_id": "fukuroi-r8-september-07",
       "level": "normal",
-      "summary": "「御殿場市国民健康保険税条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第53号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市国民健康保険税条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第53号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和７年度袋井市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第76号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度袋井市後期高齢者医療特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第76号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-08",
+      "bill_id": "fukuroi-r8-september-08",
       "level": "normal",
-      "summary": "「御殿場市民会館大ホール音響・照明設備等改修工事請負契約の締結について」は、令和8年12月定例会の公式資料に議案第54号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市民会館大ホール音響・照明設備等改修工事請負契約の締結について」は、令和8年12月定例会の公式資料に議案第54号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和７年度袋井市介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第77号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度袋井市介護保険特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第77号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-09",
+      "bill_id": "fukuroi-r8-september-09",
       "level": "normal",
-      "summary": "「御殿場市森林公園の指定管理者の指定について」は、令和8年12月定例会の公式資料に議案第55号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市森林公園の指定管理者の指定について」は、令和8年12月定例会の公式資料に議案第55号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和７年度袋井市駐車場事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第78号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度袋井市駐車場事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第78号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-10",
+      "bill_id": "fukuroi-r8-september-10",
       "level": "normal",
-      "summary": "「御殿場市民会館の指定管理者の指定について」は、令和8年12月定例会の公式資料に議案第56号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市民会館の指定管理者の指定について」は、令和8年12月定例会の公式資料に議案第56号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和７年度袋井市墓地事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第79号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度袋井市墓地事業特別会計歳入歳出決算認定について」は、令和8年9月定例会の公式資料に議第79号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-11",
+      "bill_id": "fukuroi-r8-september-11",
       "level": "normal",
-      "summary": "「御殿場市東山青少年広場の指定管理者の指定について」は、令和8年12月定例会の公式資料に議案第57号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市東山青少年広場の指定管理者の指定について」は、令和8年12月定例会の公式資料に議案第57号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和７年度袋井市水道事業剰余金処分計算書について」は、令和8年9月定例会の公式資料に議第80号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度袋井市水道事業剰余金処分計算書について」は、令和8年9月定例会の公式資料に議第80号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-12",
+      "bill_id": "fukuroi-r8-september-12",
       "level": "normal",
-      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月定例会の公式資料に議案第58号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年12月定例会の公式資料に議案第58号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和７年度袋井市水道事業会計決算認定について」は、令和8年9月定例会の公式資料に議第81号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度袋井市水道事業会計決算認定について」は、令和8年9月定例会の公式資料に議第81号として掲載されています。結果は「認定（賛成18・反対1）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-13",
+      "bill_id": "fukuroi-r8-september-13",
       "level": "normal",
-      "summary": "「市道路線の認定について」は、令和8年12月定例会の公式資料に議案第59号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「市道路線の認定について」は、令和8年12月定例会の公式資料に議案第59号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和７年度袋井市下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に議第82号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度袋井市下水道事業会計決算認定について」は、令和8年9月定例会の公式資料に議第82号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-14",
+      "bill_id": "fukuroi-r8-september-14",
       "level": "normal",
-      "summary": "「御殿場市固定資産評価審査委員会委員の選任について」は、令和8年12月定例会の公式資料に同意第6号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市固定資産評価審査委員会委員の選任について」は、令和8年12月定例会の公式資料に同意第6号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-1-giansho-169k.pdf"
+      "summary": "「令和７年度袋井市病院事業会計決算認定について」は、令和8年9月定例会の公式資料に議第83号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度袋井市病院事業会計決算認定について」は、令和8年9月定例会の公式資料に議第83号として掲載されています。結果は「認定（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-15",
+      "bill_id": "fukuroi-r8-september-15",
       "level": "normal",
-      "summary": "「御殿場市職員の給与に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第60号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市職員の給与に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第60号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-7-giansho2.pdf"
+      "summary": "「袋井市消防団員の定員、任免、報酬、費用弁償及び服務等に関する条例の一部改正について」は、令和8年9月定例会の公式資料に議第84号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市消防団員の定員、任免、報酬、費用弁償及び服務等に関する条例の一部改正について」は、令和8年9月定例会の公式資料に議第84号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-16",
+      "bill_id": "fukuroi-r8-september-16",
       "level": "normal",
-      "summary": "「御殿場市会計年度任用職員の給与等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第61号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市会計年度任用職員の給与等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第61号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-7-giansho2.pdf"
+      "summary": "「袋井市印鑑条例の一部改正について」は、令和8年9月定例会の公式資料に議第85号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市印鑑条例の一部改正について」は、令和8年9月定例会の公式資料に議第85号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-17",
+      "bill_id": "fukuroi-r8-september-17",
       "level": "normal",
-      "summary": "「御殿場市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第62号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第62号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-7-giansho2.pdf"
+      "summary": "「袋井市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式資料に議第86号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式資料に議第86号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-18",
+      "bill_id": "fukuroi-r8-september-18",
       "level": "normal",
-      "summary": "「御殿場市特別職の職員で常勤のものの給料等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第63号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市特別職の職員で常勤のものの給料等に関する条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第63号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-7-giansho2.pdf"
+      "summary": "「袋井市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式資料に議第87号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について」は、令和8年9月定例会の公式資料に議第87号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-19",
+      "bill_id": "fukuroi-r8-september-19",
       "level": "normal",
-      "summary": "「御殿場市議会の議員に対する議員報酬及び期末手当の支給並びに費用弁償条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第64号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市議会の議員に対する議員報酬及び期末手当の支給並びに費用弁償条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議案第64号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-7-giansho2.pdf"
+      "summary": "「市道の路線認定について」は、令和8年9月定例会の公式資料に議第88号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市道の路線認定について」は、令和8年9月定例会の公式資料に議第88号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-20",
+      "bill_id": "fukuroi-r8-september-20",
       "level": "normal",
-      "summary": "「（仮称）二子パーク整備工事請負契約の締結について」は、令和8年12月定例会の公式資料に議案第65号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「（仮称）二子パーク整備工事請負契約の締結について」は、令和8年12月定例会の公式資料に議案第65号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-7-giansho2.pdf"
+      "summary": "「市道の路線廃止について」は、令和8年9月定例会の公式資料に議第89号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「市道の路線廃止について」は、令和8年9月定例会の公式資料に議第89号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-21",
+      "bill_id": "fukuroi-r8-september-21",
       "level": "normal",
-      "summary": "「将来を見据えた医療提供体制の構築に向けた意見書の提出について」は、令和8年12月定例会の公式資料に議員提出議案第4号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「将来を見据えた医療提供体制の構築に向けた意見書の提出について」は、令和8年12月定例会の公式資料に議員提出議案第4号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-6-giansho-158k.pdf"
+      "summary": "「令和７年度決算における健全化判断比率等について」は、令和8年9月定例会の公式資料に報第12号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和７年度決算における健全化判断比率等について」は、令和8年9月定例会の公式資料に報第12号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-22",
+      "bill_id": "fukuroi-r8-september-22",
       "level": "normal",
-      "summary": "「御殿場市議会個人情報保護条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議員提出議案第5号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市議会個人情報保護条例の一部を改正する条例制定について」は、令和8年12月定例会の公式資料に議員提出議案第5号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-10-giingiansho2-69k.pdf"
+      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第13号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第13号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-23",
+      "bill_id": "fukuroi-r8-september-23",
       "level": "normal",
-      "summary": "「御殿場市議会会議規則の一部を改正する規則制定について」は、令和8年12月定例会の公式資料に議員提出議案第6号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「御殿場市議会会議規則の一部を改正する規則制定について」は、令和8年12月定例会の公式資料に議員提出議案第6号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/12/R8-12-10-giingiansho2-69k.pdf"
+      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第14号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第14号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
     },
     {
-      "bill_id": "gotemba-r8-dec-24",
+      "bill_id": "fukuroi-r8-september-24",
       "level": "normal",
-      "summary": "「専決処分の報告について（損害賠償の額の決定について）」は、令和8年12月定例会の公式資料に報告第12号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（損害賠償の額の決定について）」は、令和8年12月定例会の公式資料に報告第12号として掲載されています。結果は「報告」です。公式資料（御殿場市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/kanri/assets/uploads/2026/11/R8-12-2-houkoku-70k.pdf"
+      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第15号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第15号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-september-25",
+      "level": "normal",
+      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第16号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第16号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-september-26",
+      "level": "normal",
+      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第17号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年9月定例会の公式資料に報第17号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-september-27",
+      "level": "normal",
+      "summary": "「多文化共生社会実現のための予算措置と法整備を求める意見書の提出について」は、令和8年9月定例会の公式資料に発議第3号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「多文化共生社会実現のための予算措置と法整備を求める意見書の提出について」は、令和8年9月定例会の公式資料に発議第3号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-september-28",
+      "level": "normal",
+      "summary": "「自動車運転中の「ながらスマホ」根絶に向けた実効的対策強化を求める意見書の提出について」は、令和8年9月定例会の公式資料に発議第4号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「自動車運転中の「ながらスマホ」根絶に向けた実効的対策強化を求める意見書の提出について」は、令和8年9月定例会の公式資料に発議第4号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-september-29",
+      "level": "normal",
+      "summary": "「議員派遣について」は、令和8年9月定例会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議員派遣について」は、令和8年9月定例会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-01",
+      "level": "normal",
+      "summary": "「令和８年度袋井市一般会計補正予算（第３号）について」は、令和8年11月定例会の公式資料に議第90号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市一般会計補正予算（第３号）について」は、令和8年11月定例会の公式資料に議第90号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-02",
+      "level": "normal",
+      "summary": "「令和８年度袋井市国民健康保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第91号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市国民健康保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第91号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-03",
+      "level": "normal",
+      "summary": "「令和８年度袋井市介護保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第92号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市介護保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第92号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-04",
+      "level": "normal",
+      "summary": "「令和８年度袋井市水道事業会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第93号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市水道事業会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第93号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-05",
+      "level": "normal",
+      "summary": "「令和８年度袋井市下水道事業会計補正予算（第１号）について」は、令和8年11月定例会の公式資料に議第94号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市下水道事業会計補正予算（第１号）について」は、令和8年11月定例会の公式資料に議第94号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-06",
+      "level": "normal",
+      "summary": "「袋井市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第95号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第95号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-07",
+      "level": "normal",
+      "summary": "「袋井市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第96号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第96号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-08",
+      "level": "normal",
+      "summary": "「袋井市職員の給与に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第97号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市職員の給与に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第97号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-09",
+      "level": "normal",
+      "summary": "「袋井市認可地縁団体印鑑条例の一部改正について」は、令和8年11月定例会の公式資料に議第98号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市認可地縁団体印鑑条例の一部改正について」は、令和8年11月定例会の公式資料に議第98号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-10",
+      "level": "normal",
+      "summary": "「袋井市税条例の一部改正について」は、令和8年11月定例会の公式資料に議第99号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市税条例の一部改正について」は、令和8年11月定例会の公式資料に議第99号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-11",
+      "level": "normal",
+      "summary": "「袋井市都市計画税条例の一部改正について」は、令和8年11月定例会の公式資料に議第100号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市都市計画税条例の一部改正について」は、令和8年11月定例会の公式資料に議第100号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-12",
+      "level": "normal",
+      "summary": "「袋井市運動施設条例の一部改正について」は、令和8年11月定例会の公式資料に議第101号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市運動施設条例の一部改正について」は、令和8年11月定例会の公式資料に議第101号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-13",
+      "level": "normal",
+      "summary": "「袋井市水道事業給水条例の一部改正について」は、令和8年11月定例会の公式資料に議第102号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市水道事業給水条例の一部改正について」は、令和8年11月定例会の公式資料に議第102号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-14",
+      "level": "normal",
+      "summary": "「袋井市立学校設置条例の一部改正について」は、令和8年11月定例会の公式資料に議第103号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市立学校設置条例の一部改正について」は、令和8年11月定例会の公式資料に議第103号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-15",
+      "level": "normal",
+      "summary": "「財産の譲与について」は、令和8年11月定例会の公式資料に議第104号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の譲与について」は、令和8年11月定例会の公式資料に議第104号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-16",
+      "level": "normal",
+      "summary": "「緊急防災工事計画の変更について」は、令和8年11月定例会の公式資料に議第105号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「緊急防災工事計画の変更について」は、令和8年11月定例会の公式資料に議第105号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-17",
+      "level": "normal",
+      "summary": "「袋井市改良住宅及び再開発住宅の指定管理者の指定について」は、令和8年11月定例会の公式資料に議第106号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市改良住宅及び再開発住宅の指定管理者の指定について」は、令和8年11月定例会の公式資料に議第106号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-18",
+      "level": "normal",
+      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式資料に議第107号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式資料に議第107号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-19",
+      "level": "normal",
+      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第18号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第18号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-20",
+      "level": "normal",
+      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第19号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第19号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
     }
   ],
   "general_questions": [
     {
       "session_id": "r8-june",
-      "member_name": "勝間田幹也",
-      "faction": "至誠",
+      "member_name": "山田貴子",
+      "faction": "共創ふくろい",
       "topics": [
-        "人口減少対策の現状と今後の戦略について",
-        "行政における生成AI活用と業務改革について"
+        "SNSから子どもを守る取組について",
+        "性暴力から子どもを守る取組について",
+        "HPVワクチン「男性も接種可」の認知度と公費助成について",
+        "袋井の民俗芸能維持について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
       "sort_order": 1
     },
     {
       "session_id": "r8-june",
-      "member_name": "森順",
-      "faction": null,
+      "member_name": "夏目幸彦",
+      "faction": "共創ふくろい",
       "topics": [
-        "国旗・国歌及び市歌の教育と周知について"
+        "夜間オンライン診療導入について",
+        "市民の安全安心を守る樹木管理"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
       "sort_order": 2
     },
     {
       "session_id": "r8-june",
-      "member_name": "勝又正人",
-      "faction": "市民２１",
+      "member_name": "兼子靖基",
+      "faction": "緑風会",
       "topics": [
-        "地域日本語教室を基点とした多文化共生社会の構築について"
+        "市内観光資源の利活用と市民参加型の可能性について",
+        "放課後児童クラブにおける環境改善と子どもたちの豊かな放課後の居場所づくりについて"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
       "sort_order": 3
     },
     {
       "session_id": "r8-june",
-      "member_name": "芹澤勝徳",
-      "faction": "新風ごてんば",
+      "member_name": "鈴木賢和",
+      "faction": "共創ふくろい",
       "topics": [
-        "御殿場市の未来へ向けた土地利用と道路整備について"
+        "中学生の通学時における熱中症対策について",
+        "若者の声から考える「袋井をもっと推せる街に」について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
       "sort_order": 4
     },
     {
       "session_id": "r8-june",
-      "member_name": "後藤真弥",
-      "faction": "新風ごてんば",
+      "member_name": "鈴木功三",
+      "faction": "緑風会",
       "topics": [
-        "御殿場市の未来へ向けた土地利用と道路整備について"
+        "アジャイル手法・OODAループ導入と行政文化改革について",
+        "指定ごみ袋不足を契機としたごみ減量の推進について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
       "sort_order": 5
     },
     {
       "session_id": "r8-june",
-      "member_name": "池谷晴一",
-      "faction": null,
+      "member_name": "金子晃久",
+      "faction": "緑風会",
       "topics": [
-        "富士フェニックス短期大学廃校後の土地利用について"
+        "農業の持続可能性と荒廃農地対策について",
+        "電動バイクを活用した市内観光から地域産業振興策でまちづくりを"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
       "sort_order": 6
     },
     {
       "session_id": "r8-june",
-      "member_name": "横山大",
-      "faction": "至誠",
+      "member_name": "村松孝師",
+      "faction": "共創ふくろい",
       "topics": [
-        "アスリートの夢を支える最強のまちへ"
+        "（都）森町袋井インター通り線を活かした広域防災拠点型道の駅およびトラック中継輸送拠点整備について",
+        "今井地区の将来像と、（都）森町袋井インター通り線を活かした地域づくりについて",
+        "ラーケーション制度導入について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
       "sort_order": 7
     },
     {
       "session_id": "r8-june",
-      "member_name": "永井誠一",
-      "faction": "改新",
+      "member_name": "安間亨",
+      "faction": "緑風会",
       "topics": [
-        "高齢者の移動支援及び買い物支援の現況と課題について"
+        "都市インフラとしてのトイレの在り方について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
       "sort_order": 8
     },
     {
       "session_id": "r8-june",
-      "member_name": "中島宏明",
-      "faction": "至誠",
+      "member_name": "大場正昭",
+      "faction": "緑風会",
       "topics": [
-        "市民に寄り添う「ウェルビーイング向上」について"
+        "市としての物価高騰対策について",
+        "人口減少社会における子ども・子育て支援政策について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
       "sort_order": 9
     },
     {
       "session_id": "r8-june",
-      "member_name": "阿久根真一",
-      "faction": "改新",
+      "member_name": "木下正",
+      "faction": "緑風会",
       "topics": [
-        "未来の御殿場市を担う公務人材の確保と育成について"
+        "部活動の地域展開と礼儀教育の具体的運用について",
+        "一生涯を通じて「健幸（ウェルビーイング）」を実感できる袋井市の構築について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
       "sort_order": 10
     },
     {
       "session_id": "r8-june",
-      "member_name": "高木理文",
+      "member_name": "髙橋美博",
       "faction": null,
       "topics": [
-        "住民が不安な長射程ミサイル配備について",
-        "国道を規制したロケット砲射撃訓練について"
+        "ホルムズ湾閉鎖による地域経済への影響の実態把握と袋井市の支援策（通告表記ママ）",
+        "市職員の早期退職、病気等による休職の実態と対応",
+        "市内小中学校における教職員不足の実態とその対応",
+        "みつかわ夢の丘公園の排水路崩落の要因と改修工事の早期実施",
+        "ため池改修工事の遅れの要因と浚渫実施の必要性についての認識"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
       "sort_order": 11
     },
     {
       "session_id": "r8-june",
-      "member_name": "神野義孝",
-      "faction": "新風ごてんば",
+      "member_name": "森岡弘記",
+      "faction": "共創ふくろい",
       "topics": [
-        "北駿県立高校統廃合の環境充実について"
+        "「うみてらすDORI」を核とした海のにぎわい創出と官民共創について"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
       "sort_order": 12
     },
     {
-      "session_id": "r8-june",
-      "member_name": "勝間田博文",
-      "faction": "公明党",
+      "session_id": "r8-september",
+      "member_name": "森岡弘記",
+      "faction": "共創ふくろい",
       "topics": [
-        "当市における自主防災組織の更なる強化と地域の安心安（公式一覧の文字化けのため目視確認待ち）の向上について"
+        "人口減少時代における袋井市独自の地域経営について―AIと「時間政策」で目指す「心豊かに今を生きる袋井」―"
       ],
       "answer_summary": null,
       "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "sort_order": 1
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "八木伸太郎",
+      "faction": "市民クラブ",
+      "topics": [
+        "ひきこもり支援施策について",
+        "多文化共生施策について",
+        "認知症施策について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "sort_order": 2
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "夏目幸彦",
+      "faction": "共創ふくろい",
+      "topics": [
+        "大規模地震に備える防災・減災対策",
+        "自助の防犯対策強化支援"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "sort_order": 3
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "鈴木功三",
+      "faction": "緑風会",
+      "topics": [
+        "高齢者が住み慣れた地域で暮らし続けるための支援について",
+        "地域内経済循環を生み出す公共調達について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "sort_order": 4
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "村松孝師",
+      "faction": "共創ふくろい",
+      "topics": [
+        "東京都の小学校火災を踏まえた学校施設の防火・避難体制の強化について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "sort_order": 5
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "金子晃久",
+      "faction": "緑風会",
+      "topics": [
+        "「デジタル地域通貨」の可能性について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "sort_order": 6
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "安間亨",
+      "faction": "緑風会",
+      "topics": [
+        "子どもの行き渋り・不登校に伴う保護者の就労環境について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "sort_order": 7
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "兼子靖基",
+      "faction": "緑風会",
+      "topics": [
+        "日本一の防災先進都市に向けて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "sort_order": 8
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "太田裕介",
+      "faction": "共創ふくろい",
+      "topics": [
+        "「クラウンメロンのまち袋井」を守り育てるシティプロモーション",
+        "ながら運転を許さない地域社会づくり"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "sort_order": 9
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "鈴木賢和",
+      "faction": "共創ふくろい",
+      "topics": [
+        "司法書士等による証明書の郵送請求における手続きの負担軽減について",
+        "災害時における応援職員の受け入れ体制について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "sort_order": 10
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "髙橋美博",
+      "faction": null,
+      "topics": [
+        "リニア中央新幹線建設をめぐる問題点について",
+        "「いのちのとりで裁判」結審後の袋井市の対応について",
+        "市民の熱中症予防対策について",
+        "市の小中学校統廃合の検討について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "sort_order": 11
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "大場正昭",
+      "faction": "緑風会",
+      "topics": [
+        "袋井市総合計画（地域編）について",
+        "人口減少社会におけるコミュニティセンターの役割について",
+        "関係人口と今後のまちづくりについて"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "sort_order": 12
+    },
+    {
+      "session_id": "r8-september",
+      "member_name": "木下正",
+      "faction": "緑風会",
+      "topics": [
+        "放課後児童クラブにおける安全確保、支援員の確保・離職防止、保護者との共通理解形成について",
+        "75歳以上の健康づくりと人間ドック助成の充実について"
+      ],
+      "answer_summary": null,
+      "notice_only": false,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
       "sort_order": 13
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "森順",
-      "faction": null,
+      "session_id": "r8-november",
+      "member_name": "木下正",
+      "faction": "緑風会",
       "topics": [
-        "特定外来生物から地域環境を守るための危機管理について"
+        "子ども・若者の健やかな成長を願って",
+        "中学校部活動の地域展開について",
+        "健康・福祉施策の充実と持続可能な体制づくりについて",
+        "やさしく快適に暮らせるまち、持続可能で安全なまちを目指して",
+        "ゼロカーボンシティの推進と「水上太陽光発電」の導入の可能性について",
+        "しず旅コインを活用した広域観光連携とブランド戦略の効果について",
+        "災害に強いまちを目指して"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "notice_only": true,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/daihyousitumontuukokunaiyou2611.pdf",
       "sort_order": 1
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "勝又正人",
-      "faction": "市民２１",
+      "session_id": "r8-november",
+      "member_name": "立石泰広",
+      "faction": "市民クラブ",
       "topics": [
-        "神山兎島地区農地集約・集積化推進事業と今後の農業政策について"
+        "自主防災隊活動の活性化",
+        "業務品質の向上（ミス撲滅）"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "notice_only": true,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/daihyousitumontuukokunaiyou2611.pdf",
       "sort_order": 2
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "小林昌美",
-      "faction": "至誠",
+      "session_id": "r8-november",
+      "member_name": "夏目幸彦",
+      "faction": "共創ふくろい",
       "topics": [
-        "真の子育て支援日本一を目指した取り組みについて"
+        "市政全般・財政健全化について",
+        "政策1「こども家庭」分野について",
+        "政策2「教育」分野について",
+        "政策3「健康・福祉」分野について",
+        "政策4「都市・環境」分野について",
+        "政策5「建設保全」分野について",
+        "政策6「産業経済」分野について",
+        "政策7「文化・観光・スポーツ」分野について",
+        "政策8「市民生活」分野について",
+        "政策9「危機管理」分野について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "notice_only": true,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/daihyousitumontuukokunaiyou2611.pdf",
       "sort_order": 3
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "菅沼芳德",
-      "faction": "改新",
+      "session_id": "r8-november",
+      "member_name": "髙橋美博",
+      "faction": null,
       "topics": [
-        "本市の米作りの現状と今後の方向性について"
+        "不正アクセス等による情報漏洩への市の対応について",
+        "交通安全対策について",
+        "豪雨等での車両の浸水事故防止対策について",
+        "現在農業が抱えている問題について",
+        "こども性暴力防止法施行への対応について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "notice_only": true,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumontuukokunaiyou2611.pdf",
       "sort_order": 4
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "後藤真弥",
-      "faction": "新風ごてんば",
+      "session_id": "r8-november",
+      "member_name": "山田貴子",
+      "faction": "共創ふくろい",
       "topics": [
-        "点から面へ!(仮称)富士山の恵み産業パークが拓く未来"
+        "袋井市の敬老事業の現状と今後の見直しについて",
+        "児童虐待の未然防止と、子ども・家庭を支える体制について",
+        "不登校児童生徒にも学校検診を受けられる仕組みづくりを"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "notice_only": true,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumontuukokunaiyou2611.pdf",
       "sort_order": 5
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "永井誠一",
-      "faction": "改新",
+      "session_id": "r8-november",
+      "member_name": "兼子靖基",
+      "faction": "緑風会",
       "topics": [
-        "創業を応援するまち御殿場市について",
-        "ナショナルサイクルルート指定を地域経済につなげるには"
+        "市民生活と重要インフラを守る自治体サイバーセキュリティ体制の強化と個人情報の保護について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "notice_only": true,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumontuukokunaiyou2611.pdf",
       "sort_order": 6
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "田代耕一",
-      "faction": "至誠",
+      "session_id": "r8-november",
+      "member_name": "村松和幸",
+      "faction": "緑風会",
       "topics": [
-        "第五次御殿場市総合計画における産業振興と経済活性化について"
+        "アンコンシャス・バイアスの解消に向けた取組について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "notice_only": true,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumontuukokunaiyou2611.pdf",
       "sort_order": 7
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "小林恵美子",
-      "faction": "公明党",
+      "session_id": "r8-november",
+      "member_name": "大場正昭",
+      "faction": "緑風会",
       "topics": [
-        "成年後見制度について"
+        "快適な職場環境の構築と職員のモチベーションアップについて",
+        "これまでの他自治体との「交流」や、幅広い市民との「つながり」を活かしたまちづくりについて"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "notice_only": true,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumontuukokunaiyou2611.pdf",
       "sort_order": 8
     },
     {
-      "session_id": "r8-sep",
-      "member_name": "勝間田博文",
-      "faction": "公明党",
+      "session_id": "r8-november",
+      "member_name": "鈴木功三",
+      "faction": "緑風会",
       "topics": [
-        "障がいのある方の雇用促進について（方式表記なし）"
+        "農業用水の維持管理について"
       ],
       "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
+      "notice_only": true,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumontuukokunaiyou2611.pdf",
       "sort_order": 9
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "辻川公子",
-      "faction": null,
-      "topics": [
-        "御殿場市の産婦人科医療について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "神野義孝",
-      "faction": "新風ごてんば",
-      "topics": [
-        "富士登山の状況と御殿場口5合目の利活用拡大について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-sep",
-      "member_name": "高木理文",
-      "faction": null,
-      "topics": [
-        "本市の生活排水処理について"
-      ],
-      "answer_summary": null,
-      "notice_only": false,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "後藤真弥",
-      "faction": "新風ごてんば",
-      "topics": [
-        "官民共創!若者と拓く御殿場駅周辺のまちづくり"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 1
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "中島宏明",
-      "faction": "至誠",
-      "topics": [
-        "「国民保護法」に基づく本市の対応と市民への普及・啓発について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 2
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "森順",
-      "faction": null,
-      "topics": [
-        "外国人住民の増加に伴う地域社会・教育環境・市政運営への対応について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 3
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "芹澤勝徳",
-      "faction": "新風ごてんば",
-      "topics": [
-        "次世代へつなぐ本市の上水道事業について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 4
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "髙村芳章",
-      "faction": "改新",
-      "topics": [
-        "5歳児健診を生かした就学前からの切れ目のない支援について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 5
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "勝又正人",
-      "faction": "市民２１",
-      "topics": [
-        "人口の持続的な社会増に向けて"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 6
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "永井誠一",
-      "faction": "改新",
-      "topics": [
-        "災害時におけるDXの推進及び福祉避難所との連携による実効性のある災害支援体制の構築について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 7
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "池谷晴一",
-      "faction": null,
-      "topics": [
-        "中学生の視点からの学校部活動地域展開について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 8
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "横山大",
-      "faction": "至誠",
-      "topics": [
-        "市民とペットの共生もまちの魅力"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 9
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "小林恵美子",
-      "faction": "公明党",
-      "topics": [
-        "子どもたちの安全・安心を守る学校保健と人権教育の充実について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 10
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "辻川公子",
-      "faction": null,
-      "topics": [
-        "秩父宮記念公園の現状と今後について（方式表記なし）"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 11
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "高木理文",
-      "faction": null,
-      "topics": [
-        "住宅の耐震化向上について",
-        "公務を支える会計年度任用職員の現状と課題について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 12
-    },
-    {
-      "session_id": "r8-dec",
-      "member_name": "勝間田幹也",
-      "faction": "至誠",
-      "topics": [
-        "御殿場市における子育て支援と人口戦略について"
-      ],
-      "answer_summary": null,
-      "notice_only": true,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/pvideo_cat1/gikai-video-38",
-      "sort_order": 13
     }
   ],
   "councilors": [
     {
       "seat_number": 1,
-      "name": "高木 理文",
+      "name": "村松孝師",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "共創ふくろい",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 2,
-      "name": "森 順",
+      "name": "森岡弘記",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "共創ふくろい",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 3,
-      "name": "阿久根 真一",
+      "name": "夏目幸彦",
       "role": null,
-      "faction": "改新",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "共創ふくろい",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 4,
-      "name": "永井 誠一",
+      "name": "兼子靖基",
       "role": null,
-      "faction": "改新",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "緑風会",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 5,
-      "name": "後藤 真弥",
+      "name": "鈴木功三",
       "role": null,
-      "faction": "新風ごてんば",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "緑風会",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 6,
-      "name": "芹澤 勝徳",
+      "name": "金子晃久",
       "role": null,
-      "faction": "新風ごてんば",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "緑風会",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 7,
-      "name": "小林 昌美",
+      "name": "安間亨",
       "role": null,
-      "faction": "至誠",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "緑風会",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 8,
-      "name": "横山 大",
+      "name": "太田裕介",
       "role": null,
-      "faction": "至誠",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "共創ふくろい",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 9,
-      "name": "辻川 公子",
+      "name": "鈴木賢和",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "共創ふくろい",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 10,
-      "name": "池谷 晴一",
+      "name": "村井勝彦",
       "role": null,
-      "faction": null,
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "共創ふくろい",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 11,
-      "name": "菅沼 芳德",
-      "role": null,
-      "faction": "改新",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "name": "佐野武次",
+      "role": "議長",
+      "faction": "共創ふくろい",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 12,
-      "name": "髙村 芳章",
+      "name": "髙木清隆",
       "role": null,
-      "faction": "改新",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "共創ふくろい",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 13,
-      "name": "川上 秀範",
-      "role": "議長",
-      "faction": "新風ごてんば",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "name": "八木伸太郎",
+      "role": null,
+      "faction": "市民クラブ",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 14,
-      "name": "中島 宏明",
+      "name": "立石泰広",
       "role": null,
-      "faction": "至誠",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "市民クラブ",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 15,
-      "name": "小林 恵美子",
+      "name": "村松和幸",
       "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "緑風会",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 16,
-      "name": "勝間田 博文",
+      "name": "木下正",
       "role": null,
-      "faction": "公明党",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "緑風会",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 17,
-      "name": "勝又 正人",
-      "role": null,
-      "faction": "市民２１",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "name": "近藤正美",
+      "role": "副議長",
+      "faction": "緑風会",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 18,
-      "name": "林 義浩",
-      "role": "副議長",
-      "faction": "市民２１",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "name": "大場正昭",
+      "role": null,
+      "faction": "緑風会",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 19,
-      "name": "神野 義孝",
+      "name": "山田貴子",
       "role": null,
-      "faction": "新風ごてんば",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": "共創ふくろい",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     },
     {
       "seat_number": 20,
-      "name": "田代 耕一",
+      "name": "髙橋美博",
       "role": null,
-      "faction": "至誠",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
-    },
-    {
-      "seat_number": 21,
-      "name": "勝間田 幹也",
-      "role": null,
-      "faction": "至誠",
-      "source_url": "https://www.city.gotemba.lg.jp/gikai/councilman"
+      "faction": null,
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/soshiki/35/1/giinmeibo.html"
     }
   ]
 }
