@@ -20,7 +20,7 @@
       "status": "held",
       "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "sort_order": 2,
-      "summary": "6月8日から7月8日までの31日間。議案30件・報告3件と末尾の選挙／議員派遣1件（公式PDF抽出では1行に結合し、2件かどうか目視確認待ち）の計34件として収録。採決した全件が賛成19・反対0でした。一般質問12人の答弁要旨は議会だよりNo.102に掲載済みですが目視転記待ちです。"
+      "summary": "6月8日から7月8日までの31日間。議案30件・報告3件・静岡県後期高齢者医療広域連合議会議員選挙1件・議員派遣1件の計35件。採決した全件が賛成19・反対0でした（議長は採決不参加）。一般質問12人の答弁要旨は議会だよりNo.102（2026年9月1日号）に基づき掲載しています。"
     },
     {
       "id": "r8-september",
@@ -31,7 +31,7 @@
       "status": "held",
       "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260930.pdf",
       "sort_order": 3,
-      "summary": "8月24日から9月30日までの38日間。市長提出20件・報告6件・発議2件・議員派遣1件の計29件。決算認定5件（議第74・75・76・77・81号）は賛成18・反対1で認定、その他は反対0でした。一般質問13人の答弁要旨は議会だよりNo.103に掲載済みですが目視転記待ちです。"
+      "summary": "8月24日から9月30日までの38日間。市長提出20件・報告6件・発議2件・議員派遣1件の計29件。決算認定5件（議第74・75・76・77・81号）は賛成18・反対1で認定、その他は反対0でした。一般質問13人の答弁要旨は議会だよりNo.103（2026年11月1日号）に基づき掲載しています。"
     },
     {
       "id": "r8-november",
@@ -40,9 +40,9 @@
       "starts_on": "2026-11-16",
       "ends_on": "2026-12-18",
       "status": "held",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "sort_order": 4,
-      "summary": "11月16日から12月18日までの33日間。提出議案18件・報告2件の計20件の議案件目一覧と代表質問3人・一般質問6人の通告は公式公表済みですが、議決結果は2026-12-24時点で公式サイト未公表のため結果は未公表と明記しています。答弁要旨も議会だより未掲載のため通告段階です。"
+      "summary": "11月16日から12月18日までの33日間。議案21件（議第90〜110号）・報告2件・発議1件・議員派遣2件の計26件で、採決した全件が賛成19・反対0でした（議長は採決不参加）。請願・陳情はありませんでした。代表質問3人・一般質問6人の答弁要旨は議会だより未掲載（最新No.103・2026年11月1日号は9月分）のため通告段階です。"
     },
     {
       "id": "r9-february",
@@ -568,8 +568,8 @@
       "session_id": "r8-june",
       "number_label": "選挙",
       "kind": "選挙",
-      "title": "静岡県後期高齢者広域医療連合議会議員選挙／議員派遣について（公式PDF抽出では1行に結合し、選挙と議員派遣の2件かどうか目視確認待ち）",
-      "result": "原案可決（賛成19・反対0）",
+      "title": "静岡県後期高齢者医療広域連合議会議員選挙",
+      "result": "投票による（賛成・反対数の表示なし）",
       "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
       "source_is_pdf": true,
       "sort_order": 34
@@ -899,8 +899,8 @@
       "number_label": "議第90号",
       "kind": "議案",
       "title": "令和８年度袋井市一般会計補正予算（第３号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 1
     },
@@ -910,8 +910,8 @@
       "number_label": "議第91号",
       "kind": "議案",
       "title": "令和８年度袋井市国民健康保険特別会計補正予算（第２号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 2
     },
@@ -921,8 +921,8 @@
       "number_label": "議第92号",
       "kind": "議案",
       "title": "令和８年度袋井市介護保険特別会計補正予算（第２号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 3
     },
@@ -932,8 +932,8 @@
       "number_label": "議第93号",
       "kind": "議案",
       "title": "令和８年度袋井市水道事業会計補正予算（第２号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 4
     },
@@ -943,8 +943,8 @@
       "number_label": "議第94号",
       "kind": "議案",
       "title": "令和８年度袋井市下水道事業会計補正予算（第１号）について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 5
     },
@@ -954,8 +954,8 @@
       "number_label": "議第95号",
       "kind": "議案",
       "title": "袋井市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 6
     },
@@ -965,8 +965,8 @@
       "number_label": "議第96号",
       "kind": "議案",
       "title": "袋井市特別職の職員で常勤のものの給料等に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 7
     },
@@ -976,8 +976,8 @@
       "number_label": "議第97号",
       "kind": "議案",
       "title": "袋井市職員の給与に関する条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 8
     },
@@ -987,8 +987,8 @@
       "number_label": "議第98号",
       "kind": "議案",
       "title": "袋井市認可地縁団体印鑑条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 9
     },
@@ -998,8 +998,8 @@
       "number_label": "議第99号",
       "kind": "議案",
       "title": "袋井市税条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 10
     },
@@ -1009,8 +1009,8 @@
       "number_label": "議第100号",
       "kind": "議案",
       "title": "袋井市都市計画税条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 11
     },
@@ -1020,8 +1020,8 @@
       "number_label": "議第101号",
       "kind": "議案",
       "title": "袋井市運動施設条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 12
     },
@@ -1031,8 +1031,8 @@
       "number_label": "議第102号",
       "kind": "議案",
       "title": "袋井市水道事業給水条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 13
     },
@@ -1042,8 +1042,8 @@
       "number_label": "議第103号",
       "kind": "議案",
       "title": "袋井市立学校設置条例の一部改正について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 14
     },
@@ -1053,8 +1053,8 @@
       "number_label": "議第104号",
       "kind": "議案",
       "title": "財産の譲与について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 15
     },
@@ -1064,8 +1064,8 @@
       "number_label": "議第105号",
       "kind": "議案",
       "title": "緊急防災工事計画の変更について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 16
     },
@@ -1075,8 +1075,8 @@
       "number_label": "議第106号",
       "kind": "議案",
       "title": "袋井市改良住宅及び再開発住宅の指定管理者の指定について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 17
     },
@@ -1086,8 +1086,8 @@
       "number_label": "議第107号",
       "kind": "議案",
       "title": "静岡地方税滞納整理機構規約の変更について",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 18
     },
@@ -1096,9 +1096,9 @@
       "session_id": "r8-november",
       "number_label": "報第18号",
       "kind": "報告",
-      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "title": "専決処分の報告について（損害賠償の額の決定及び和解について）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 19
     },
@@ -1107,11 +1107,88 @@
       "session_id": "r8-november",
       "number_label": "報第19号",
       "kind": "報告",
-      "title": "専決処分の報告について（損害賠償額の決定及び和解について）",
-      "result": "結果は公式サイトで未公表",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf",
+      "title": "専決処分の報告について（損害賠償の額の決定及び和解について）",
+      "result": "議決なし（報告）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
       "source_is_pdf": true,
       "sort_order": 20
+    },
+    {
+      "id": "fukuroi-r8-june-35",
+      "session_id": "r8-june",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議員派遣について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf",
+      "source_is_pdf": true,
+      "sort_order": 35
+    },
+    {
+      "id": "fukuroi-r8-november-21",
+      "session_id": "r8-november",
+      "number_label": "議第108号",
+      "kind": "議案",
+      "title": "令和８年度袋井市一般会計補正予算（第４号）について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
+      "source_is_pdf": true,
+      "sort_order": 21
+    },
+    {
+      "id": "fukuroi-r8-november-22",
+      "session_id": "r8-november",
+      "number_label": "議第109号",
+      "kind": "議案",
+      "title": "人事擁護委員の推薦につき意見を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
+      "source_is_pdf": true,
+      "sort_order": 22
+    },
+    {
+      "id": "fukuroi-r8-november-23",
+      "session_id": "r8-november",
+      "number_label": "議第110号",
+      "kind": "議案",
+      "title": "人事擁護委員の推薦につき意見を求めることについて",
+      "result": "同意（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
+      "source_is_pdf": true,
+      "sort_order": 23
+    },
+    {
+      "id": "fukuroi-r8-november-24",
+      "session_id": "r8-november",
+      "number_label": "発議第5号",
+      "kind": "発議",
+      "title": "袋井市議会の個人情報の保護に関する条例の一部改正について",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
+      "source_is_pdf": true,
+      "sort_order": 24
+    },
+    {
+      "id": "fukuroi-r8-november-25",
+      "session_id": "r8-november",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議員派遣について（2026年11月16日議決）",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
+      "source_is_pdf": true,
+      "sort_order": 25
+    },
+    {
+      "id": "fukuroi-r8-november-26",
+      "session_id": "r8-november",
+      "number_label": "その他",
+      "kind": "その他",
+      "title": "議員派遣について（2026年12月18日議決）",
+      "result": "原案可決（賛成19・反対0）",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf",
+      "source_is_pdf": true,
+      "sort_order": 26
     }
   ],
   "bill_contents": [
@@ -1440,8 +1517,8 @@
     {
       "bill_id": "fukuroi-r8-june-34",
       "level": "normal",
-      "summary": "「静岡県後期高齢者広域医療連合議会議員選挙／議員派遣について（公式PDF抽出では1行に結合し、選挙と議員派遣の2件かどうか目視確認待ち）」は、令和8年6月定例会の公式資料に選挙として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「静岡県後期高齢者広域医療連合議会議員選挙／議員派遣について（公式PDF抽出では1行に結合し、選挙と議員派遣の2件かどうか目視確認待ち）」は、令和8年6月定例会の公式資料に選挙として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "summary": "「静岡県後期高齢者医療広域連合議会議員選挙」は、令和8年6月定例会の公式資料に選挙として掲載されています。結果は「投票による（賛成・反対数の表示なし）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「静岡県後期高齢者医療広域連合議会議員選挙」は、令和8年6月定例会の公式資料に選挙として掲載されています。結果は「投票による（賛成・反対数の表示なし）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
       "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     },
     {
@@ -1650,142 +1727,331 @@
     {
       "bill_id": "fukuroi-r8-november-01",
       "level": "normal",
-      "summary": "「令和８年度袋井市一般会計補正予算（第３号）について」は、令和8年11月定例会の公式資料に議第90号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市一般会計補正予算（第３号）について」は、令和8年11月定例会の公式資料に議第90号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「令和８年度袋井市一般会計補正予算（第３号）について」は、令和8年11月定例会の公式資料に議第90号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市一般会計補正予算（第３号）について」は、令和8年11月定例会の公式資料に議第90号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-02",
       "level": "normal",
-      "summary": "「令和８年度袋井市国民健康保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第91号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市国民健康保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第91号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「令和８年度袋井市国民健康保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第91号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市国民健康保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第91号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-03",
       "level": "normal",
-      "summary": "「令和８年度袋井市介護保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第92号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市介護保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第92号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「令和８年度袋井市介護保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第92号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市介護保険特別会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第92号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-04",
       "level": "normal",
-      "summary": "「令和８年度袋井市水道事業会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第93号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市水道事業会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第93号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「令和８年度袋井市水道事業会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第93号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市水道事業会計補正予算（第２号）について」は、令和8年11月定例会の公式資料に議第93号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-05",
       "level": "normal",
-      "summary": "「令和８年度袋井市下水道事業会計補正予算（第１号）について」は、令和8年11月定例会の公式資料に議第94号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「令和８年度袋井市下水道事業会計補正予算（第１号）について」は、令和8年11月定例会の公式資料に議第94号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「令和８年度袋井市下水道事業会計補正予算（第１号）について」は、令和8年11月定例会の公式資料に議第94号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市下水道事業会計補正予算（第１号）について」は、令和8年11月定例会の公式資料に議第94号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-06",
       "level": "normal",
-      "summary": "「袋井市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第95号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第95号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「袋井市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第95号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第95号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-07",
       "level": "normal",
-      "summary": "「袋井市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第96号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第96号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「袋井市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第96号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市特別職の職員で常勤のものの給料等に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第96号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-08",
       "level": "normal",
-      "summary": "「袋井市職員の給与に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第97号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市職員の給与に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第97号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「袋井市職員の給与に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第97号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市職員の給与に関する条例の一部改正について」は、令和8年11月定例会の公式資料に議第97号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-09",
       "level": "normal",
-      "summary": "「袋井市認可地縁団体印鑑条例の一部改正について」は、令和8年11月定例会の公式資料に議第98号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市認可地縁団体印鑑条例の一部改正について」は、令和8年11月定例会の公式資料に議第98号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「袋井市認可地縁団体印鑑条例の一部改正について」は、令和8年11月定例会の公式資料に議第98号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市認可地縁団体印鑑条例の一部改正について」は、令和8年11月定例会の公式資料に議第98号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-10",
       "level": "normal",
-      "summary": "「袋井市税条例の一部改正について」は、令和8年11月定例会の公式資料に議第99号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市税条例の一部改正について」は、令和8年11月定例会の公式資料に議第99号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「袋井市税条例の一部改正について」は、令和8年11月定例会の公式資料に議第99号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市税条例の一部改正について」は、令和8年11月定例会の公式資料に議第99号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-11",
       "level": "normal",
-      "summary": "「袋井市都市計画税条例の一部改正について」は、令和8年11月定例会の公式資料に議第100号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市都市計画税条例の一部改正について」は、令和8年11月定例会の公式資料に議第100号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「袋井市都市計画税条例の一部改正について」は、令和8年11月定例会の公式資料に議第100号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市都市計画税条例の一部改正について」は、令和8年11月定例会の公式資料に議第100号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-12",
       "level": "normal",
-      "summary": "「袋井市運動施設条例の一部改正について」は、令和8年11月定例会の公式資料に議第101号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市運動施設条例の一部改正について」は、令和8年11月定例会の公式資料に議第101号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「袋井市運動施設条例の一部改正について」は、令和8年11月定例会の公式資料に議第101号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市運動施設条例の一部改正について」は、令和8年11月定例会の公式資料に議第101号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-13",
       "level": "normal",
-      "summary": "「袋井市水道事業給水条例の一部改正について」は、令和8年11月定例会の公式資料に議第102号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市水道事業給水条例の一部改正について」は、令和8年11月定例会の公式資料に議第102号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「袋井市水道事業給水条例の一部改正について」は、令和8年11月定例会の公式資料に議第102号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市水道事業給水条例の一部改正について」は、令和8年11月定例会の公式資料に議第102号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-14",
       "level": "normal",
-      "summary": "「袋井市立学校設置条例の一部改正について」は、令和8年11月定例会の公式資料に議第103号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市立学校設置条例の一部改正について」は、令和8年11月定例会の公式資料に議第103号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「袋井市立学校設置条例の一部改正について」は、令和8年11月定例会の公式資料に議第103号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市立学校設置条例の一部改正について」は、令和8年11月定例会の公式資料に議第103号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-15",
       "level": "normal",
-      "summary": "「財産の譲与について」は、令和8年11月定例会の公式資料に議第104号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「財産の譲与について」は、令和8年11月定例会の公式資料に議第104号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「財産の譲与について」は、令和8年11月定例会の公式資料に議第104号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「財産の譲与について」は、令和8年11月定例会の公式資料に議第104号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-16",
       "level": "normal",
-      "summary": "「緊急防災工事計画の変更について」は、令和8年11月定例会の公式資料に議第105号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「緊急防災工事計画の変更について」は、令和8年11月定例会の公式資料に議第105号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「緊急防災工事計画の変更について」は、令和8年11月定例会の公式資料に議第105号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「緊急防災工事計画の変更について」は、令和8年11月定例会の公式資料に議第105号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-17",
       "level": "normal",
-      "summary": "「袋井市改良住宅及び再開発住宅の指定管理者の指定について」は、令和8年11月定例会の公式資料に議第106号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「袋井市改良住宅及び再開発住宅の指定管理者の指定について」は、令和8年11月定例会の公式資料に議第106号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「袋井市改良住宅及び再開発住宅の指定管理者の指定について」は、令和8年11月定例会の公式資料に議第106号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市改良住宅及び再開発住宅の指定管理者の指定について」は、令和8年11月定例会の公式資料に議第106号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-18",
       "level": "normal",
-      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式資料に議第107号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式資料に議第107号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式資料に議第107号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「静岡地方税滞納整理機構規約の変更について」は、令和8年11月定例会の公式資料に議第107号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-19",
       "level": "normal",
-      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第18号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第18号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「専決処分の報告について（損害賠償の額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第18号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償の額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第18号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
     },
     {
       "bill_id": "fukuroi-r8-november-20",
       "level": "normal",
-      "summary": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第19号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "body": "「専決処分の報告について（損害賠償額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第19号として掲載されています。結果は「結果は公式サイトで未公表」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/2/20261111-materials01-2.pdf"
+      "summary": "「専決処分の報告について（損害賠償の額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第19号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「専決処分の報告について（損害賠償の額の決定及び和解について）」は、令和8年11月定例会の公式資料に報第19号として掲載されています。結果は「議決なし（報告）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-june-35",
+      "level": "normal",
+      "summary": "「議員派遣について」は、令和8年6月定例会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議員派遣について」は、令和8年6月定例会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-21",
+      "level": "normal",
+      "summary": "「令和８年度袋井市一般会計補正予算（第４号）について」は、令和8年11月定例会の公式資料に議第108号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「令和８年度袋井市一般会計補正予算（第４号）について」は、令和8年11月定例会の公式資料に議第108号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-22",
+      "level": "normal",
+      "summary": "「人事擁護委員の推薦につき意見を求めることについて」は、令和8年11月定例会の公式資料に議第109号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人事擁護委員の推薦につき意見を求めることについて」は、令和8年11月定例会の公式資料に議第109号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-23",
+      "level": "normal",
+      "summary": "「人事擁護委員の推薦につき意見を求めることについて」は、令和8年11月定例会の公式資料に議第110号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「人事擁護委員の推薦につき意見を求めることについて」は、令和8年11月定例会の公式資料に議第110号として掲載されています。結果は「同意（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-24",
+      "level": "normal",
+      "summary": "「袋井市議会の個人情報の保護に関する条例の一部改正について」は、令和8年11月定例会の公式資料に発議第5号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「袋井市議会の個人情報の保護に関する条例の一部改正について」は、令和8年11月定例会の公式資料に発議第5号として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-25",
+      "level": "normal",
+      "summary": "「議員派遣について（2026年11月16日議決）」は、令和8年11月定例会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議員派遣について（2026年11月16日議決）」は、令和8年11月定例会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-november-26",
+      "level": "normal",
+      "summary": "「議員派遣について（2026年12月18日議決）」は、令和8年11月定例会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "body": "「議員派遣について（2026年12月18日議決）」は、令和8年11月定例会の公式資料にその他として掲載されています。結果は「原案可決（賛成19・反対0）」です。公式資料（袋井市公式ウェブサイト議会ページ）に基づきます。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka2611.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-may-extra-01",
+      "level": "detailed",
+      "summary": "任期満了に伴う固定資産評価審査委員会委員の選任同意。議会だよりNo.102では委員3名（青山仁美・平野治・長谷川哲哉）が紹介されています。2026年5月15日に賛成19・反対0で同意されました（議長は採決不参加）。",
+      "body": "任期満了に伴う固定資産評価審査委員会委員の選任同意。議会だよりNo.102では委員3名（青山仁美・平野治・長谷川哲哉）が紹介されています。2026年5月15日に賛成19・反対0で同意されました（議長は採決不参加）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-may-extra-02",
+      "level": "detailed",
+      "summary": "任期満了に伴う固定資産評価審査委員会委員の選任同意。議会だよりNo.102では委員3名（青山仁美・平野治・長谷川哲哉）が紹介されています。2026年5月15日に賛成19・反対0で同意されました（議長は採決不参加）。",
+      "body": "任期満了に伴う固定資産評価審査委員会委員の選任同意。議会だよりNo.102では委員3名（青山仁美・平野治・長谷川哲哉）が紹介されています。2026年5月15日に賛成19・反対0で同意されました（議長は採決不参加）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-may-extra-03",
+      "level": "detailed",
+      "summary": "任期満了に伴う固定資産評価審査委員会委員の選任同意。議会だよりNo.102では委員3名（青山仁美・平野治・長谷川哲哉）が紹介されています。2026年5月15日に賛成19・反対0で同意されました（議長は採決不参加）。",
+      "body": "任期満了に伴う固定資産評価審査委員会委員の選任同意。議会だよりNo.102では委員3名（青山仁美・平野治・長谷川哲哉）が紹介されています。2026年5月15日に賛成19・反対0で同意されました（議長は採決不参加）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-may-extra-04",
+      "level": "detailed",
+      "summary": "教育委員会教育長の任命同意。議会だよりNo.102では山本裕祥氏が再任と紹介されています。2026年5月15日に賛成19・反対0で同意されました（議長は採決不参加）。",
+      "body": "教育委員会教育長の任命同意。議会だよりNo.102では山本裕祥氏が再任と紹介されています。2026年5月15日に賛成19・反対0で同意されました（議長は採決不参加）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-may-extra-05",
+      "level": "detailed",
+      "summary": "教育委員会委員の任命同意。議会だよりNo.102では溝口知秀氏が再任と紹介されています。2026年5月15日に賛成19・反対0で同意されました（議長は採決不参加）。",
+      "body": "教育委員会委員の任命同意。議会だよりNo.102では溝口知秀氏が再任と紹介されています。2026年5月15日に賛成19・反対0で同意されました（議長は採決不参加）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-may-extra-06",
+      "level": "detailed",
+      "summary": "市長が議会に代わって決定した専決処分（市税条例の一部改正）の承認を求めたもの。2026年5月15日に賛成19・反対0で承認されました（議長は採決不参加）。",
+      "body": "市長が議会に代わって決定した専決処分（市税条例の一部改正）の承認を求めたもの。2026年5月15日に賛成19・反対0で承認されました（議長は採決不参加）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-may-extra-07",
+      "level": "detailed",
+      "summary": "市長が議会に代わって決定した専決処分（都市計画税条例の一部改正）の承認を求めたもの。2026年5月15日に賛成19・反対0で承認されました（議長は採決不参加）。",
+      "body": "市長が議会に代わって決定した専決処分（都市計画税条例の一部改正）の承認を求めたもの。2026年5月15日に賛成19・反対0で承認されました（議長は採決不参加）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-may-extra-08",
+      "level": "detailed",
+      "summary": "市長が議会に代わって決定した専決処分（国民健康保険税条例の一部改正）の承認を求めたもの。2026年5月15日に賛成19・反対0で承認されました（議長は採決不参加）。",
+      "body": "市長が議会に代わって決定した専決処分（国民健康保険税条例の一部改正）の承認を求めたもの。2026年5月15日に賛成19・反対0で承認されました（議長は採決不参加）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-may-extra-09",
+      "level": "detailed",
+      "summary": "損害賠償額の決定と和解に関する専決処分の報告で、賛否を問う議案ではありません。2026年5月15日に報告されました。",
+      "body": "損害賠償額の決定と和解に関する専決処分の報告で、賛否を問う議案ではありません。2026年5月15日に報告されました。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-may-extra-10",
+      "level": "detailed",
+      "summary": "損害賠償額の決定と和解に関する専決処分の報告で、賛否を問う議案ではありません。2026年5月15日に報告されました。",
+      "body": "損害賠償額の決定と和解に関する専決処分の報告で、賛否を問う議案ではありません。2026年5月15日に報告されました。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-may-extra-11",
+      "level": "detailed",
+      "summary": "損害賠償額の決定と和解に関する専決処分の報告で、賛否を問う議案ではありません。2026年5月15日に報告されました。",
+      "body": "損害賠償額の決定と和解に関する専決処分の報告で、賛否を問う議案ではありません。2026年5月15日に報告されました。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-may-extra-12",
+      "level": "detailed",
+      "summary": "議員派遣について、2026年5月15日に賛成19・反対0で原案可決されました（議長は採決不参加）。",
+      "body": "議員派遣について、2026年5月15日に賛成19・反対0で原案可決されました（議長は採決不参加）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-may-extra-13",
+      "level": "detailed",
+      "summary": "民生文教委員会と建設経済委員会の閉会中継続調査の申出について、2026年5月15日に賛成19・反対0で原案可決されました（議長は採決不参加）。",
+      "body": "民生文教委員会と建設経済委員会の閉会中継続調査の申出について、2026年5月15日に賛成19・反対0で原案可決されました（議長は採決不参加）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260515.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-june-01",
+      "level": "detailed",
+      "summary": "一般会計補正予算（第1号）は2億8000万円増額で補正後総額420億1000万円。主なものは小中学校4校体育館への空調設備整備2億5744万円、強い農業づくり総合支援1410万円、災害対策用資機材等644万円です。委員会では空調資材の調達見込みや農業支援の成果目標が問われました。2026年7月8日に賛成19・反対0で原案可決（議長は採決不参加、議会だよりNo.102）。",
+      "body": "一般会計補正予算（第1号）は2億8000万円増額で補正後総額420億1000万円。主なものは小中学校4校体育館への空調設備整備2億5744万円、強い農業づくり総合支援1410万円、災害対策用資機材等644万円です。委員会では空調資材の調達見込みや農業支援の成果目標が問われました。2026年7月8日に賛成19・反対0で原案可決（議長は採決不参加、議会だよりNo.102）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-june-02",
+      "level": "detailed",
+      "summary": "こども誰でも通園制度の適正な実施と質の確保、利用者保護のため事業者の運営基準を定める条例の制定。委員会では公立1園・民間10園での開始状況や事故防止の取組が問われました。2026年7月8日に賛成19・反対0で原案可決（議長は採決不参加、No.102）。",
+      "body": "こども誰でも通園制度の適正な実施と質の確保、利用者保護のため事業者の運営基準を定める条例の制定。委員会では公立1園・民間10園での開始状況や事故防止の取組が問われました。2026年7月8日に賛成19・反対0で原案可決（議長は採決不参加、No.102）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-june-03",
+      "level": "detailed",
+      "summary": "アナログ規制見直しに伴い条例等の公布を市ホームページ掲載で可能とする改正。委員会では電子公告の掲載先と担当、掲示場との使い分けが問われました。2026年7月8日に賛成19・反対0で原案可決（議長は採決不参加、No.102）。",
+      "body": "アナログ規制見直しに伴い条例等の公布を市ホームページ掲載で可能とする改正。委員会では電子公告の掲載先と担当、掲示場との使い分けが問われました。2026年7月8日に賛成19・反対0で原案可決（議長は採決不参加、No.102）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-june-04",
+      "level": "detailed",
+      "summary": "行政手続条例の一部改正。2026年7月8日に賛成19・反対0で原案可決されました（議長は採決不参加）。改正の具体的内容は公式議決結果PDFに記載がなく、ここでは推測しません。",
+      "body": "行政手続条例の一部改正。2026年7月8日に賛成19・反対0で原案可決されました（議長は採決不参加）。改正の具体的内容は公式議決結果PDFに記載がなく、ここでは推測しません。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-june-05",
+      "level": "detailed",
+      "summary": "消防団員等公務災害補償条例の一部改正。委員会では葬祭補償の補償基礎額（階級・勤務年数で定め、例として団長・副団長10年未満は1万3340円等）が問われました。2026年7月8日に賛成19・反対0で原案可決（議長は採決不参加、No.102）。",
+      "body": "消防団員等公務災害補償条例の一部改正。委員会では葬祭補償の補償基礎額（階級・勤務年数で定め、例として団長・副団長10年未満は1万3340円等）が問われました。2026年7月8日に賛成19・反対0で原案可決（議長は採決不参加、No.102）。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-june-06",
+      "level": "detailed",
+      "summary": "病院事業の設置等に関する条例の一部改正。2026年7月8日に賛成19・反対0で原案可決されました（議長は採決不参加）。改正の具体的内容は公式議決結果PDFに記載がなく、ここでは推測しません。",
+      "body": "病院事業の設置等に関する条例の一部改正。2026年7月8日に賛成19・反対0で原案可決されました（議長は採決不参加）。改正の具体的内容は公式議決結果PDFに記載がなく、ここでは推測しません。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
+    },
+    {
+      "bill_id": "fukuroi-r8-june-07",
+      "level": "detailed",
+      "summary": "水道事業及び公共下水道事業の設置等に関する条例の一部改正。2026年7月8日に賛成19・反対0で原案可決されました（議長は採決不参加）。改正の具体的内容は公式議決結果PDFに記載がなく、ここでは推測しません。",
+      "body": "水道事業及び公共下水道事業の設置等に関する条例の一部改正。2026年7月8日に賛成19・反対0で原案可決されました（議長は採決不参加）。改正の具体的内容は公式議決結果PDFに記載がなく、ここでは推測しません。",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/giketukekka20260708.pdf"
     }
   ],
   "general_questions": [
@@ -1799,9 +2065,9 @@
         "HPVワクチン「男性も接種可」の認知度と公費助成について",
         "袋井の民俗芸能維持について"
       ],
-      "answer_summary": null,
+      "answer_summary": "SNSいじめ・トラブルは定期アンケートと相談しやすい信頼関係づくりで把握に努めると答弁。性教育は学園ごとの「性のカリキュラム」で発達段階に応じて実施。民俗芸能は文化財等を多様な手法で発信し保存活用とシティプロモーションにつなげたいとした（議会だよりNo.102）。HPVワクチン公費助成への答弁は同号に掲載が確認できませんでした。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No102_txt.txt",
       "sort_order": 1
     },
     {
@@ -1812,9 +2078,9 @@
         "夜間オンライン診療導入について",
         "市民の安全安心を守る樹木管理"
       ],
-      "answer_summary": null,
+      "answer_summary": "樹木管理はコスト増・担い手不足・老朽化と倒木リスクを課題とし、デジタル技術導入の検討と愛護活動の工夫を進めると答弁。夜間オンライン診療は深夜の緊急性は高くないとしつつ、長期休暇や感染症流行時の活用を研究するとした（No.102）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No102_txt.txt",
       "sort_order": 2
     },
     {
@@ -1825,9 +2091,9 @@
         "市内観光資源の利活用と市民参加型の可能性について",
         "放課後児童クラブにおける環境改善と子どもたちの豊かな放課後の居場所づくりについて"
       ],
-      "answer_summary": null,
+      "answer_summary": "観光は遠州三山サイクリングや電動バイク周遊など資源を結びつけ促進し、釣りも新たな観光資源になりうると答弁。放課後の居場所は「居たい・行きたい・やってみたい」と感じられる場づくりを検討するとした（No.102）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No102_txt.txt",
       "sort_order": 3
     },
     {
@@ -1838,9 +2104,9 @@
         "中学生の通学時における熱中症対策について",
         "若者の声から考える「袋井をもっと推せる街に」について"
       ],
-      "answer_summary": null,
+      "answer_summary": "若者に選ばれるまちへ、中心拠点・地域拠点への都市機能誘導とハード整備、イベント等ソフト事業を連動させると答弁。中学生の熱中症対策は全校放送や保健委員会、保健だより等で帽子着用など予防法を周知しているとした（No.102）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No102_txt.txt",
       "sort_order": 4
     },
     {
@@ -1851,9 +2117,9 @@
         "アジャイル手法・OODAループ導入と行政文化改革について",
         "指定ごみ袋不足を契機としたごみ減量の推進について"
       ],
-      "answer_summary": null,
+      "answer_summary": "アジャイル・OODAループは仮説検証や失敗から学ぶ姿勢を重視して評価していると答弁。ごみ減量はキエーロ等の生ごみ削減方法の啓発と補助制度の必要性を先進事例から研究するとした（No.102）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No102_txt.txt",
       "sort_order": 5
     },
     {
@@ -1864,9 +2130,9 @@
         "農業の持続可能性と荒廃農地対策について",
         "電動バイクを活用した市内観光から地域産業振興策でまちづくりを"
       ],
-      "answer_summary": null,
+      "answer_summary": "荒廃農地は所有者の同意を得た情報を公開し企業マッチングにつなげ、袋井西地区は農道整備や圃場集約、スマート農業促進を図ると答弁。電動バイク観光のKPIは未設定で、利用データ分析による設定を研究するとした（No.102）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No102_txt.txt",
       "sort_order": 6
     },
     {
@@ -1878,9 +2144,9 @@
         "今井地区の将来像と、（都）森町袋井インター通り線を活かした地域づくりについて",
         "ラーケーション制度導入について"
       ],
-      "answer_summary": null,
+      "answer_summary": "森町袋井インター通り線沿線は広域防災拠点の適性があり、トラック中継拠点は森掛川IC近くが適し、道の駅は運営・収支面も含め検討すると答弁。ラーケーションは先行事例の影響や懸念を見ながら普及の進捗を注視するとした（No.102）。今井地区の将来像への答弁は同号に掲載が確認できませんでした。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No102_txt.txt",
       "sort_order": 7
     },
     {
@@ -1890,9 +2156,9 @@
       "topics": [
         "都市インフラとしてのトイレの在り方について"
       ],
-      "answer_summary": null,
+      "answer_summary": "災害時トイレは仮設・簡易トイレ961基確保の計画に加え、自主防災隊の備蓄約1500基や携帯トイレ普及啓発を進め、避難長期化への方策も検討すると答弁。民間施設トイレ活用の仕組みも可能性を検討するとした（No.102）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No102_txt.txt",
       "sort_order": 8
     },
     {
@@ -1903,9 +2169,9 @@
         "市としての物価高騰対策について",
         "人口減少社会における子ども・子育て支援政策について"
       ],
-      "answer_summary": null,
+      "answer_summary": "物価高騰対策として給食費値上げ分の減免、水道基本料金の減免、デジタルクーポン、応援商品券第7弾等を進めると答弁。子ども・子育て支援は支援機関との意見交換やアンケートで課題・ニーズを把握するとした（No.102）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No102_txt.txt",
       "sort_order": 9
     },
     {
@@ -1916,9 +2182,9 @@
         "部活動の地域展開と礼儀教育の具体的運用について",
         "一生涯を通じて「健幸（ウェルビーイング）」を実感できる袋井市の構築について"
       ],
-      "answer_summary": null,
+      "answer_summary": "部活動地域展開では各クラブで規律を学ぶ環境が自律的に育まれることを重視し、一律の礼儀基準は示さず大人の言動による学びを支援すると答弁。健幸推進は総合健康センター建設等を部局横断で進め、連携強化や組織新設も対応するとした（No.102）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No102_txt.txt",
       "sort_order": 10
     },
     {
@@ -1932,9 +2198,9 @@
         "みつかわ夢の丘公園の排水路崩落の要因と改修工事の早期実施",
         "ため池改修工事の遅れの要因と浚渫実施の必要性についての認識"
       ],
-      "answer_summary": null,
+      "answer_summary": "教職員不足について通常学級等の担任未配置はない一方、加配教員や産休代替に未配置があると答弁。54名が復帰したが不足は解消しておらず募集継続中とし、志願者減や特別支援学級増等が要因との認識を示した（No.102）。他の質問項目への答弁は同号に掲載が確認できませんでした。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No102_txt.txt",
       "sort_order": 11
     },
     {
@@ -1944,9 +2210,9 @@
       "topics": [
         "「うみてらすDORI」を核とした海のにぎわい創出と官民共創について"
       ],
-      "answer_summary": null,
+      "answer_summary": "うみてらすDORIは今年度から実装段階としてイベント支援や官民共創の観光誘客で利活用を本格推進し、磐田市との連携など広域的なにぎわい創出にも取り組むと答弁。海のある暮らしの魅力と防災の備えの発信が若者定住につながるとした（No.102）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr806.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No102_txt.txt",
       "sort_order": 12
     },
     {
@@ -1956,9 +2222,9 @@
       "topics": [
         "人口減少時代における袋井市独自の地域経営について―AIと「時間政策」で目指す「心豊かに今を生きる袋井」―"
       ],
-      "answer_summary": null,
+      "answer_summary": "AI・デジタルで生む時間を業務改善や政策検討に充て、窓口開庁時間短縮の効果を検証して来年4月からの本格実施を目指すと答弁。電子申請拡大や情報発信強化で「行かない窓口」を推進し、地域格差緩和を図るとした（No.103）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No103.txt",
       "sort_order": 1
     },
     {
@@ -1970,9 +2236,9 @@
         "多文化共生施策について",
         "認知症施策について"
       ],
-      "answer_summary": null,
+      "answer_summary": "ひきこもり支援は相談窓口の周知啓発で潜在的対象者の把握に努め、コンビニ等へのポスター掲示を依頼すると答弁。認知症サポーターは延べ1万3745人で、学校や事業所など幅広い世代へ養成を広げるとした（No.103）。多文化共生への答弁は同号テキスト版に掲載が確認できませんでした。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No103.txt",
       "sort_order": 2
     },
     {
@@ -1983,9 +2249,9 @@
         "大規模地震に備える防災・減災対策",
         "自助の防犯対策強化支援"
       ],
-      "answer_summary": null,
+      "answer_summary": "被災地域の防犯は袋井警察署へ巡回警備を依頼し消防団警戒や地域パトロールも提案すると答弁。熊本地震を踏まえ熱中症・ライフライン・避難者把握等を課題とし防災力強化に取り組むとした。住宅用防犯機器支援は近隣事例を参考に研究するとした（No.103）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No103.txt",
       "sort_order": 3
     },
     {
@@ -1996,9 +2262,9 @@
         "高齢者が住み慣れた地域で暮らし続けるための支援について",
         "地域内経済循環を生み出す公共調達について"
       ],
-      "answer_summary": null,
+      "answer_summary": "高齢者支援は地域包括支援センターごとの第2層協議体で民間連携や住民主体の支え合いを調整できる体制を構築していると答弁。市内企業への優先発注は2024年度に取扱いを定め毎年度徹底を図っているとした（No.103）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No103.txt",
       "sort_order": 4
     },
     {
@@ -2008,9 +2274,9 @@
       "topics": [
         "東京都の小学校火災を踏まえた学校施設の防火・避難体制の強化について"
       ],
-      "answer_summary": null,
+      "answer_summary": "各小中学校は主に教頭を防火責任者に選任し消防計画を毎年作成・提出していると答弁。東京都の小学校火災を踏まえ全校で安全確認を実施し問題は確認されなかったとした（No.103）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No103.txt",
       "sort_order": 5
     },
     {
@@ -2020,9 +2286,9 @@
       "topics": [
         "「デジタル地域通貨」の可能性について"
       ],
-      "answer_summary": null,
+      "answer_summary": "デジタル地域通貨は決済機能や高度なシステム運用が必要で現時点では移行は難しいとしつつ、先進事例を注視し金融機関・商工団体と対話しながら調査研究を続けると答弁（No.103）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No103.txt",
       "sort_order": 6
     },
     {
@@ -2032,9 +2298,9 @@
       "topics": [
         "子どもの行き渋り・不登校に伴う保護者の就労環境について"
       ],
-      "answer_summary": null,
+      "answer_summary": "子どもの行き渋り・不登校で保護者が休業や退職を検討するケースがあると把握し、柔軟な働き方で就労継続を支える事業者事例の横展開を商工団体等と連携して進めると答弁（議会だよりNo.103・8頁）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No103_8.pdf",
       "sort_order": 7
     },
     {
@@ -2044,9 +2310,9 @@
       "topics": [
         "日本一の防災先進都市に向けて"
       ],
-      "answer_summary": null,
+      "answer_summary": "小学校の防災教育は学校と地域が連携して進め、三川小学校の取組等を広げたいと答弁。レッカー事業組合との災害協定は課題整理のうえ締結に向け協議中とし、河川監視の色別表示（サイボスレーダー）は有効で検討したいとした（No.103・8頁）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No103_8.pdf",
       "sort_order": 8
     },
     {
@@ -2057,9 +2323,9 @@
         "「クラウンメロンのまち袋井」を守り育てるシティプロモーション",
         "ながら運転を許さない地域社会づくり"
       ],
-      "answer_summary": null,
+      "answer_summary": "クラウンメロンの主産地としての地位を守ると答弁。ながら運転根絶パートナー制度は関係団体と協議し制度設計を進め、公用車への安全運転支援装置は2031年9月の義務化に先駆け長距離走行の多い車両から導入したいとした（No.103・8頁）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No103_8.pdf",
       "sort_order": 9
     },
     {
@@ -2070,9 +2336,9 @@
         "司法書士等による証明書の郵送請求における手続きの負担軽減について",
         "災害時における応援職員の受け入れ体制について"
       ],
-      "answer_summary": null,
+      "answer_summary": "証明書郵送請求は定額小為替の購入や1枚200円の発行手数料、追加送付など金銭・事務負担があると認識していると答弁。災害時応援職員は受援計画で1か月程度を想定し、要請判断は災害対策本部が規模に応じて行うとした（No.103・9頁）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No103_9.pdf",
       "sort_order": 10
     },
     {
@@ -2085,9 +2351,9 @@
         "市民の熱中症予防対策について",
         "市の小中学校統廃合の検討について"
       ],
-      "answer_summary": null,
+      "answer_summary": "リニア新幹線について国に建設指示や工事認可を求める立場にはなく、財政面も含めた検討が必要と答弁。大井川の流量減少懸念には流域自治体と協議を重ね、水利用への影響時は期限・限度を定めない補償や国の関与等を要望してきたとした（No.103・9頁）。他の質問項目への答弁は同号に掲載が確認できませんでした。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No103_9.pdf",
       "sort_order": 11
     },
     {
@@ -2099,9 +2365,9 @@
         "人口減少社会におけるコミュニティセンターの役割について",
         "関係人口と今後のまちづくりについて"
       ],
-      "answer_summary": null,
+      "answer_summary": "「未来対話2026」は4月から7月末に市内14コミュニティセンターで開催し、主要プロジェクト説明と意見交換を行ったと答弁。「2961Day」は1000日前イベントを皮切りに3年後を見据えた事業で関係人口創出につなげたいとした（No.103・9頁）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No103_9.pdf",
       "sort_order": 12
     },
     {
@@ -2112,9 +2378,9 @@
         "放課後児童クラブにおける安全確保、支援員の確保・離職防止、保護者との共通理解形成について",
         "75歳以上の健康づくりと人間ドック助成の充実について"
       ],
-      "answer_summary": null,
+      "answer_summary": "人間ドック助成は本市1万円で県内他市町の状況を示し、2万円への増額は新規受診見込みや医療費推移等を総合判断して研究すると答弁。放課後児童クラブの支援員・保護者合同研修は未実施とした（No.103）。",
       "notice_only": false,
-      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/ippansitumonr809.pdf",
+      "source_url": "https://www.city.fukuroi.shizuoka.jp/material/files/group/100/No103.txt",
       "sort_order": 13
     },
     {
